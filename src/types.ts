@@ -151,6 +151,27 @@ export interface ItemData {
   droppedBy: ItemDroppedByRef[];
 }
 
+export interface SpellEntry {
+  /** Matches the Spell-category item id in items.json, when applicable. */
+  id: string;
+  name: string;
+  /** Readable directional input, e.g. "← → ↑ ↓ + Attack". */
+  input: string;
+  /** ASCII fallback for the input, e.g. "Left, Right, Up, Down + Attack". */
+  inputPlain: string;
+  mp: number | null;
+  effect: string;
+  obtainedFrom: string;
+  /** Character / form notes (e.g. Wolf form only, Sword Familiar required). */
+  notes: string;
+  /** Caster character (defaults to Alucard for rows without the field). */
+  character?: 'alucard' | 'maria';
+  /** Maria versions that have this spell: subset of ['saturn', 'psp']. Empty/absent for Alucard. */
+  versions?: string[];
+  /** True for the Woodland Shield combo spell (Summon Vines) — UI marks it with an asterisk. */
+  asterisk?: boolean;
+}
+
 export interface MapLayerToggles {
   saveAndWarp: boolean;
   connections: boolean;

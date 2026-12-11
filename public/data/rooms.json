@@ -16906,20 +16906,6 @@
         "category": "Item",
         "howToFind": "In vase",
         "version": "PS1"
-      },
-      {
-        "itemId": "item-meal-ticket",
-        "name": "Meal ticket",
-        "category": "Item",
-        "howToFind": "In vase",
-        "version": "PS1"
-      },
-      {
-        "itemId": "item-meal-ticket",
-        "name": "Meal ticket",
-        "category": "Item",
-        "howToFind": "In vase",
-        "version": "PS1"
       }
     ],
     "secrets": [],
@@ -22406,27 +22392,6 @@
         "version": "PS1"
       },
       {
-        "itemId": "item-peanuts",
-        "name": "Peanuts",
-        "category": "Item",
-        "howToFind": "Break the left wall of the previous room to open the way into this hidden room (Peanuts).",
-        "version": "PS1"
-      },
-      {
-        "itemId": "item-peanuts",
-        "name": "Peanuts",
-        "category": "Item",
-        "howToFind": "Break the left wall of the previous room to open the way into this hidden room (Peanuts).",
-        "version": "PS1"
-      },
-      {
-        "itemId": "item-peanuts",
-        "name": "Peanuts",
-        "category": "Item",
-        "howToFind": "Break the left wall of the previous room to open the way into this hidden room (Peanuts).",
-        "version": "PS1"
-      },
-      {
         "itemId": "item-power-of-sire",
         "name": "Power of Sire",
         "category": "Weapon",
@@ -25032,13 +24997,6 @@
         "category": "Item",
         "howToFind": "",
         "version": "PS1"
-      },
-      {
-        "itemId": "item-shiitake",
-        "name": "Shiitake",
-        "category": "Item",
-        "howToFind": "",
-        "version": "PS1"
       }
     ],
     "secrets": [],
@@ -26118,20 +26076,6 @@
         "version": "PS1"
       },
       {
-        "itemId": "item-karma-coin",
-        "name": "Karma Coin",
-        "category": "Weapon",
-        "howToFind": "In vase",
-        "version": "PS1"
-      },
-      {
-        "itemId": "item-cross-shuriken",
-        "name": "Cross shuriken",
-        "category": "Weapon",
-        "howToFind": "In vase",
-        "version": "PS1"
-      },
-      {
         "itemId": "item-cross-shuriken",
         "name": "Cross shuriken",
         "category": "Weapon",
@@ -26634,20 +26578,6 @@
       "right": "door"
     },
     "pickups": [
-      {
-        "itemId": "item-monster-vial-3",
-        "name": "Monster vial 3",
-        "category": "Weapon",
-        "howToFind": "In coffin",
-        "version": "PS1"
-      },
-      {
-        "itemId": "item-monster-vial-3",
-        "name": "Monster vial 3",
-        "category": "Weapon",
-        "howToFind": "In coffin",
-        "version": "PS1"
-      },
       {
         "itemId": "item-monster-vial-3",
         "name": "Monster vial 3",
@@ -28006,13 +27936,6 @@
       "right": "open"
     },
     "pickups": [
-      {
-        "itemId": "item-karma-coin",
-        "name": "Karma Coin",
-        "category": "Weapon",
-        "howToFind": "In vase",
-        "version": "PS1"
-      },
       {
         "itemId": "item-karma-coin",
         "name": "Karma Coin",
@@ -36794,13 +36717,6 @@
         "category": "Item",
         "howToFind": "In vase",
         "version": "PS1"
-      },
-      {
-        "itemId": "item-meal-ticket",
-        "name": "Meal ticket",
-        "category": "Item",
-        "howToFind": "In vase",
-        "version": "PS1"
       }
     ],
     "secrets": [],
@@ -37079,20 +36995,6 @@
       "right": "door"
     },
     "pickups": [
-      {
-        "itemId": "item-meal-ticket",
-        "name": "Meal ticket",
-        "category": "Item",
-        "howToFind": "In vase",
-        "version": "PS1"
-      },
-      {
-        "itemId": "item-meal-ticket",
-        "name": "Meal ticket",
-        "category": "Item",
-        "howToFind": "In vase",
-        "version": "PS1"
-      },
       {
         "itemId": "item-meal-ticket",
         "name": "Meal ticket",
@@ -43335,13 +43237,6 @@
       "right": "open"
     },
     "pickups": [
-      {
-        "itemId": "item-heart-max-up",
-        "name": "Heart max up",
-        "category": "Enhancement",
-        "howToFind": "",
-        "version": "PS1"
-      },
       {
         "itemId": "item-heart-max-up",
         "name": "Heart max up",

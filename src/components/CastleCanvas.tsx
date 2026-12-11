@@ -68,6 +68,30 @@ function clamp(value: number, min: number, max: number): number {
   return Math.min(max, Math.max(min, value));
 }
 
+/** Top offset for canvas rulers in standalone mode: iOS 27 draws a
+ *  progressive blur over the top edge (status-bar zone + ~20px fade).
+ *  +16 left the axis line inside the fade; +26 pushed labels too low.
+ *  +20 puts the line just past the fade. Tab mode: no offset. */
+let cachedStandaloneTopPad: number | null = null;
+function standaloneTopPad(): number {
+  if (cachedStandaloneTopPad !== null) return cachedStandaloneTopPad;
+  let pad = 0;
+  try {
+    if (window.matchMedia('(display-mode: standalone)').matches) {
+      const probe = document.createElement('div');
+      probe.style.cssText =
+        'position:fixed;top:0;left:0;visibility:hidden;pointer-events:none;padding-top:env(safe-area-inset-top,0px)';
+      document.body.appendChild(probe);
+      pad = (parseFloat(getComputedStyle(probe).paddingTop) || 0) + 20;
+      probe.remove();
+    }
+  } catch {
+    pad = 0;
+  }
+  cachedStandaloneTopPad = pad;
+  return pad;
+}
+
 /** Last settled viewport, restored on reload when scope/layout still match. */
 const VIEWPORT_STORAGE_KEY = 'sotn-viewport-v1';
 const VIEWPORT_SAVE_THROTTLE_MS = 500;
@@ -1669,7 +1693,8 @@ export function CastleCanvas({
 
     // Axes stay on the app's top and left borders. Coordinate ticks and values
     // are transformed with the map, so they move as the user pans or zooms.
-    const rulerTop = 0;
+    // In standalone mode the top axis drops below the iOS status-bar blur.
+    const rulerTop = standaloneTopPad();
     const rulerBottom = h;
     const rulerLeft = 0;
     const rulerRight = w;
@@ -1701,7 +1726,7 @@ export function CastleCanvas({
         ctx.moveTo(sx, rulerTop);
         ctx.lineTo(sx, rulerTop + 6);
         ctx.stroke();
-        const labelY = 15;
+        const labelY = rulerTop + 15;
         const labelX = clamp(sx, 12, w - 12);
         roundRect(ctx, labelX - 12, labelY - 7, 24, 14, 4);
         ctx.fillStyle = 'rgba(7, 9, 15, 0.94)';
@@ -1723,14 +1748,14 @@ export function CastleCanvas({
         ctx.moveTo(rulerLeft, sy);
         ctx.lineTo(rulerLeft + 6, sy);
         ctx.stroke();
-        if (sy < 19 && g === 0) continue;
+        if (sy < rulerTop + 19 && g === 0) continue;
         const labelX = 19;
-        roundRect(ctx, labelX - 12, clamp(sy, 8, h - 8) - 7, 24, 14, 4);
+        roundRect(ctx, labelX - 12, clamp(sy, rulerTop + 8, h - 8) - 7, 24, 14, 4);
         ctx.fillStyle = 'rgba(7, 9, 15, 0.94)';
         ctx.fill();
         ctx.fillStyle = '#f8fafc';
         ctx.textAlign = 'center';
-        ctx.fillText(String(g), labelX, clamp(sy, 8, h - 8));
+        ctx.fillText(String(g), labelX, clamp(sy, rulerTop + 8, h - 8));
       }
     }
 

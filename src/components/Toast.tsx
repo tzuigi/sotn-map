@@ -7,9 +7,9 @@ import {
   useState,
   type ReactNode,
 } from 'react';
-import { AlertTriangle, CheckCircle2, Info, X } from 'lucide-react';
+import { AlertTriangle, CheckCircle2, Crosshair, Info, X } from 'lucide-react';
 
-export type ToastKind = 'success' | 'error' | 'info';
+export type ToastKind = 'success' | 'error' | 'info' | 'locate';
 
 interface ToastItem {
   id: number;
@@ -33,6 +33,7 @@ const ICONS = {
   success: CheckCircle2,
   error: AlertTriangle,
   info: Info,
+  locate: Crosshair,
 };
 
 export function ToastProvider({ children }: { children: ReactNode }) {
@@ -57,11 +58,41 @@ export function ToastProvider({ children }: { children: ReactNode }) {
 
   const api = useMemo(() => ({ push }), [push]);
 
+  const locateToasts = toasts.filter((t) => t.kind === 'locate');
+  const otherToasts = toasts.filter((t) => t.kind !== 'locate');
+
   return (
     <ToastContext.Provider value={api}>
       {children}
+      {locateToasts.length > 0 && (
+        <div className="toast-stack-locate" role="status" aria-live="polite">
+          {locateToasts.map((toast) => {
+            const Icon = ICONS[toast.kind];
+            const [title, ...rest] = toast.message.split('\n');
+            return (
+              <div key={toast.id} className="toast toast-locate">
+                <Icon size={18} className="toast-icon" />
+                <span className="toast-locate-text">
+                  <span className="toast-locate-title">{title}</span>
+                  {rest.join('\n') && (
+                    <span className="toast-locate-sub">{rest.join('\n')}</span>
+                  )}
+                </span>
+                <button
+                  type="button"
+                  className="toast-close"
+                  aria-label="Dismiss notification"
+                  onClick={() => dismiss(toast.id)}
+                >
+                  <X size={16} />
+                </button>
+              </div>
+            );
+          })}
+        </div>
+      )}
       <div className="toast-stack" role="status" aria-live="polite">
-        {toasts.map((toast) => {
+        {otherToasts.map((toast) => {
           const Icon = ICONS[toast.kind];
           return (
             <div key={toast.id} className={`toast toast-${toast.kind}`}>

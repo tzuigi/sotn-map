@@ -4,6 +4,7 @@ import type {
   EnemyData,
   ItemData,
   RoomData,
+  SpellEntry,
 } from '../types';
 
 /** One stage-overlay spawn cell for an enemy (roomId matches rooms.json ids). */
@@ -33,6 +34,8 @@ export interface DataBundle {
   enemyIcons: Record<string, string>;
   /** Disc-derived spawn rooms keyed by enemy name/id (empty when unavailable). */
   spawns: SpawnData;
+  /** SotN spells reference table (derived from Spell items when spells.json is unavailable). */
+  spells: SpellEntry[];
   /** O(1) entity lookups, built once per session. */
   areaById: Map<string, AreaData>;
   roomById: Map<string, RoomData>;
@@ -155,6 +158,68 @@ async function fetchSpawns(): Promise<SpawnData> {
   }
 }
 
+function normalizeSpells(value: unknown): SpellEntry[] {
+  if (!Array.isArray(value)) return [];
+  const out: SpellEntry[] = [];
+  for (const raw of value) {
+    if (!raw || typeof raw !== 'object') continue;
+    const entry = raw as Record<string, unknown>;
+    const name = typeof entry.name === 'string' ? entry.name.trim() : '';
+    if (!name) continue;
+    const str = (key: string) => (typeof entry[key] === 'string' ? entry[key] : '');
+    const mp =
+      typeof entry.mp === 'number' && Number.isFinite(entry.mp) ? entry.mp : null;
+    out.push({
+      id: typeof entry.id === 'string' && entry.id ? entry.id : name,
+      name,
+      input: str('input'),
+      inputPlain: str('inputPlain'),
+      mp,
+      effect: str('effect'),
+      obtainedFrom: str('obtainedFrom'),
+      notes: str('notes'),
+      character: entry.character === 'maria' ? 'maria' : 'alucard',
+      versions: Array.isArray(entry.versions)
+        ? entry.versions.filter((v): v is string => typeof v === 'string')
+        : [],
+      asterisk: entry.asterisk === true,
+    });
+  }
+  return out;
+}
+
+/** Fallback when spells.json is missing: derive rows from Spell-category items. */
+function deriveSpellsFromItems(items: ItemData[]): SpellEntry[] {
+  return items
+    .filter((item) => item.category === 'Spell')
+    .map((item) => {
+      const mpMatch = /MP\s*(\d+)/i.exec(item.subType ?? '');
+      return {
+        id: item.id,
+        name: item.name,
+        input: '',
+        inputPlain: '',
+        mp: mpMatch ? Number(mpMatch[1]) : null,
+        effect: item.notes ?? '',
+        obtainedFrom: item.price ? `Master Librarian shop — ${item.price}` : '',
+        notes: '',
+        character: 'alucard' as const,
+        versions: [],
+        asterisk: false,
+      };
+    });
+}
+
+async function fetchSpells(): Promise<SpellEntry[]> {
+  try {
+    const json = await fetchJson<unknown>('spells.json');
+    return normalizeSpells(json);
+  } catch {
+    // Spell reference data is an enhancement; the Items tab still works without it.
+    return [];
+  }
+}
+
 function buildIndexes(
   areas: AreaData[],
   rooms: RoomData[],
@@ -162,7 +227,8 @@ function buildIndexes(
   items: ItemData[],
   itemIcons: Record<string, string>,
   enemyIcons: Record<string, string>,
-  spawns: SpawnData
+  spawns: SpawnData,
+  spells: SpellEntry[]
 ): DataBundle {
   const areaById = new Map(areas.map((a) => [a.id, a]));
   const roomById = new Map(rooms.map((r) => [r.id, r]));
@@ -205,6 +271,7 @@ function buildIndexes(
     totalRooms: rooms.length,
     enemyIcons,
     spawns,
+    spells,
   };
 }
 
@@ -213,15 +280,17 @@ let bundlePromise: Promise<DataBundle> | null = null;
 export function loadData(): Promise<DataBundle> {
   if (!bundlePromise) {
     bundlePromise = (async () => {
-      const [areas, rooms, enemies, items, itemIcons, enemyIcons, spawns] = await Promise.all([
-        fetchJson<AreaData[]>('areas.json'),
-        fetchJson<RoomData[]>('rooms.json'),
-        fetchJson<EnemyData[]>('enemies.json'),
-        fetchJson<ItemData[]>('items.json'),
-        fetchItemIcons(),
-        fetchEnemyIcons(),
-        fetchSpawns(),
-      ]);
+      const [areas, rooms, enemies, items, itemIcons, enemyIcons, spawns, fetchedSpells] =
+        await Promise.all([
+          fetchJson<AreaData[]>('areas.json'),
+          fetchJson<RoomData[]>('rooms.json'),
+          fetchJson<EnemyData[]>('enemies.json'),
+          fetchJson<ItemData[]>('items.json'),
+          fetchItemIcons(),
+          fetchEnemyIcons(),
+          fetchSpawns(),
+          fetchSpells(),
+        ]);
 
       if (!Array.isArray(areas) || areas.length !== 30) {
         throw new Error(`Expected 30 areas, received ${areas?.length ?? 0}`);
@@ -236,7 +305,10 @@ export function loadData(): Promise<DataBundle> {
         throw new Error(`Expected the item database, received ${items?.length ?? 0} items`);
       }
 
-      return buildIndexes(areas, rooms, enemies, items, itemIcons, enemyIcons, spawns);
+      const spells =
+        fetchedSpells.length > 0 ? fetchedSpells : deriveSpellsFromItems(items);
+
+      return buildIndexes(areas, rooms, enemies, items, itemIcons, enemyIcons, spawns, spells);
     })().catch((err) => {
       // Allow a retry after a transient network failure.
       bundlePromise = null;

@@ -711,6 +711,31 @@ button:disabled {
   flex-shrink: 0;
 }
 
+.badge-psp {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 8px 2px 7px;
+  border-radius: 999px;
+  background: rgba(167, 139, 250, 0.14);
+  color: #c4b5fd;
+  border: 1px solid rgba(167, 139, 250, 0.4);
+  font-size: 9.5px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.badge-psp::before {
+  content: '';
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: currentColor;
+  box-shadow: 0 0 0 2px rgba(167, 139, 250, 0.18);
+  flex-shrink: 0;
+}
+
 .badge-gold {
   background: rgba(212, 175, 55, 0.16);
   color: var(--gold-bright);
@@ -1535,6 +1560,61 @@ button:disabled {
   vertical-align: top;
 }
 
+/* Spells reference table (Codex > Spells) */
+.spells-input-cell {
+  min-width: 180px;
+}
+
+.spells-input {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.5;
+  color: var(--text-primary);
+}
+
+.spells-input-plain {
+  font-size: 10.5px;
+  color: var(--text-muted);
+  margin-top: 3px;
+}
+
+.spells-mp {
+  white-space: nowrap;
+}
+
+.spells-notes {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-top: 3px;
+  max-width: 240px;
+}
+
+.spells-footnote {
+  flex-shrink: 0;
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.45;
+  color: var(--text-muted);
+}
+
+.spells-version-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 5px;
+}
+
+.spells-version-pills .badge-saturn {
+  margin-left: 0;
+}
+
+.spells-asterisk {
+  color: var(--gold-bright);
+  font-weight: 700;
+}
+
 .coord-link {
   display: inline-flex;
   align-items: center;
@@ -1678,6 +1758,59 @@ button:disabled {
   flex: 1;
   font-size: 12px;
   line-height: 1.4;
+}
+
+/* Locate notifications: long pill under the notch at the top. */
+.toast-stack-locate {
+  position: fixed;
+  top: calc(var(--safe-top) + 10px);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 85;
+  width: min(360px, calc(100vw - 48px));
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  pointer-events: none;
+}
+
+.toast-locate {
+  border-radius: 20px;
+  padding: 8px 8px 8px 14px;
+  border-color: rgba(212, 175, 55, 0.55);
+}
+
+.toast-locate .toast-icon {
+  color: var(--gold-bright);
+}
+
+.toast-locate-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+  flex: 1;
+  min-width: 0;
+  text-align: center;
+}
+
+.toast-locate-title {
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.toast-locate-sub {
+  font-size: 12px;
+  line-height: 1.35;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .toast-close {

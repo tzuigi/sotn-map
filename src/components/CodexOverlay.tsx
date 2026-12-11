@@ -1,9 +1,9 @@
 import { lazy, Suspense, useEffect, type ComponentType } from 'react';
-import { BookOpen, Grid, Package, Skull, X } from 'lucide-react';
+import { BookOpen, Grid, Package, ScrollText, Skull, X } from 'lucide-react';
 import type { TrackerApi } from '../hooks/useTracker';
 import type { EnemyData } from '../types';
 
-export type CodexTab = 'areas' | 'items' | 'bestiary';
+export type CodexTab = 'areas' | 'items' | 'spells' | 'bestiary';
 
 interface CodexOverlayProps {
   open: boolean;
@@ -30,10 +30,14 @@ const ItemsView = lazy(() =>
 const BestiaryView = lazy(() =>
   import('./BestiaryView').then((module) => ({ default: module.BestiaryView }))
 );
+const SpellsView = lazy(() =>
+  import('./SpellsView').then((module) => ({ default: module.SpellsView }))
+);
 
 const TABS: { id: CodexTab; label: string; icon: ComponentType<{ size?: number }> }[] = [
   { id: 'areas', label: 'Areas', icon: Grid },
   { id: 'items', label: 'Items', icon: Package },
+  { id: 'spells', label: 'Spells', icon: ScrollText },
   { id: 'bestiary', label: 'Bestiary', icon: Skull },
 ];
 
@@ -123,6 +127,9 @@ export function CodexOverlay({
                 onJumpToEnemy={onNavigateToEnemy}
                 initialSearch={seed}
               />
+            )}
+            {tab === 'spells' && (
+              <SpellsView key={`spells-${nonce}`} initialSearch={seed} />
             )}
             {tab === 'bestiary' && (
               <BestiaryView

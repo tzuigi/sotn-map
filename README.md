@@ -25,8 +25,10 @@ rooms where everything lives in v1.5.
   interactions, bosses, enemy tables with drop percentages (recomputed from
   your LCK/Arcana and the PS1/Saturn balance setting), and detailed
   secrets & breakable-wall notes.
-- **Codex** — searchable Areas / Items / Bestiary views: 327 items (with
-  speed/range/specials), 165 enemies with stats, drops and resistances.
+- **Codex** — searchable Areas / Items / Spells / Bestiary views: 327 items
+  (with speed/range/specials and enriched effect notes), the Alucard and
+  Maria spell lists with inputs/MP/effects, 165 enemies with stats, drops and
+  resistances.
 - **Locate** — "Locate" on any enemy or item pinpoints its rooms and opens
   the current room/area sheet there: disc-derived spawn rooms parsed from the
   v1.5 stage binaries (`public/data/spawns.json`, 134/165 enemies incl. 16/17

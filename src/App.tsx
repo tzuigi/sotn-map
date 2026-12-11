@@ -185,7 +185,10 @@ export function App() {
       setHighlightedAreaIds(new Set());
       setSelection({ kind: 'area', id: room.areaId });
       setFocusRoomRequest({ roomId, nonce: Date.now() });
-      if (label) pushToast(`Locating ${label}.`, 'info');
+      if (label) {
+        const areaName = data?.areaById.get(room.areaId)?.name ?? 'the castle';
+        pushToast(`Locating ${label}...\nFound in 1 room(s) in ${areaName}.`, 'locate');
+      }
     },
     [data, ensureScopeForCastle, pushToast]
   );
@@ -283,8 +286,8 @@ export function App() {
         const suffix =
           roomIds.length > targets.length ? ` (showing first ${targets.length})` : '';
         pushToast(
-          `Locating ${enemy.name} — ${roomIds.length} room(s)${where}${suffix}.`,
-          'info'
+          `Locating ${enemy.name}...\nFound in ${roomIds.length} room(s)${where}${suffix}.`,
+          'locate'
         );
         return true;
       };
@@ -309,8 +312,8 @@ export function App() {
           setSelection({ kind: 'area', id: currentAreaId });
           setFocusAreaRequest({ areaId: currentAreaId, nonce: Date.now() });
           pushToast(
-            `Locating ${enemy.name} — it roams the ${currentArea.name}.`,
-            'info'
+            `Locating ${enemy.name}...\nIt roams the ${currentArea.name}.`,
+            'locate'
           );
           return;
         }
@@ -330,7 +333,7 @@ export function App() {
         setHighlightedAreaIds(new Set(enemy.areas));
         setSelection({ kind: 'area', id: enemy.areas[0] });
         setFocusAreaRequest({ areaId: enemy.areas[0], nonce: Date.now() });
-        pushToast(`Locating ${enemy.name} on the map.`, 'info');
+        pushToast(`Locating ${enemy.name}...\nShowing its areas on the map.`, 'locate');
       }
     },
     [data, ensureScopeForCastle, pushToast, selection, updateSettings]
@@ -339,6 +342,9 @@ export function App() {
   // Item locate mirrors enemy locate: close codex/search, open the current
   // details sheet on the item's room, focus + highlight it on the map.
   // Drop-only items (no pickup rooms) fall back to locating a dropping enemy.
+  // Multi-castle items are located in ONE castle only (never widen to
+  // scope 'both'): prefer the current scope's castle, or — in 'both' — the
+  // castle of the currently selected area, else the first location's castle.
   const locateItemOnMap = useCallback(
     (item: ItemData) => {
       if (!data) return;
@@ -362,23 +368,47 @@ export function App() {
       setCodex((prev) => ({ ...prev, open: false }));
       setLayersOpen(false);
       setSearchOpen(false);
-      const targets = roomIds.slice(0, 12);
+      const currentAreaId =
+        selection?.kind === 'area'
+          ? selection.id
+          : selection?.kind === 'room'
+            ? data.roomById.get(selection.id)?.areaId
+            : undefined;
+      const currentAreaCastle = currentAreaId
+        ? data.areaById.get(currentAreaId)?.castle
+        : undefined;
+      const preferredCastle: CastleSide | undefined =
+        settings.scope === 'normal' || settings.scope === 'inverted'
+          ? settings.scope
+          : currentAreaCastle;
+      const firstLocationRoom = data.roomById.get(roomIds[0]);
+      if (!firstLocationRoom) return;
+      const chosenCastle: CastleSide =
+        preferredCastle &&
+        roomIds.some((id) => data.roomById.get(id)?.castle === preferredCastle)
+          ? preferredCastle
+          : firstLocationRoom.castle;
+      const chosenRoomIds = roomIds.filter(
+        (id) => data.roomById.get(id)?.castle === chosenCastle
+      );
+      const targets = chosenRoomIds.slice(0, 12);
       const firstRoom = data.roomById.get(targets[0]);
       if (!firstRoom) return;
-      const castles = new Set(targets.map((id) => data.roomById.get(id)?.castle));
-      if (castles.size > 1) {
-        updateSettings({ scope: 'both' });
-      } else {
-        ensureScopeForCastle(firstRoom.castle);
-      }
+      ensureScopeForCastle(chosenCastle);
       setHighlightedRoomIds(new Set(targets));
       setHighlightedAreaIds(new Set());
       setSelection({ kind: 'area', id: firstRoom.areaId });
       setFocusRoomRequest({ roomId: firstRoom.id, nonce: Date.now() });
       const areaName = data.areaById.get(firstRoom.areaId)?.name ?? 'the castle';
-      pushToast(`Locating ${item.name} — ${roomIds.length} room(s) in ${areaName}.`, 'info');
+      const otherCastleCount = roomIds.length - chosenRoomIds.length;
+      const otherCastleSuffix =
+        otherCastleCount > 0 ? ` (+${otherCastleCount} in the other castle)` : '';
+      pushToast(
+        `Locating ${item.name}...\nFound in ${chosenRoomIds.length} room(s) in ${areaName}${otherCastleSuffix}.`,
+        'locate'
+      );
     },
-    [data, ensureScopeForCastle, locateEnemyOnMap, pushToast, updateSettings]
+    [data, ensureScopeForCastle, locateEnemyOnMap, pushToast, selection, settings.scope]
   );
 
   const handleNavigateToItem = useCallback(

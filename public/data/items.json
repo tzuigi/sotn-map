@@ -11,7 +11,7 @@
     "speed": "Very Fast",
     "range": "2.1",
     "specials": "←→ + attack",
-    "notes": "",
+    "notes": "Its command slash works even in midair (ATT 5).",
     "version": "PS1",
     "locations": [
       {
@@ -77,7 +77,7 @@
     "speed": "Very Fast",
     "range": "1.8",
     "specials": "",
-    "notes": "",
+    "notes": "Its attack sweeps diagonally upward.",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -100,7 +100,7 @@
     "speed": "Normal",
     "range": "2.6",
     "specials": "↓↘→ + attack",
-    "notes": "",
+    "notes": "The command unleashes a flurry of strikes (ATT 15).",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -128,7 +128,7 @@
     "speed": "Normal",
     "range": "2.6",
     "specials": "↓↘→ + attack",
-    "notes": "",
+    "notes": "The command unleashes a flurry of strikes (ATT 40). Built to work well on werebeast-type foes.",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -151,7 +151,7 @@
     "speed": "Slow",
     "range": "2.7",
     "specials": "↓↘→ + attack",
-    "notes": "",
+    "notes": "The command throws the blade as a projectile.",
     "version": "PS1",
     "locations": [
       {
@@ -184,7 +184,7 @@
     "speed": "Very Fast",
     "range": "2.2",
     "specials": "←→ + attack",
-    "notes": "",
+    "notes": "The second strike of its combo is a slash. Its command slash works even in midair (ATT 15).",
     "version": "PS1",
     "locations": [
       {
@@ -217,7 +217,7 @@
     "speed": "Normal",
     "range": "2.6",
     "specials": "↓↘→ + attack",
-    "notes": "",
+    "notes": "A hit can freeze an enemy solid, and the following hit destroys it.",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -240,7 +240,7 @@
     "speed": "Very Slow",
     "range": "2.6",
     "specials": "↓↘→ + attack",
-    "notes": "",
+    "notes": "The command attack also creates several $1 coins. Victims can be transformed into jewels.",
     "version": "PS1",
     "locations": [
       {
@@ -640,7 +640,7 @@
     "speed": "Normal",
     "range": "3.5",
     "specials": "↓↘→ + attack",
-    "notes": "",
+    "notes": "Damage is doubled while Alucard is in Dark Metamorphosis form. The command strike carries a Dark Metamorphosis-style effect (ATT 40; it does not count toward that spell's healing bonus).",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -663,7 +663,7 @@
     "speed": "Normal",
     "range": "3.5",
     "specials": "",
-    "notes": "",
+    "notes": "A black blade presented as strong against holy power.",
     "version": "PS1",
     "locations": [
       {
@@ -690,7 +690,7 @@
     "speed": "Normal",
     "range": "3.5",
     "specials": "↓↘→ + attack",
-    "notes": "",
+    "notes": "The command launches a delayed strike (ATT 40, 5 MP).",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -713,7 +713,7 @@
     "speed": "Normal",
     "range": "3.5",
     "specials": "↓↘→ + attack",
-    "notes": "",
+    "notes": "The command launches a delayed strike (ATT 40, 5 MP).",
     "version": "PS1",
     "locations": [],
     "droppedBy": []
@@ -730,7 +730,7 @@
     "speed": "Normal",
     "range": "3.5",
     "specials": "↓↘→ + attack",
-    "notes": "",
+    "notes": "The command launches a delayed strike (ATT 40, 5 MP).",
     "version": "PS1",
     "locations": [
       {
@@ -763,7 +763,7 @@
     "speed": "Normal",
     "range": "3.5",
     "specials": "↓↘→ + attack",
-    "notes": "",
+    "notes": "The command launches a delayed strike (ATT 35, 5 MP). The cross-shaped guard makes it especially effective against undead foes.",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -880,7 +880,7 @@
     "speed": "Normal",
     "range": "3.5",
     "specials": "↓↘→ + attack",
-    "notes": "",
+    "notes": "The command opens with a fire burst before the melee blow (ATT 60, 5 MP).",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -935,7 +935,7 @@
     "speed": "Normal",
     "range": "3.5",
     "specials": "",
-    "notes": "",
+    "notes": "Hits drain the victim's soul, in the manner of Soul Steal.",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -958,7 +958,7 @@
     "speed": "Normal",
     "range": "3.5",
     "specials": "",
-    "notes": "",
+    "notes": "Paired with a shield, it enables the shield combination effects listed on the shield entries.",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -981,7 +981,7 @@
     "speed": "Fast",
     "range": "3.5",
     "specials": "↓↘→ + attack",
-    "notes": "",
+    "notes": "The command blinks Alucard forward for two cuts, then returns him to place (ATT 50, 5 MP).",
     "version": "PS1",
     "locations": [
       {
@@ -1008,7 +1008,7 @@
     "speed": "Fast",
     "range": "3.5",
     "specials": "",
-    "notes": "",
+    "notes": "Worn together with the matching Alucart mail and shield, Luck rises by 30.",
     "version": "PS1",
     "locations": [
       {
@@ -1058,7 +1058,7 @@
     "speed": "Very Fast",
     "range": "5.0",
     "specials": "",
-    "notes": "",
+    "notes": "A single swing can connect four hits.",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -1081,7 +1081,7 @@
     "speed": "Normal",
     "range": "3.5",
     "specials": "",
-    "notes": "",
+    "notes": "Its Attack value climbs by 1 for each hour of play.",
     "version": "PS1",
     "locations": [
       {
@@ -1108,7 +1108,7 @@
     "speed": "Normal",
     "range": "3.5",
     "specials": "",
-    "notes": "",
+    "notes": "Its Attack mirrors the familiar's current level, and it can be wielded once that familiar reaches level 50 or above; the familiar cannot remain summoned while it is wielded.",
     "version": "PS1",
     "locations": [],
     "droppedBy": []
@@ -1152,7 +1152,7 @@
     "speed": "Normal",
     "range": "4.7",
     "specials": "",
-    "notes": "",
+    "notes": "Two can be thrown at once; holding forward during the throw sends it farther.",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -1175,7 +1175,7 @@
     "speed": "Very Slow",
     "range": "7.8",
     "specials": "",
-    "notes": "",
+    "notes": "Holding forward extends its flight; throwing two together triggers a stronger special strike (ATT 50, 5 MP).",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -1221,7 +1221,7 @@
     "speed": "Fast",
     "range": "1.6",
     "specials": "",
-    "notes": "",
+    "notes": "In midair, down-diagonal + attack kicks; holding the attack button guards in place.",
     "version": "PS1",
     "locations": [
       {
@@ -1254,7 +1254,7 @@
     "speed": "Normal",
     "range": "1.2",
     "specials": "",
-    "notes": "",
+    "notes": "Made for uppercut strikes.",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -1277,7 +1277,7 @@
     "speed": "Fast",
     "range": "1.6",
     "specials": "",
-    "notes": "",
+    "notes": "In midair, down-diagonal + attack kicks; holding the attack button guards in place.",
     "version": "PS1",
     "locations": [
       {
@@ -1310,7 +1310,7 @@
     "speed": "Fast",
     "range": "1.6",
     "specials": "←→ + attack",
-    "notes": "",
+    "notes": "In midair, down-diagonal + attack kicks; holding the attack button guards in place. The command is a barrage of punches (ATT 40).",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -1333,7 +1333,7 @@
     "speed": "Fast",
     "range": "1.6",
     "specials": "Both",
-    "notes": "",
+    "notes": "In midair, down-diagonal + attack kicks; holding the attack button guards in place. Its two commands are a midair-capable punching flurry (ATT 70) and a fireball (ATT 40 Fire).",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -1406,7 +1406,7 @@
     "speed": "Slow",
     "range": "3.0",
     "specials": "←→ + attack",
-    "notes": "",
+    "notes": "With a shield equipped, Attack rises by 5 and the shield gains Defense 2; paired shields also unlock combination techniques. The command deploys a stationary shield hovering in front of Alucard.",
     "version": "PS1",
     "locations": [
       {
@@ -1433,7 +1433,7 @@
     "speed": "Fast",
     "range": "2.6",
     "specials": "←→ + attack",
-    "notes": "",
+    "notes": "The command is a reinforced normal strike (ATT 27).",
     "version": "PS1",
     "locations": [
       {
@@ -1460,7 +1460,7 @@
     "speed": "Fast",
     "range": "3.5",
     "specials": "←→ + attack",
-    "notes": "",
+    "notes": "The command is a reinforced normal strike (ATT 35).",
     "version": "PS1",
     "locations": [
       {
@@ -1487,7 +1487,7 @@
     "speed": "Normal",
     "range": "2.6",
     "specials": "↓↘→ + attack",
-    "notes": "",
+    "notes": "The command sends five crescents flying forward from behind Alucard (ATT 35, 4 MP).",
     "version": "PS1",
     "locations": [
       {
@@ -1537,7 +1537,7 @@
     "speed": "Normal",
     "range": "3.8",
     "specials": "",
-    "notes": "",
+    "notes": "Alucard remains in Dark Metamorphosis while wielding it; its power grows as it absorbs blood, and the swing animation changes as it strengthens.",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -1570,7 +1570,7 @@
     "speed": "Very Slow",
     "range": "2.8",
     "specials": "",
-    "notes": "",
+    "notes": "Its swing sometimes fails outright, as though the blade were cursed.",
     "version": "PS1",
     "locations": [
       {
@@ -1636,7 +1636,7 @@
     "speed": "Fast",
     "range": "2.2",
     "specials": "",
-    "notes": "",
+    "notes": "Lands two consecutive hits.",
     "version": "PS1",
     "locations": [
       {
@@ -1663,7 +1663,7 @@
     "speed": "Slow",
     "range": "3.5",
     "specials": "←→ + attack",
-    "notes": "",
+    "notes": "The command is a lunging strike usable even in midair (ATT 44, 5 MP).",
     "version": "PS1",
     "locations": [
       {
@@ -1696,7 +1696,7 @@
     "speed": "Slow",
     "range": "3.6",
     "specials": "",
-    "notes": "",
+    "notes": "Calls a random warrior, or a group of warriors (5 MP).",
     "version": "PS1",
     "locations": [
       {
@@ -1723,7 +1723,7 @@
     "speed": "Slow",
     "range": "4.2",
     "specials": "←→ + attack",
-    "notes": "",
+    "notes": "The command is a lunging strike usable even in midair (ATT 56, 5 MP).",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -1746,7 +1746,7 @@
     "speed": "Normal",
     "range": "3.5",
     "specials": "←→ + attack",
-    "notes": "",
+    "notes": "The command lands repeated hits (ATT 50); pressing Down before attacking strikes low instead.",
     "version": "PS1",
     "locations": [
       {
@@ -1779,7 +1779,7 @@
     "speed": "Slow",
     "range": "4.2",
     "specials": "←→ + attack",
-    "notes": "",
+    "notes": "The command is a lunging strike usable even in midair (ATT 60, 5 MP).",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -1802,7 +1802,7 @@
     "speed": "Very Slow",
     "range": "3.5",
     "specials": "",
-    "notes": "",
+    "notes": "Every attack lunges, and it cannot strike low targets.",
     "version": "PS1",
     "locations": [
       {
@@ -1835,7 +1835,7 @@
     "speed": "Slow",
     "range": "4.2",
     "specials": "←→ + attack",
-    "notes": "",
+    "notes": "The command is a lunging strike usable even in midair (ATT 68, 5 MP).",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -1858,7 +1858,7 @@
     "speed": "Normal",
     "range": "3.5",
     "specials": "Both",
-    "notes": "",
+    "notes": "Its commands are a teleport slash (ATT 130) and repeated midair-capable hits (ATT 100).",
     "version": "PS1",
     "locations": [
       {
@@ -1908,7 +1908,7 @@
     "speed": "Very Fast",
     "range": "2.5",
     "specials": "",
-    "notes": "",
+    "notes": "Lands three hits.",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -1931,7 +1931,7 @@
     "speed": "Normal",
     "range": "3.8",
     "specials": "↓↘→ + attack",
-    "notes": "",
+    "notes": "The command is a teleport slash (ATT 200).",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -1954,7 +1954,7 @@
     "speed": "Very Slow",
     "range": "",
     "specials": "",
-    "notes": "",
+    "notes": "When used, it damages every enemy on screen.",
     "version": "PS1",
     "locations": [
       {
@@ -2001,7 +2001,7 @@
     "speed": "Very Slow",
     "range": "",
     "specials": "",
-    "notes": "",
+    "notes": "When used, it damages every enemy on screen.",
     "version": "PS1",
     "locations": [
       {
@@ -2058,7 +2058,7 @@
     "speed": "Very Slow",
     "range": "",
     "specials": "",
-    "notes": "",
+    "notes": "When used, it damages every enemy on screen.",
     "version": "PS1",
     "locations": [
       {
@@ -2091,7 +2091,7 @@
     "speed": "Very Slow",
     "range": "",
     "specials": "",
-    "notes": "",
+    "notes": "Repeatedly strikes every enemy on screen.",
     "version": "PS1",
     "locations": [
       {
@@ -2136,7 +2136,7 @@
     "speed": "Very Slow",
     "range": "",
     "specials": "",
-    "notes": "",
+    "notes": "A coin flip decides the outcome: heads unleashes Soul Steal on every enemy, tails calls lightning down onto the coin.",
     "version": "PS1",
     "locations": [
       {
@@ -2210,7 +2210,7 @@
     "speed": "Very Fast",
     "range": "",
     "specials": "",
-    "notes": "",
+    "notes": "The vial itself is harmless; the summoned merman breathes fire.",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -2238,7 +2238,7 @@
     "speed": "Very Fast",
     "range": "",
     "specials": "",
-    "notes": "",
+    "notes": "The vial itself is harmless; the summoned bat charges forward and the vial can open midair.",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -2261,7 +2261,7 @@
     "speed": "Very Fast",
     "range": "",
     "specials": "",
-    "notes": "",
+    "notes": "The vial itself is harmless; the summoned skeleton lobs bones in an arc.",
     "version": "PS1",
     "locations": [
       {
@@ -2318,7 +2318,7 @@
     "speed": "Very Fast",
     "range": "",
     "specials": "",
-    "notes": "",
+    "notes": "Launches a delayed projectile that travels forward.",
     "version": "PS1",
     "locations": [
       {
@@ -2397,7 +2397,7 @@
     "speed": "Fast",
     "range": "",
     "specials": "",
-    "notes": "",
+    "notes": "Thrown in a slight arc.",
     "version": "PS1",
     "locations": [
       {
@@ -2445,7 +2445,7 @@
     "speed": "Very Fast",
     "range": "",
     "specials": "",
-    "notes": "",
+    "notes": "The thrown boomerang curves upward and returns in flight.",
     "version": "PS1",
     "locations": [
       {
@@ -2487,7 +2487,7 @@
     "speed": "Very Fast",
     "range": "",
     "specials": "",
-    "notes": "",
+    "notes": "The thrown boomerang curves upward and returns in flight.",
     "version": "PS1",
     "locations": [
       {
@@ -2529,7 +2529,7 @@
     "speed": "Fast",
     "range": "",
     "specials": "",
-    "notes": "",
+    "notes": "Travels forward while spiralling outward.",
     "version": "PS1",
     "locations": [
       {
@@ -2574,7 +2574,7 @@
     "speed": "Very Fast",
     "range": "",
     "specials": "",
-    "notes": "",
+    "notes": "Meant to be hurled straight forward.",
     "version": "PS1",
     "locations": [
       {
@@ -2648,7 +2648,7 @@
     "speed": "Very Fast",
     "range": "",
     "specials": "",
-    "notes": "",
+    "notes": "Meant to be hurled straight forward.",
     "version": "PS1",
     "locations": [
       {
@@ -2681,7 +2681,7 @@
     "speed": "Very Fast",
     "range": "",
     "specials": "",
-    "notes": "",
+    "notes": "Meant to be hurled straight forward.",
     "version": "PS1",
     "locations": [
       {
@@ -2723,7 +2723,7 @@
     "speed": "Very Fast",
     "range": "",
     "specials": "",
-    "notes": "",
+    "notes": "Meant to be hurled straight forward.",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -2746,7 +2746,7 @@
     "speed": "Fast",
     "range": "",
     "specials": "",
-    "notes": "",
+    "notes": "Launched in an arc, it bounces along surfaces.",
     "version": "PS1",
     "locations": [
       {
@@ -2797,7 +2797,7 @@
     "speed": "Slow",
     "range": "",
     "specials": "",
-    "notes": "",
+    "notes": "Bursts into a pillar of flame on impact.",
     "version": "PS1",
     "locations": [
       {
@@ -2862,7 +2862,7 @@
     "speed": "Very Slow",
     "range": "",
     "specials": "",
-    "notes": "",
+    "notes": "Lobbed in an arc, it detonates after a delay and can fizzle out without exploding.",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -2886,7 +2886,7 @@
     "int": null,
     "lck": null,
     "element": "",
-    "notes": "",
+    "notes": "Pairing it with the Shield Rod grants a Defence-up effect (DEF +20) for 10 MP.",
     "version": "PS1",
     "locations": [
       {
@@ -2925,7 +2925,7 @@
     "int": null,
     "lck": null,
     "element": "HIT",
-    "notes": "",
+    "notes": "Successful blocks briefly make Alucard invincible; with the Shield Rod, two large swords strike ahead of him (ATT 40, 20 MP).",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -2949,7 +2949,7 @@
     "int": null,
     "lck": null,
     "element": "",
-    "notes": "",
+    "notes": "With the Shield Rod: Offence-up, ATT +20 (10 MP).",
     "version": "PS1",
     "locations": [
       {
@@ -2983,7 +2983,7 @@
     "int": null,
     "lck": null,
     "element": "HIT",
-    "notes": "",
+    "notes": "With the Shield Rod, an AxeLord is summoned to charge (ATT 20, 20 MP).",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -3007,7 +3007,7 @@
     "int": null,
     "lck": null,
     "element": "Fire",
-    "notes": "",
+    "notes": "Fire cannot harm the wearer; with the Shield Rod, three attacking dragons are summoned (ATT 70, 50 MP).",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -3031,7 +3031,7 @@
     "int": null,
     "lck": null,
     "element": "",
-    "notes": "",
+    "notes": "With the Shield Rod, protection from Darkness is granted (40 MP).",
     "version": "PS1",
     "locations": [
       {
@@ -3059,7 +3059,7 @@
     "int": null,
     "lck": null,
     "element": "",
-    "notes": "",
+    "notes": "Each blocked hit produces a heart; with the Shield Rod, protection from Fire and Thunder is granted (10 MP).",
     "version": "PS1",
     "locations": [
       {
@@ -3087,7 +3087,7 @@
     "int": null,
     "lck": null,
     "element": "",
-    "notes": "",
+    "notes": "Pairing it with the Shield Rod grants an Intelligence-up effect (INT +20) for 10 MP.",
     "version": "PS1",
     "locations": [
       {
@@ -3115,7 +3115,7 @@
     "int": null,
     "lck": null,
     "element": "HIT",
-    "notes": "",
+    "notes": "With the Shield Rod, a skull is summoned and fires a laser (ATT 100, 40 MP).",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -3154,7 +3154,7 @@
     "int": null,
     "lck": null,
     "element": "HIT",
-    "notes": "",
+    "notes": "With the Shield Rod, it strikes everything on screen (ATT 30, 30 MP).",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -3183,7 +3183,7 @@
     "int": null,
     "lck": null,
     "element": "Stone",
-    "notes": "",
+    "notes": "With the Shield Rod, a Medusa head is summoned and fires a homing laser (ATT 0, 30 MP).",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -3212,7 +3212,7 @@
     "int": null,
     "lck": null,
     "element": "",
-    "notes": "",
+    "notes": "With the Shield Rod (20 MP): the shield gains ATT 255, its hits trigger Soul Steal, grant a heart, and briefly protect Alucard per hit.",
     "version": "PS1",
     "locations": [
       {
@@ -3240,7 +3240,7 @@
     "int": null,
     "lck": null,
     "element": "",
-    "notes": "",
+    "notes": "Worn together with the matching Alucart mail and sword, Luck rises by 30; pairing it with the Shield Rod has no effect (10 MP).",
     "version": "PS1",
     "locations": [
       {
@@ -3532,7 +3532,7 @@
     "int": 5,
     "lck": null,
     "element": "",
-    "notes": "",
+    "notes": "Lets Alucard see past magical curses.",
     "version": "PS1",
     "locations": [
       {
@@ -3560,7 +3560,7 @@
     "int": 6,
     "lck": null,
     "element": "",
-    "notes": "",
+    "notes": "HP recovery is tied to holy damage.",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -3584,7 +3584,7 @@
     "int": 7,
     "lck": null,
     "element": "",
-    "notes": "",
+    "notes": "The wearer is immune to curses.",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -3608,7 +3608,7 @@
     "int": 8,
     "lck": null,
     "element": "",
-    "notes": "",
+    "notes": "Provides a large HP recovery tied to cat damage.",
     "version": "PS1",
     "locations": [
       {
@@ -3636,7 +3636,7 @@
     "int": 10,
     "lck": null,
     "element": "",
-    "notes": "",
+    "notes": "HP recovery is tied to fire damage.",
     "version": "PS1",
     "locations": [
       {
@@ -3664,7 +3664,7 @@
     "int": 10,
     "lck": null,
     "element": "",
-    "notes": "",
+    "notes": "HP recovery is tied to lightning damage.",
     "version": "PS1",
     "locations": [
       {
@@ -3692,7 +3692,7 @@
     "int": 10,
     "lck": null,
     "element": "",
-    "notes": "",
+    "notes": "HP recovery is tied to ice damage.",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -3716,7 +3716,7 @@
     "int": 10,
     "lck": null,
     "element": "",
-    "notes": "",
+    "notes": "HP recovery is tied to poison damage.",
     "version": "PS1",
     "locations": [
       {
@@ -3786,7 +3786,7 @@
     "int": null,
     "lck": null,
     "element": "",
-    "notes": "",
+    "notes": "Halves the Defense value of enemies.",
     "version": "PS1",
     "locations": [
       {
@@ -3911,7 +3911,7 @@
     "int": null,
     "lck": null,
     "element": "",
-    "notes": "",
+    "notes": "The polished surface helps resist petrification.",
     "version": "PS1",
     "locations": [
       {
@@ -3968,7 +3968,7 @@
     "int": null,
     "lck": null,
     "element": "",
-    "notes": "",
+    "notes": "Fire-based attacks are resisted more strongly while worn.",
     "version": "PS1",
     "locations": [
       {
@@ -4012,7 +4012,7 @@
     "int": null,
     "lck": null,
     "element": "",
-    "notes": "",
+    "notes": "HP gradually returns while Alucard is walking.",
     "version": "PS1",
     "locations": [
       {
@@ -4086,7 +4086,7 @@
     "int": null,
     "lck": null,
     "element": "",
-    "notes": "",
+    "notes": "Evil-aligned attacks reportedly cannot harm the wearer.",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -4154,7 +4154,7 @@
     "int": null,
     "lck": null,
     "element": "",
-    "notes": "",
+    "notes": "Ice-based attacks are resisted more strongly while worn.",
     "version": "PS1",
     "locations": [
       {
@@ -4188,7 +4188,7 @@
     "int": null,
     "lck": null,
     "element": "",
-    "notes": "",
+    "notes": "Lightning-based attacks are resisted more strongly while worn.",
     "version": "PS1",
     "locations": [
       {
@@ -4256,7 +4256,7 @@
     "int": null,
     "lck": null,
     "element": "",
-    "notes": "",
+    "notes": "Holy-based attacks are resisted more strongly while worn.",
     "version": "PS1",
     "locations": [
       {
@@ -4284,7 +4284,7 @@
     "int": 1,
     "lck": null,
     "element": "",
-    "notes": "",
+    "notes": "Special-weapon Attack rises by 10 while worn.",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -4308,7 +4308,7 @@
     "int": null,
     "lck": null,
     "element": "",
-    "notes": "",
+    "notes": "Floor spikes cannot harm the wearer.",
     "version": "PS1",
     "locations": [
       {
@@ -4336,7 +4336,7 @@
     "int": null,
     "lck": null,
     "element": "",
-    "notes": "",
+    "notes": "Taking damage temporarily raises Defense by 20.",
     "version": "PS1",
     "locations": [
       {
@@ -4398,7 +4398,7 @@
     "int": null,
     "lck": null,
     "element": "",
-    "notes": "",
+    "notes": "The wearer becomes an Axe Knight; its attacks use base ATT 30 CUT damage and work in the manner of a spell.",
     "version": "PS1",
     "locations": [
       {
@@ -4444,7 +4444,7 @@
     "int": 1,
     "lck": null,
     "element": "",
-    "notes": "",
+    "notes": "Spell and familiar Attack receive a 50% bonus while worn.",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -4468,7 +4468,7 @@
     "int": null,
     "lck": null,
     "element": "",
-    "notes": "",
+    "notes": "Also listed as resisting fire, thunder and ice attacks.",
     "version": "PS1",
     "locations": [
       {
@@ -4496,7 +4496,7 @@
     "int": null,
     "lck": null,
     "element": "",
-    "notes": "",
+    "notes": "Worn together with the matching Alucart sword and shield, Luck rises by 30. Its description claims resistance to fire, thunder and ice, though the source marks that claim with a question mark.",
     "version": "PS1",
     "locations": [
       {
@@ -4548,7 +4548,7 @@
     "int": -5,
     "lck": null,
     "element": "",
-    "notes": "",
+    "notes": "Defense rises by 1 for every 60 rooms explored, up to a maximum of DEF 31.",
     "version": "PS1",
     "locations": [
       {
@@ -4640,7 +4640,7 @@
     "int": null,
     "lck": -1,
     "element": "",
-    "notes": "",
+    "notes": "Damage taken is converted into hearts.",
     "version": "PS1",
     "locations": [
       {
@@ -4724,7 +4724,7 @@
     "int": null,
     "lck": null,
     "element": "",
-    "notes": "",
+    "notes": "Cloak color can be changed from the System menu.",
     "version": "PS1",
     "locations": [],
     "droppedBy": []
@@ -4953,7 +4953,7 @@
     "int": 5,
     "lck": 5,
     "element": "",
-    "notes": "",
+    "notes": "Its bonuses apply only from 6 PM to 6 AM on the in-game clock, with midnight at 0:00:00.",
     "version": "PS1",
     "locations": [
       {
@@ -4981,7 +4981,7 @@
     "int": 5,
     "lck": 5,
     "element": "",
-    "notes": "",
+    "notes": "Its bonuses apply only from 6 AM to 6 PM on the in-game clock, with midnight at 0:00:00.",
     "version": "PS1",
     "locations": [
       {
@@ -5085,7 +5085,7 @@
     "int": null,
     "lck": null,
     "element": "",
-    "notes": "",
+    "notes": "Potions and High Potions restore 50% more HP while it is equipped.",
     "version": "PS1",
     "locations": [
       {
@@ -5113,7 +5113,7 @@
     "int": null,
     "lck": null,
     "element": "",
-    "notes": "",
+    "notes": "Healing received from Dark Metamorphosis is doubled.",
     "version": "PS1",
     "locations": [
       {
@@ -5141,7 +5141,7 @@
     "int": null,
     "lck": null,
     "element": "",
-    "notes": "",
+    "notes": "Heart expenditure is reduced while equipped.",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -5165,7 +5165,7 @@
     "int": null,
     "lck": null,
     "element": "",
-    "notes": "",
+    "notes": "Heart consumption is halved; equipping two reduces it to one-third.",
     "version": "PS1",
     "locations": [
       {
@@ -5199,7 +5199,7 @@
     "int": null,
     "lck": null,
     "element": "",
-    "notes": "",
+    "notes": "MP regeneration rate is doubled.",
     "version": "PS1",
     "locations": [
       {
@@ -5236,7 +5236,7 @@
     "int": null,
     "lck": null,
     "element": "",
-    "notes": "",
+    "notes": "Quietly adds height to the wearer.",
     "version": "PS1",
     "locations": [
       {
@@ -5264,7 +5264,7 @@
     "int": null,
     "lck": null,
     "element": "",
-    "notes": "",
+    "notes": "Cross subweapon damage values are doubled while it is equipped.",
     "version": "PS1",
     "locations": [
       {
@@ -5292,7 +5292,7 @@
     "int": null,
     "lck": null,
     "element": "",
-    "notes": "",
+    "notes": "May absorb damage that would otherwise be taken.",
     "version": "PS1",
     "locations": [
       {
@@ -5861,7 +5861,7 @@
     "int": -10,
     "lck": -10,
     "element": "",
-    "notes": "",
+    "notes": "Use-type items held by Alucard are duplicated.",
     "version": "PS1",
     "locations": [],
     "droppedBy": []
@@ -8075,7 +8075,7 @@
     "category": "Relic",
     "subType": "Relic",
     "price": "",
-    "notes": "Transform into Bat",
+    "notes": "Transform into Bat. Bat flight opens the castle to exploration, but being hit in Bat form reverts Alucard to human form and he drops; the Bat starts with no defence and only becomes formidable with Bat relics and the Bat familiar, all for MP.",
     "version": "PS1",
     "locations": [
       {
@@ -8096,7 +8096,7 @@
     "category": "Relic",
     "subType": "Relic",
     "price": "",
-    "notes": "Shoot fireballs as Bat",
+    "notes": "Shoot fireballs as Bat. Bat-form fireballs rate base ATT 10 Fire damage and cost 10 MP each.",
     "version": "PS1",
     "locations": [
       {
@@ -8138,7 +8138,7 @@
     "category": "Relic",
     "subType": "Relic",
     "price": "",
-    "notes": "Attack with radar waves",
+    "notes": "Attack with radar waves. The Bat's radar becomes an attack rated base ATT 10 HIT damage, costing 2 MP.",
     "version": "PS1",
     "locations": [
       {
@@ -8159,7 +8159,7 @@
     "category": "Relic",
     "subType": "Relic",
     "price": "",
-    "notes": "Transform into Wolf",
+    "notes": "Transform into Wolf. The wolf runs by double-tapping forward and bites for base ATT 10 CUT damage; the few spots only the wolf can reach can equally be handled by Leap Stone or Bat form.",
     "version": "PS1",
     "locations": [
       {
@@ -8180,7 +8180,7 @@
     "category": "Relic",
     "subType": "Relic",
     "price": "",
-    "notes": "Run swiftly as Wolf",
+    "notes": "Run swiftly as Wolf. Running as a wolf becomes a damaging dash straight through enemies (base ATT 50, HIT damage); the Wolf Charge spell matches that damage while this relic is owned.",
     "version": "PS1",
     "locations": [
       {
@@ -8201,7 +8201,7 @@
     "category": "Relic",
     "subType": "Relic",
     "price": "",
-    "notes": "Special move as Wolf",
+    "notes": "Special move as Wolf. Unlocks the Wolf Charge spell with no dash build-up; with Power of Wolf owned, holding forward keeps the dash going indefinitely.",
     "version": "PS1",
     "locations": [
       {
@@ -8222,7 +8222,7 @@
     "category": "Relic",
     "subType": "Relic",
     "price": "",
-    "notes": "Transform into Mist",
+    "notes": "Transform into Mist. Mist form lasts only briefly until Power of Mist is found; as mist Alucard cannot be hurt, can slip through grates, and can stretch a jump a little.",
     "version": "PS1",
     "locations": [
       {
@@ -8243,7 +8243,7 @@
     "category": "Relic",
     "subType": "Relic",
     "price": "",
-    "notes": "Extends Mist transform time",
+    "notes": "Extends Mist transform time. Alucard can stay in mist form for as long as his MP lasts, crossing hazardous rooms without reverting and falling.",
     "version": "PS1",
     "locations": [
       {
@@ -8264,7 +8264,7 @@
     "category": "Relic",
     "subType": "Relic",
     "price": "",
-    "notes": "Transform into poisonous cloud",
+    "notes": "Transform into poisonous cloud. In this mist form, a damaging poison cloud hits repeatedly (base ATT 20 Poison) while Alucard stays invincible, at the cost of continuing MP drain.",
     "version": "PS1",
     "locations": [
       {
@@ -8327,7 +8327,7 @@
     "category": "Relic",
     "subType": "Relic",
     "price": "",
-    "notes": "Wearer can jump high",
+    "notes": "Wearer can jump high. Press Down, then Up and Jump for a super jump (5 MP each) that climbs very high, sticks briefly to a ceiling, and can be chained into repeated super jumps; holding diagonally Up midair angles the jump. Flight is needed to reach the boots, so they open no new areas.",
     "version": "PS1",
     "locations": [
       {
@@ -8348,7 +8348,7 @@
     "category": "Relic",
     "subType": "Relic",
     "price": "",
-    "notes": "Wearer can do double jump",
+    "notes": "Wearer can do double jump. Beyond the double jump, pressing Down and Jump in midair performs a stomp (as weak as an Empty Hand blow, even diagonally) that grants another jump when it connects.",
     "version": "PS1",
     "locations": [
       {
@@ -8369,7 +8369,7 @@
     "category": "Relic",
     "subType": "Relic",
     "price": "",
-    "notes": "Protection while underwater",
+    "notes": "Protection while underwater. This snorkel-like relic prevents Alucard from taking damage while submerged in water.",
     "version": "PS1",
     "locations": [
       {
@@ -8432,7 +8432,7 @@
     "category": "Relic",
     "subType": "Relic",
     "price": "",
-    "notes": "Summons the oarsman",
+    "notes": "Summons the oarsman. Once obtained, the ferryman also waits at the right-hand ferry route, not only the left one.",
     "version": "PS1",
     "locations": [
       {
@@ -8453,7 +8453,7 @@
     "category": "Relic",
     "subType": "Relic",
     "price": "",
-    "notes": "Summons \"Bat\" familiar",
+    "notes": "Summons \"Bat\" familiar. The Bat familiar follows Alucard and shoots fire whenever he does while in Bat form, and higher familiar levels add still more Bats in that form; its basic swoop has base ATT 5 HIT damage.",
     "version": "PS1",
     "locations": [
       {
@@ -8474,7 +8474,7 @@
     "category": "Relic",
     "subType": "Relic",
     "price": "",
-    "notes": "Summons \"Ghost\" familiar",
+    "notes": "Summons \"Ghost\" familiar. The Ghost familiar casts Soul Steal from level 70 and departs while Alucard is a Bat, returning when he reverts; before that its basic attack rates base ATT 5 HIT damage.",
     "version": "PS1",
     "locations": [
       {
@@ -8495,7 +8495,7 @@
     "category": "Relic",
     "subType": "Relic",
     "price": "",
-    "notes": "Summons \"Faerie\" familiar",
+    "notes": "Summons \"Faerie\" familiar. The Faerie familiar heals instead of attacking: it alone uses the Life apple and Hammer medicines, also applies potions and status cures as needed, and points out hidden passages, though it may waste items on needless healing.",
     "version": "PS1",
     "locations": [
       {
@@ -8516,7 +8516,7 @@
     "category": "Relic",
     "subType": "Relic",
     "price": "",
-    "notes": "Summons \"Devil\" familiar",
+    "notes": "Summons \"Devil\" familiar. The Devil familiar gains elemental attacks as it levels: Fire at level 20, Ice at 40 and Thunder at 60 (base ATT 30 each), plus a further Thunder attack at level 80 (ATT 45); its basic attacks rate ATT 5 and ATT 10 CUT. It can also press a button that is otherwise out of reach in the Abandoned Mine, and the matching button in the inverted Cave.",
     "version": "PS1",
     "locations": [
       {
@@ -8537,7 +8537,7 @@
     "category": "Relic",
     "subType": "Relic",
     "price": "",
-    "notes": "Summons \"Sword\" familiar",
+    "notes": "Summons \"Sword\" familiar. The Sword familiar does nothing but attack (base ATT 5, rising to homing attacks of ATT 10 from level 70, both CUT damage); from level 50 Alucard can wield it two-handed with ATT equal to its level, and using it enables the Sword Brothers spell.",
     "version": "PS1",
     "locations": [
       {
@@ -8666,7 +8666,7 @@
     "att": null,
     "element": "",
     "specials": "←↖↑↗→ + attack",
-    "notes": "Heal HP by shedding blood",
+    "notes": "Heal HP by shedding blood. Healing comes from contact with an enemy's blood, usually by striking a nearby bleeding foe; enemies that do not bleed, and Alucard's own blood, give no healing.",
     "version": "PS1",
     "locations": [],
     "droppedBy": []
@@ -8680,7 +8680,7 @@
     "att": 15,
     "element": "HIT",
     "specials": "←→↑↓ + attack",
-    "notes": "Summons a fierce spirit",
+    "notes": "Summons a fierce spirit. A small spirit is sent out to home in on a single enemy and attack it.",
     "version": "PS1",
     "locations": [],
     "droppedBy": []
@@ -8694,7 +8694,7 @@
     "att": 30,
     "element": "Fire",
     "specials": "↑↓↘→ + attack",
-    "notes": "Transport and fireball attack",
+    "notes": "Transport and fireball attack. Alucard teleports in the direction entered, and Left or Right at reappearance steers exactly where he lands; three fireballs then fly along the final direction held. Holding Up fires large black orbs instead, holding Down fires nothing, and the teleport needs unbroken ground to cross.",
     "version": "PS1",
     "locations": [],
     "droppedBy": []
@@ -8708,7 +8708,7 @@
     "att": 30,
     "element": "CUT",
     "specials": "↓↘→ + attack",
-    "notes": "Powerful attack by Wolf",
+    "notes": "Powerful attack by Wolf. Without Power of Wolf this is a plain dash; once that relic is owned it starts the damaging wolf run instantly (base ATT 50, HIT damage).",
     "version": "PS1",
     "locations": [],
     "droppedBy": []
@@ -8722,7 +8722,7 @@
     "att": 15,
     "element": "HIT",
     "specials": "↑ (hold), ↗→↘↓ + attack",
-    "notes": "Summons four spirits",
+    "notes": "Summons four spirits. In practice this is Summon Spirit cast four times at once: four homing spirits for four times the MP cost.",
     "version": "PS1",
     "locations": [],
     "droppedBy": []
@@ -8736,7 +8736,7 @@
     "att": 15,
     "element": "HIT",
     "specials": "←→↘↓↙←→ + attack",
-    "notes": "Steals HP from nearby enemies",
+    "notes": "Steals HP from nearby enemies. Life is drained from enemies and candles alike; each soul taken restores 8 HP, while the damaging wave itself hits for more than 8 and can strike the same enemy repeatedly.",
     "version": "PS1",
     "locations": [],
     "droppedBy": []
@@ -8750,7 +8750,7 @@
     "att": 20,
     "element": "CUT",
     "specials": "↓↘→↗↑ (hold), ↓ + attack",
-    "notes": "Summons Sword Brothers",
+    "notes": "Summons Sword Brothers. Requires the Sword Familiar to be active, and damages every enemy on screen.",
     "version": "PS1",
     "locations": [],
     "droppedBy": []
@@ -8764,7 +8764,7 @@
     "att": 50,
     "element": "HIT",
     "specials": "Hold jump, ↑↖←↙↓↘→ + release jump",
-    "notes": "Powerful attack by Bat",
+    "notes": "Powerful attack by Bat. Keep Jump held through the whole arrow sequence and let go only on the final input, staying in Bat form; the charge runs in a straight line and Alucard reverts to human form when it finishes.",
     "version": "PS1",
     "locations": [],
     "droppedBy": []
@@ -8776,7 +8776,7 @@
     "subType": "Subweapon",
     "att": 5,
     "element": "Holy/Fire",
-    "notes": "Alucard Hearts: 3 | Richter: 1 | Item Crash: 15",
+    "notes": "Alucard Hearts: 3 | Richter: 1 | Item Crash: 15. The flames hit repeatedly and very fast, so damage piles up quickly against large, slow grounded enemies; even the vial itself deals ATT 1 HIT damage.",
     "version": "PS1",
     "locations": [
       {
@@ -9765,7 +9765,7 @@
     "subType": "Subweapon",
     "att": 40,
     "element": "Holy/HIT",
-    "notes": "Alucard Hearts: 100 | Richter: 1 | Item Crash: 20",
+    "notes": "Alucard Hearts: 100 | Richter: 1 | Item Crash: 20. The listed ATT 40 belongs to the large summoned crosses; the central light hits for ATT 5, and equipping Staurolite doubles both values.",
     "version": "PS1",
     "locations": [
       {
@@ -11757,7 +11757,7 @@
     "name": "Castle map",
     "category": "Item",
     "subType": "Item",
-    "notes": "",
+    "notes": "Available from the Librarian for $103.",
     "version": "PS1",
     "locations": [
       {
