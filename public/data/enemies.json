@@ -1,0 +1,5268 @@
+[
+  {
+    "id": "enemy-dracula-intro",
+    "bestiaryNo": 1,
+    "name": "Dracula (Intro)",
+    "altNames": [],
+    "level": "—",
+    "hp": "600",
+    "exp": "0",
+    "version": "PS1",
+    "isBoss": true,
+    "areas": [],
+    "commonDrop": null,
+    "rareDrop": null,
+    "dropRates": null,
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-blood-skeleton",
+    "bestiaryNo": 2,
+    "name": "Blood Skeleton",
+    "altNames": [],
+    "level": "0",
+    "hp": "9",
+    "exp": "",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "alchemy-laboratory",
+      "catacombs",
+      "floating-catacombs"
+    ],
+    "commonDrop": null,
+    "rareDrop": null,
+    "dropRates": null,
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-bat",
+    "bestiaryNo": 3,
+    "name": "Bat",
+    "altNames": [],
+    "level": "1",
+    "hp": "1",
+    "exp": "10",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "cave",
+      "entrance",
+      "floating-catacombs",
+      "royal-chapel",
+      "underground-caverns"
+    ],
+    "commonDrop": {
+      "itemId": "item-potion",
+      "name": "Potion"
+    },
+    "rareDrop": {
+      "itemId": "item-monster-vial-2",
+      "name": "Monster vial 2"
+    },
+    "dropRates": {
+      "baseRate": 32,
+      "commonRate": 24,
+      "rareRate": 6
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-stone-skull",
+    "bestiaryNo": 4,
+    "name": "Stone Skull",
+    "altNames": [],
+    "level": "1",
+    "hp": "—",
+    "exp": "0",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "black-marble-gallery",
+      "reverse-colosseum",
+      "reverse-outer-wall"
+    ],
+    "commonDrop": null,
+    "rareDrop": null,
+    "dropRates": null,
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-zombie",
+    "bestiaryNo": 5,
+    "name": "Zombie",
+    "altNames": [],
+    "level": "1",
+    "hp": "1",
+    "exp": "5",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "entrance"
+    ],
+    "commonDrop": {
+      "itemId": "item-100",
+      "name": "$100"
+    },
+    "rareDrop": {
+      "itemId": "item-cloth-tunic",
+      "name": "Cloth tunic"
+    },
+    "dropRates": {
+      "baseRate": 16,
+      "commonRate": 16,
+      "rareRate": 24
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Holy",
+      "Fire"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-merman-orange",
+    "bestiaryNo": 6,
+    "name": "Merman (Orange)",
+    "altNames": [],
+    "level": "2",
+    "hp": "10",
+    "exp": "12",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "entrance"
+    ],
+    "commonDrop": {
+      "itemId": "item-zircon",
+      "name": "Zircon"
+    },
+    "rareDrop": {
+      "itemId": "item-monster-vial-1",
+      "name": "Monster vial 1"
+    },
+    "dropRates": {
+      "baseRate": 16,
+      "commonRate": 12,
+      "rareRate": 8
+    },
+    "strong": [
+      "Water"
+    ],
+    "immune": [],
+    "weak": [
+      "Fire",
+      "Thunder"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-skeleton",
+    "bestiaryNo": 7,
+    "name": "Skeleton",
+    "altNames": [],
+    "level": "2",
+    "hp": "9",
+    "exp": "10",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "alchemy-laboratory",
+      "floating-catacombs",
+      "long-library",
+      "marble-gallery",
+      "outer-wall"
+    ],
+    "commonDrop": {
+      "itemId": "item-shield-potion",
+      "name": "Shield potion"
+    },
+    "rareDrop": {
+      "itemId": "item-monster-vial-3",
+      "name": "Monster vial 3"
+    },
+    "dropRates": {
+      "baseRate": 32,
+      "commonRate": 24,
+      "rareRate": 16
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Holy"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-warg",
+    "bestiaryNo": 8,
+    "name": "Warg",
+    "altNames": [],
+    "level": "2",
+    "hp": "32",
+    "exp": "10",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "entrance"
+    ],
+    "commonDrop": null,
+    "rareDrop": null,
+    "dropRates": null,
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Fire"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-bone-scimitar",
+    "bestiaryNo": 9,
+    "name": "Bone Scimitar",
+    "altNames": [],
+    "level": "3",
+    "hp": "18",
+    "exp": "15",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "alchemy-laboratory",
+      "colosseum",
+      "entrance"
+    ],
+    "commonDrop": {
+      "itemId": "item-short-sword",
+      "name": "Short sword"
+    },
+    "rareDrop": {
+      "itemId": "item-red-rust",
+      "name": "Red Rust"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 32,
+      "rareRate": 16
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-merman-red",
+    "bestiaryNo": 10,
+    "name": "Merman (Red)",
+    "altNames": [],
+    "level": "3",
+    "hp": "10",
+    "exp": "12",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "entrance"
+    ],
+    "commonDrop": {
+      "itemId": "item-zircon",
+      "name": "Zircon"
+    },
+    "rareDrop": {
+      "itemId": "item-monster-vial-1",
+      "name": "Monster vial 1"
+    },
+    "dropRates": {
+      "baseRate": 16,
+      "commonRate": 16,
+      "rareRate": 8
+    },
+    "strong": [
+      "Water"
+    ],
+    "immune": [],
+    "weak": [
+      "Fire",
+      "Thunder"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-spittle-bone",
+    "bestiaryNo": 11,
+    "name": "Spittle Bone",
+    "altNames": [],
+    "level": "3",
+    "hp": "18",
+    "exp": "20",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "alchemy-laboratory"
+    ],
+    "commonDrop": null,
+    "rareDrop": null,
+    "dropRates": null,
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Holy"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-axe-knight-green",
+    "bestiaryNo": 12,
+    "name": "Axe Knight (Green)",
+    "altNames": [],
+    "level": "4",
+    "hp": "32",
+    "exp": "10",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "alchemy-laboratory",
+      "marble-gallery"
+    ],
+    "commonDrop": {
+      "itemId": "item-axe",
+      "name": "Axe"
+    },
+    "rareDrop": {
+      "itemId": "item-bronze-cuirass",
+      "name": "Bronze Cuirass"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 16,
+      "rareRate": 4
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "HIT"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-bloody-zombie",
+    "bestiaryNo": 13,
+    "name": "Bloody Zombie",
+    "altNames": [],
+    "level": "4",
+    "hp": "24",
+    "exp": "15",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "alchemy-laboratory",
+      "entrance",
+      "olroxs-quarters"
+    ],
+    "commonDrop": {
+      "itemId": "item-cloth-tunic",
+      "name": "Cloth tunic"
+    },
+    "rareDrop": {
+      "itemId": "item-basilard",
+      "name": "Basilard"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 32,
+      "rareRate": 16
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Holy",
+      "Fire"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-slinger",
+    "bestiaryNo": 14,
+    "name": "Slinger",
+    "altNames": [],
+    "level": "4",
+    "hp": "12",
+    "exp": "10",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "cursed-prison",
+      "marble-gallery",
+      "underground-garden"
+    ],
+    "commonDrop": {
+      "itemId": "item-leather-shield",
+      "name": "Leather shield"
+    },
+    "rareDrop": {
+      "itemId": "item-knight-shield",
+      "name": "Knight shield"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 24,
+      "rareRate": 4
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Holy"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-ouija-table",
+    "bestiaryNo": 15,
+    "name": "Ouija Table",
+    "altNames": [],
+    "level": "5",
+    "hp": "20",
+    "exp": "20",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "marble-gallery"
+    ],
+    "commonDrop": {
+      "itemId": "item-barley-tea",
+      "name": "Barley tea"
+    },
+    "rareDrop": {
+      "itemId": "item-morning-set",
+      "name": "Morning set"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 8,
+      "rareRate": 8
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-skelerang",
+    "bestiaryNo": 16,
+    "name": "Skelerang",
+    "altNames": [],
+    "level": "5",
+    "hp": "18",
+    "exp": "15",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "marble-gallery",
+      "olroxs-quarters",
+      "royal-chapel"
+    ],
+    "commonDrop": {
+      "itemId": "item-boomerang",
+      "name": "Boomerang"
+    },
+    "rareDrop": {
+      "itemId": "item-fire-boomerang",
+      "name": "Fire boomerang"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 16,
+      "rareRate": 4
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Holy"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-thornweed",
+    "bestiaryNo": 17,
+    "name": "Thornweed",
+    "altNames": [],
+    "level": "5",
+    "hp": "12",
+    "exp": "20",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "abandoned-mine",
+      "black-marble-gallery",
+      "catacombs",
+      "cave",
+      "long-library",
+      "underground-garden"
+    ],
+    "commonDrop": {
+      "itemId": "item-grapes",
+      "name": "Grapes"
+    },
+    "rareDrop": {
+      "itemId": "item-strawberry",
+      "name": "Strawberry"
+    },
+    "dropRates": {
+      "baseRate": 32,
+      "commonRate": 16,
+      "rareRate": 8
+    },
+    "strong": [
+      "HIT"
+    ],
+    "immune": [],
+    "weak": [
+      "Fire"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-gaibon",
+    "bestiaryNo": 18,
+    "name": "Gaibon",
+    "altNames": [],
+    "level": "6",
+    "hp": "200",
+    "exp": "200",
+    "version": "PS1",
+    "isBoss": true,
+    "areas": [
+      "alchemy-laboratory",
+      "cave"
+    ],
+    "commonDrop": null,
+    "rareDrop": null,
+    "dropRates": null,
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-ghost",
+    "bestiaryNo": 19,
+    "name": "Ghost",
+    "altNames": [],
+    "level": "6",
+    "hp": "11",
+    "exp": "10",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "marble-gallery"
+    ],
+    "commonDrop": {
+      "itemId": "item-400",
+      "name": "$400"
+    },
+    "rareDrop": {
+      "itemId": "item-antivenom",
+      "name": "Antivenom"
+    },
+    "dropRates": {
+      "baseRate": 16,
+      "commonRate": 16,
+      "rareRate": 8
+    },
+    "strong": [
+      "Darkness"
+    ],
+    "immune": [],
+    "weak": [
+      "Holy"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-marionette",
+    "bestiaryNo": 20,
+    "name": "Marionette",
+    "altNames": [],
+    "level": "6",
+    "hp": "20",
+    "exp": "30",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "marble-gallery"
+    ],
+    "commonDrop": {
+      "itemId": "item-smart-potion",
+      "name": "Smart potion"
+    },
+    "rareDrop": {
+      "itemId": "item-circlet",
+      "name": "Circlet"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 24,
+      "rareRate": 16
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Fire"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-slogra",
+    "bestiaryNo": 21,
+    "name": "Slogra",
+    "altNames": [],
+    "level": "6",
+    "hp": "200",
+    "exp": "200",
+    "version": "PS1",
+    "isBoss": true,
+    "areas": [
+      "alchemy-laboratory",
+      "cave"
+    ],
+    "commonDrop": null,
+    "rareDrop": null,
+    "dropRates": null,
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-diplocephalus",
+    "bestiaryNo": 22,
+    "name": "Diplocephalus",
+    "altNames": [],
+    "level": "7",
+    "hp": "80",
+    "exp": "50",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "marble-gallery"
+    ],
+    "commonDrop": {
+      "itemId": "item-pentagram",
+      "name": "Pentagram"
+    },
+    "rareDrop": {
+      "itemId": "item-tart",
+      "name": "Tart"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 8,
+      "rareRate": 6
+    },
+    "strong": [
+      "Water"
+    ],
+    "immune": [],
+    "weak": [
+      "Holy",
+      "Fire"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-flea-man",
+    "bestiaryNo": 23,
+    "name": "Flea Man",
+    "altNames": [],
+    "level": "7",
+    "hp": "11",
+    "exp": "17",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "clock-tower",
+      "long-library",
+      "marble-gallery"
+    ],
+    "commonDrop": {
+      "itemId": "item-takemitsu",
+      "name": "Takemitsu"
+    },
+    "rareDrop": {
+      "itemId": "item-cheese",
+      "name": "Cheese"
+    },
+    "dropRates": {
+      "baseRate": 32,
+      "commonRate": 16,
+      "rareRate": 8
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-medusa-head-blue",
+    "bestiaryNo": 24,
+    "name": "Medusa Head (Blue)",
+    "altNames": [],
+    "level": "7",
+    "hp": "12",
+    "exp": "20",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "black-marble-gallery",
+      "clock-tower",
+      "death-wings-lair",
+      "outer-wall"
+    ],
+    "commonDrop": {
+      "itemId": "item-resist-stone",
+      "name": "Resist stone"
+    },
+    "rareDrop": {
+      "itemId": "item-medusa-shield",
+      "name": "Medusa shield"
+    },
+    "dropRates": {
+      "baseRate": 32,
+      "commonRate": 10,
+      "rareRate": 1
+    },
+    "strong": [],
+    "immune": [
+      "Stone"
+    ],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-blade-soldier",
+    "bestiaryNo": 25,
+    "name": "Blade Soldier",
+    "altNames": [],
+    "level": "8",
+    "hp": "16",
+    "exp": "20",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "colosseum"
+    ],
+    "commonDrop": {
+      "itemId": "item-400",
+      "name": "$400"
+    },
+    "rareDrop": {
+      "itemId": "item-namakura",
+      "name": "Namakura"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 32,
+      "rareRate": 16
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-bone-musket",
+    "bestiaryNo": 26,
+    "name": "Bone Musket",
+    "altNames": [],
+    "level": "8",
+    "hp": "24",
+    "exp": "20",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "outer-wall"
+    ],
+    "commonDrop": {
+      "itemId": "item-magic-missile",
+      "name": "Magic Missile"
+    },
+    "rareDrop": {
+      "itemId": "item-talisman",
+      "name": "Talisman"
+    },
+    "dropRates": {
+      "baseRate": 32,
+      "commonRate": 8,
+      "rareRate": 1
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Holy"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-medusa-head-yellow",
+    "bestiaryNo": 27,
+    "name": "Medusa Head (Yellow)",
+    "altNames": [],
+    "level": "8",
+    "hp": "12",
+    "exp": "30",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "black-marble-gallery",
+      "clock-tower",
+      "death-wings-lair",
+      "outer-wall",
+      "reverse-clock-tower"
+    ],
+    "commonDrop": {
+      "itemId": "item-resist-stone",
+      "name": "Resist stone"
+    },
+    "rareDrop": {
+      "itemId": "item-medusa-shield",
+      "name": "Medusa shield"
+    },
+    "dropRates": {
+      "baseRate": 32,
+      "commonRate": 10,
+      "rareRate": 1
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [
+      "Stone"
+    ],
+    "description": ""
+  },
+  {
+    "id": "enemy-plate-lord",
+    "bestiaryNo": 28,
+    "name": "Plate Lord",
+    "altNames": [],
+    "level": "8",
+    "hp": "90",
+    "exp": "90",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "colosseum",
+      "marble-gallery"
+    ],
+    "commonDrop": {
+      "itemId": "item-iron-ball",
+      "name": "Iron ball"
+    },
+    "rareDrop": {
+      "itemId": "item-neutron-bomb",
+      "name": "Neutron bomb"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 16,
+      "rareRate": 8
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-stone-rose",
+    "bestiaryNo": 29,
+    "name": "Stone Rose",
+    "altNames": [],
+    "level": "8",
+    "hp": "60",
+    "exp": "60",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "marble-gallery"
+    ],
+    "commonDrop": {
+      "itemId": "item-leather-shield",
+      "name": "Leather shield"
+    },
+    "rareDrop": {
+      "itemId": "item-meal-ticket",
+      "name": "Meal ticket"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 16,
+      "rareRate": 8
+    },
+    "strong": [
+      "Water"
+    ],
+    "immune": [],
+    "weak": [
+      "CUT"
+    ],
+    "absorb": [
+      "Darkness"
+    ],
+    "description": ""
+  },
+  {
+    "id": "enemy-axe-knight-blue",
+    "bestiaryNo": 30,
+    "name": "Axe Knight (Blue)",
+    "altNames": [],
+    "level": "9",
+    "hp": "42",
+    "exp": "50",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "castle-keep",
+      "colosseum",
+      "outer-wall"
+    ],
+    "commonDrop": {
+      "itemId": "item-axe",
+      "name": "Axe"
+    },
+    "rareDrop": {
+      "itemId": "item-axelord-shield",
+      "name": "AxeLord shield"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 16,
+      "rareRate": 2
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-ctulhu",
+    "bestiaryNo": 31,
+    "name": "Ctulhu",
+    "altNames": [],
+    "level": "9",
+    "hp": "200",
+    "exp": "100",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "marble-gallery",
+      "necromancy-laboratory",
+      "reverse-colosseum"
+    ],
+    "commonDrop": {
+      "itemId": "item-pentagram",
+      "name": "Pentagram"
+    },
+    "rareDrop": {
+      "itemId": "item-bat-pentagram",
+      "name": "Bat Pentagram"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 5,
+      "rareRate": 3
+    },
+    "strong": [
+      "Darkness"
+    ],
+    "immune": [],
+    "weak": [
+      "Holy"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-bone-archer",
+    "bestiaryNo": 32,
+    "name": "Bone Archer",
+    "altNames": [],
+    "level": "10",
+    "hp": "10",
+    "exp": "50",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "cursed-prison",
+      "outer-wall",
+      "underground-caverns"
+    ],
+    "commonDrop": {
+      "itemId": "item-400",
+      "name": "$400"
+    },
+    "rareDrop": {
+      "itemId": "item-magic-missile",
+      "name": "Magic Missile"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 32,
+      "rareRate": 16
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-bone-pillar",
+    "bestiaryNo": 33,
+    "name": "Bone Pillar",
+    "altNames": [],
+    "level": "10",
+    "hp": "64",
+    "exp": "30",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "royal-chapel"
+    ],
+    "commonDrop": {
+      "itemId": "item-antivenom",
+      "name": "Antivenom"
+    },
+    "rareDrop": {
+      "itemId": "item-ballroom-mask",
+      "name": "Ballroom mask"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 13,
+      "rareRate": 12
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Holy"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-doppleganger10",
+    "bestiaryNo": 34,
+    "name": "Doppleganger10",
+    "altNames": [],
+    "level": "10",
+    "hp": "120",
+    "exp": "500",
+    "version": "PS1",
+    "isBoss": true,
+    "areas": [
+      "outer-wall"
+    ],
+    "commonDrop": null,
+    "rareDrop": null,
+    "dropRates": null,
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-owl",
+    "bestiaryNo": 35,
+    "name": "Owl",
+    "altNames": [],
+    "level": "10",
+    "hp": "26",
+    "exp": "30",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "colosseum",
+      "entrance"
+    ],
+    "commonDrop": null,
+    "rareDrop": null,
+    "dropRates": null,
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Fire"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-phantom-skull",
+    "bestiaryNo": 36,
+    "name": "Phantom Skull",
+    "altNames": [],
+    "level": "10",
+    "hp": "15",
+    "exp": "30",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "clock-tower"
+    ],
+    "commonDrop": {
+      "itemId": "item-felt-hat",
+      "name": "Felt hat"
+    },
+    "rareDrop": {
+      "itemId": "item-resist-dark",
+      "name": "Resist dark"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 16,
+      "rareRate": 16
+    },
+    "strong": [
+      "Darkness"
+    ],
+    "immune": [],
+    "weak": [
+      "Holy"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-scylla-wyrm",
+    "bestiaryNo": 37,
+    "name": "Scylla wyrm",
+    "altNames": [],
+    "level": "10",
+    "hp": "130",
+    "exp": "100",
+    "version": "PS1",
+    "isBoss": true,
+    "areas": [
+      "underground-caverns"
+    ],
+    "commonDrop": null,
+    "rareDrop": null,
+    "dropRates": null,
+    "strong": [],
+    "immune": [
+      "Water"
+    ],
+    "weak": [
+      "Thunder"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-skeleton-ape",
+    "bestiaryNo": 38,
+    "name": "Skeleton Ape",
+    "altNames": [],
+    "level": "10",
+    "hp": "10",
+    "exp": "30",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "outer-wall",
+      "underground-caverns"
+    ],
+    "commonDrop": {
+      "itemId": "item-banana",
+      "name": "Banana"
+    },
+    "rareDrop": {
+      "itemId": "item-tnt",
+      "name": "TNT"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 24,
+      "rareRate": 8
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Holy"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-spear-guard",
+    "bestiaryNo": 39,
+    "name": "Spear Guard",
+    "altNames": [],
+    "level": "10",
+    "hp": "20",
+    "exp": "70",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "cursed-prison",
+      "outer-wall",
+      "underground-caverns"
+    ],
+    "commonDrop": {
+      "itemId": "item-javelin",
+      "name": "Javelin"
+    },
+    "rareDrop": {
+      "itemId": "item-iron-cuirass",
+      "name": "Iron cuirass"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 16,
+      "rareRate": 12
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Holy"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-spellbook",
+    "bestiaryNo": 40,
+    "name": "Spellbook",
+    "altNames": [],
+    "level": "10",
+    "hp": "26",
+    "exp": "30",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "long-library"
+    ],
+    "commonDrop": {
+      "itemId": "item-1-000",
+      "name": "$1,000"
+    },
+    "rareDrop": {
+      "itemId": "item-pentagram",
+      "name": "Pentagram"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 8,
+      "rareRate": 2
+    },
+    "strong": [
+      "HIT"
+    ],
+    "immune": [],
+    "weak": [
+      "Fire"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-winged-guard",
+    "bestiaryNo": 41,
+    "name": "Winged Guard",
+    "altNames": [],
+    "level": "10",
+    "hp": "15",
+    "exp": "30",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "royal-chapel"
+    ],
+    "commonDrop": {
+      "itemId": "item-iron-shield",
+      "name": "Iron shield"
+    },
+    "rareDrop": {
+      "itemId": "item-javelin",
+      "name": "Javelin"
+    },
+    "dropRates": {
+      "baseRate": 32,
+      "commonRate": 10,
+      "rareRate": 4
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-ectoplasm",
+    "bestiaryNo": 42,
+    "name": "Ectoplasm",
+    "altNames": [],
+    "level": "11",
+    "hp": "18",
+    "exp": "70",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "long-library"
+    ],
+    "commonDrop": {
+      "itemId": "item-uncurse",
+      "name": "Uncurse"
+    },
+    "rareDrop": {
+      "itemId": "item-manna-prism",
+      "name": "Manna prism"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 32,
+      "rareRate": 2
+    },
+    "strong": [
+      "CUT"
+    ],
+    "immune": [],
+    "weak": [
+      "Holy",
+      "Fire"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-sword-lord",
+    "bestiaryNo": 43,
+    "name": "Sword Lord",
+    "altNames": [],
+    "level": "11",
+    "hp": "61",
+    "exp": "80",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "clock-tower",
+      "outer-wall"
+    ],
+    "commonDrop": {
+      "itemId": "item-cutlass",
+      "name": "Cutlass"
+    },
+    "rareDrop": {
+      "itemId": "item-bekatowa",
+      "name": "Bekatowa"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 16,
+      "rareRate": 8
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-toad",
+    "bestiaryNo": 44,
+    "name": "Toad",
+    "altNames": [],
+    "level": "11",
+    "hp": "10",
+    "exp": "20",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "underground-caverns"
+    ],
+    "commonDrop": {
+      "itemId": "item-blue-knuckles",
+      "name": "Blue knuckles"
+    },
+    "rareDrop": {
+      "itemId": "item-pizza",
+      "name": "Pizza"
+    },
+    "dropRates": {
+      "baseRate": 32,
+      "commonRate": 8,
+      "rareRate": 8
+    },
+    "strong": [
+      "Water"
+    ],
+    "immune": [],
+    "weak": [
+      "Fire",
+      "Thunder"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-armor-lord",
+    "bestiaryNo": 45,
+    "name": "Armor Lord",
+    "altNames": [],
+    "level": "12",
+    "hp": "84",
+    "exp": "100",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "colosseum",
+      "outer-wall"
+    ],
+    "commonDrop": {
+      "itemId": "item-rapier",
+      "name": "Rapier"
+    },
+    "rareDrop": {
+      "itemId": "item-saber",
+      "name": "Saber"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 16,
+      "rareRate": 8
+    },
+    "strong": [
+      "CUT"
+    ],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-corner-guard",
+    "bestiaryNo": 46,
+    "name": "Corner Guard",
+    "altNames": [],
+    "level": "12",
+    "hp": "48",
+    "exp": "30",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "royal-chapel"
+    ],
+    "commonDrop": {
+      "itemId": "item-cutlass",
+      "name": "Cutlass"
+    },
+    "rareDrop": {
+      "itemId": "item-damascus-sword",
+      "name": "Damascus sword"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 16,
+      "rareRate": 4
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-dhuron",
+    "bestiaryNo": 47,
+    "name": "Dhuron",
+    "altNames": [],
+    "level": "12",
+    "hp": "32",
+    "exp": "50",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "long-library"
+    ],
+    "commonDrop": {
+      "itemId": "item-hide-cuirass",
+      "name": "Hide cuirass"
+    },
+    "rareDrop": {
+      "itemId": "item-rapier",
+      "name": "Rapier"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 32,
+      "rareRate": 8
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Holy"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-frog",
+    "bestiaryNo": 48,
+    "name": "Frog",
+    "altNames": [],
+    "level": "12",
+    "hp": "2",
+    "exp": "20",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "underground-caverns"
+    ],
+    "commonDrop": {
+      "itemId": "item-knuckle-duster",
+      "name": "Knuckle duster"
+    },
+    "rareDrop": {
+      "itemId": "item-pizza",
+      "name": "Pizza"
+    },
+    "dropRates": {
+      "baseRate": 32,
+      "commonRate": 24,
+      "rareRate": 8
+    },
+    "strong": [
+      "Water"
+    ],
+    "immune": [],
+    "weak": [
+      "Fire",
+      "Thunder"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-frozen-shade",
+    "bestiaryNo": 49,
+    "name": "Frozen Shade",
+    "altNames": [],
+    "level": "12",
+    "hp": "16",
+    "exp": "40",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "underground-caverns"
+    ],
+    "commonDrop": {
+      "itemId": "item-ice-mail",
+      "name": "Ice mail"
+    },
+    "rareDrop": {
+      "itemId": "item-ice-cream",
+      "name": "Ice cream"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 12,
+      "rareRate": 6
+    },
+    "strong": [],
+    "immune": [
+      "Water"
+    ],
+    "weak": [
+      "Fire"
+    ],
+    "absorb": [
+      "Ice"
+    ],
+    "description": ""
+  },
+  {
+    "id": "enemy-magic-tome",
+    "bestiaryNo": 50,
+    "name": "Magic Tome",
+    "altNames": [],
+    "level": "12",
+    "hp": "22",
+    "exp": "35",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "long-library"
+    ],
+    "commonDrop": {
+      "itemId": "item-2-000",
+      "name": "$2,000"
+    },
+    "rareDrop": {
+      "itemId": "item-saber",
+      "name": "Saber"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 4,
+      "rareRate": 4
+    },
+    "strong": [
+      "HIT"
+    ],
+    "immune": [],
+    "weak": [
+      "Fire"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-skull-lord",
+    "bestiaryNo": 51,
+    "name": "Skull Lord",
+    "altNames": [],
+    "level": "12",
+    "hp": "80",
+    "exp": "50",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "clock-tower",
+      "reverse-keep"
+    ],
+    "commonDrop": {
+      "itemId": "item-scimitar",
+      "name": "Scimitar"
+    },
+    "rareDrop": {
+      "itemId": "item-skull-shield",
+      "name": "Skull shield"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 16,
+      "rareRate": 2
+    },
+    "strong": [
+      "Darkness"
+    ],
+    "immune": [],
+    "weak": [
+      "Holy"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-black-crow",
+    "bestiaryNo": 52,
+    "name": "Black Crow",
+    "altNames": [],
+    "level": "13",
+    "hp": "15",
+    "exp": "50",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "royal-chapel"
+    ],
+    "commonDrop": {
+      "itemId": "item-aquamarine",
+      "name": "Aquamarine"
+    },
+    "rareDrop": {
+      "itemId": "item-red-bean-bun",
+      "name": "Red bean bun"
+    },
+    "dropRates": {
+      "baseRate": 32,
+      "commonRate": 24,
+      "rareRate": 6
+    },
+    "strong": [
+      "Thunder"
+    ],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-blue-raven",
+    "bestiaryNo": 53,
+    "name": "Blue Raven",
+    "altNames": [],
+    "level": "13",
+    "hp": "15",
+    "exp": "50",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "royal-chapel"
+    ],
+    "commonDrop": {
+      "itemId": "item-zircon",
+      "name": "Zircon"
+    },
+    "rareDrop": {
+      "itemId": "item-pork-bun",
+      "name": "Pork bun"
+    },
+    "dropRates": {
+      "baseRate": 32,
+      "commonRate": 24,
+      "rareRate": 6
+    },
+    "strong": [
+      "Thunder"
+    ],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-corpseweed",
+    "bestiaryNo": 54,
+    "name": "Corpseweed",
+    "altNames": [],
+    "level": "13",
+    "hp": "18",
+    "exp": "100",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "abandoned-mine",
+      "cave",
+      "long-library",
+      "underground-garden"
+    ],
+    "commonDrop": {
+      "itemId": "item-antivenom",
+      "name": "Antivenom"
+    },
+    "rareDrop": {
+      "itemId": "item-potion",
+      "name": "Potion"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 16,
+      "rareRate": 8
+    },
+    "strong": [
+      "HIT"
+    ],
+    "immune": [],
+    "weak": [
+      "Fire"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-flail-guard",
+    "bestiaryNo": 55,
+    "name": "Flail Guard",
+    "altNames": [],
+    "level": "13",
+    "hp": "36",
+    "exp": "50",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "clock-tower"
+    ],
+    "commonDrop": {
+      "itemId": "item-morningstar",
+      "name": "Morningstar"
+    },
+    "rareDrop": {
+      "itemId": "item-pot-roast",
+      "name": "Pot roast"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 16,
+      "rareRate": 8
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Holy"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-flea-rider",
+    "bestiaryNo": 56,
+    "name": "Flea Rider",
+    "altNames": [],
+    "level": "13",
+    "hp": "17",
+    "exp": "50",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "castle-keep"
+    ],
+    "commonDrop": {
+      "itemId": "item-turkey",
+      "name": "Turkey"
+    },
+    "rareDrop": {
+      "itemId": "item-ham-and-eggs",
+      "name": "Ham and eggs"
+    },
+    "dropRates": {
+      "baseRate": 32,
+      "commonRate": 16,
+      "rareRate": 6
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-spectral-sword-many-weapons",
+    "bestiaryNo": 57,
+    "name": "Spectral Sword (Many Weapons)",
+    "altNames": [],
+    "level": "13",
+    "hp": "90",
+    "exp": "80",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "olroxs-quarters"
+    ],
+    "commonDrop": {
+      "itemId": "item-broadsword",
+      "name": "Broadsword"
+    },
+    "rareDrop": {
+      "itemId": "item-bastard-sword",
+      "name": "Bastard sword"
+    },
+    "dropRates": null,
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-bone-halberd",
+    "bestiaryNo": 58,
+    "name": "Bone Halberd",
+    "altNames": [],
+    "level": "14",
+    "hp": "30",
+    "exp": "40",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "royal-chapel"
+    ],
+    "commonDrop": {
+      "itemId": "item-javelin",
+      "name": "Javelin"
+    },
+    "rareDrop": {
+      "itemId": "item-ham-and-eggs",
+      "name": "Ham and eggs"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 8,
+      "rareRate": 6
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Holy"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-scylla",
+    "bestiaryNo": 59,
+    "name": "Scylla",
+    "altNames": [],
+    "level": "14",
+    "hp": "200",
+    "exp": "500",
+    "version": "PS1",
+    "isBoss": true,
+    "areas": [
+      "underground-caverns"
+    ],
+    "commonDrop": null,
+    "rareDrop": null,
+    "dropRates": null,
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Thunder"
+    ],
+    "absorb": [
+      "Water"
+    ],
+    "description": ""
+  },
+  {
+    "id": "enemy-hunting-girl",
+    "bestiaryNo": 60,
+    "name": "Hunting Girl",
+    "altNames": [],
+    "level": "15",
+    "hp": "88",
+    "exp": "70",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "colosseum",
+      "royal-chapel"
+    ],
+    "commonDrop": {
+      "itemId": "item-were-bane",
+      "name": "Were Bane"
+    },
+    "rareDrop": {
+      "itemId": "item-cheesecake",
+      "name": "Cheesecake"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 12,
+      "rareRate": 6
+    },
+    "strong": [
+      "Holy",
+      "HIT"
+    ],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-mudman",
+    "bestiaryNo": 61,
+    "name": "Mudman",
+    "altNames": [],
+    "level": "15",
+    "hp": "15",
+    "exp": "50",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "long-library"
+    ],
+    "commonDrop": null,
+    "rareDrop": null,
+    "dropRates": null,
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-owl-knight",
+    "bestiaryNo": 62,
+    "name": "Owl Knight",
+    "altNames": [],
+    "level": "15",
+    "hp": "180",
+    "exp": "50",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "colosseum",
+      "entrance"
+    ],
+    "commonDrop": {
+      "itemId": "item-cutlass",
+      "name": "Cutlass"
+    },
+    "rareDrop": {
+      "itemId": "item-medal",
+      "name": "Medal"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 16,
+      "rareRate": 8
+    },
+    "strong": [
+      "CUT"
+    ],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-spectral-sword-swords",
+    "bestiaryNo": 63,
+    "name": "Spectral Sword (Swords)",
+    "altNames": [],
+    "level": "15",
+    "hp": "100",
+    "exp": "100",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "royal-chapel"
+    ],
+    "commonDrop": {
+      "itemId": "item-broadsword",
+      "name": "Broadsword"
+    },
+    "rareDrop": {
+      "itemId": "item-bastard-sword",
+      "name": "Bastard sword"
+    },
+    "dropRates": null,
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-vandal-sword",
+    "bestiaryNo": 64,
+    "name": "Vandal Sword",
+    "altNames": [],
+    "level": "15",
+    "hp": "120",
+    "exp": "100",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "clock-tower"
+    ],
+    "commonDrop": {
+      "itemId": "item-holy-sword",
+      "name": "Holy sword"
+    },
+    "rareDrop": {
+      "itemId": "item-muramasa",
+      "name": "Muramasa"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 4,
+      "rareRate": 2
+    },
+    "strong": [
+      "HIT"
+    ],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-flea-armor",
+    "bestiaryNo": 65,
+    "name": "Flea Armor",
+    "altNames": [],
+    "level": "16",
+    "hp": "18",
+    "exp": "40",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "clock-tower",
+      "long-library"
+    ],
+    "commonDrop": {
+      "itemId": "item-high-potion",
+      "name": "High potion"
+    },
+    "rareDrop": {
+      "itemId": "item-iron-cuirass",
+      "name": "Iron cuirass"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 10,
+      "rareRate": 8
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-hippogryph",
+    "bestiaryNo": 66,
+    "name": "Hippogryph",
+    "altNames": [],
+    "level": "16",
+    "hp": "800",
+    "exp": "800",
+    "version": "PS1",
+    "isBoss": true,
+    "areas": [
+      "royal-chapel"
+    ],
+    "commonDrop": null,
+    "rareDrop": null,
+    "dropRates": null,
+    "strong": [
+      "Thunder"
+    ],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-paranthropus",
+    "bestiaryNo": 67,
+    "name": "Paranthropus",
+    "altNames": [],
+    "level": "16",
+    "hp": "100",
+    "exp": "50",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "colosseum",
+      "reverse-outer-wall"
+    ],
+    "commonDrop": {
+      "itemId": "item-gauntlet",
+      "name": "Gauntlet"
+    },
+    "rareDrop": {
+      "itemId": "item-ring-of-varda",
+      "name": "Ring of Varda"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 16,
+      "rareRate": 8
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Holy"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-slime",
+    "bestiaryNo": 68,
+    "name": "Slime",
+    "altNames": [],
+    "level": "16",
+    "hp": "32",
+    "exp": "50",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "catacombs"
+    ],
+    "commonDrop": null,
+    "rareDrop": null,
+    "dropRates": null,
+    "strong": [],
+    "immune": [
+      "CUT"
+    ],
+    "weak": [
+      "Fire"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-blade-master",
+    "bestiaryNo": 69,
+    "name": "Blade Master",
+    "altNames": [],
+    "level": "17",
+    "hp": "65",
+    "exp": "80",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "colosseum"
+    ],
+    "commonDrop": {
+      "itemId": "item-shotel",
+      "name": "Shotel"
+    },
+    "rareDrop": {
+      "itemId": "item-cross-shuriken",
+      "name": "Cross shuriken"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 8,
+      "rareRate": 4
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-wereskeleton",
+    "bestiaryNo": 70,
+    "name": "Wereskeleton",
+    "altNames": [],
+    "level": "17",
+    "hp": "33",
+    "exp": "50",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "catacombs"
+    ],
+    "commonDrop": {
+      "itemId": "item-str-potion",
+      "name": "Str. potion"
+    },
+    "rareDrop": {
+      "itemId": "item-garnet",
+      "name": "Garnet"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 24,
+      "rareRate": 4
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Holy"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-grave-keeper",
+    "bestiaryNo": 71,
+    "name": "Grave Keeper",
+    "altNames": [],
+    "level": "18",
+    "hp": "123",
+    "exp": "60",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "catacombs",
+      "colosseum"
+    ],
+    "commonDrop": {
+      "itemId": "item-miso-soup",
+      "name": "Miso soup"
+    },
+    "rareDrop": {
+      "itemId": "item-natou",
+      "name": "Natou"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 8,
+      "rareRate": 6
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Fire",
+      "Thunder",
+      "Ice"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-gremlin",
+    "bestiaryNo": 72,
+    "name": "Gremlin",
+    "altNames": [],
+    "level": "18",
+    "hp": "100",
+    "exp": "60",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "abandoned-mine",
+      "catacombs",
+      "necromancy-laboratory"
+    ],
+    "commonDrop": {
+      "itemId": "item-resist-fire",
+      "name": "Resist fire"
+    },
+    "rareDrop": {
+      "itemId": "item-fire-mail",
+      "name": "Fire mail"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 32,
+      "rareRate": 2
+    },
+    "strong": [
+      "Fire"
+    ],
+    "immune": [],
+    "weak": [
+      "Ice"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-harpy",
+    "bestiaryNo": 73,
+    "name": "Harpy",
+    "altNames": [],
+    "level": "18",
+    "hp": "26",
+    "exp": "70",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "clock-tower"
+    ],
+    "commonDrop": {
+      "itemId": "item-apple",
+      "name": "Apple"
+    },
+    "rareDrop": {
+      "itemId": "item-life-apple",
+      "name": "Life apple"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 16,
+      "rareRate": 2
+    },
+    "strong": [
+      "Thunder"
+    ],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-minotaurus",
+    "bestiaryNo": 74,
+    "name": "Minotaurus",
+    "altNames": [],
+    "level": "18",
+    "hp": "300",
+    "exp": "400",
+    "version": "PS1",
+    "isBoss": true,
+    "areas": [
+      "colosseum"
+    ],
+    "commonDrop": null,
+    "rareDrop": null,
+    "dropRates": null,
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-werewolf-gray",
+    "bestiaryNo": 75,
+    "name": "Werewolf (Gray)",
+    "altNames": [],
+    "level": "18",
+    "hp": "260",
+    "exp": "300",
+    "version": "PS1",
+    "isBoss": true,
+    "areas": [
+      "colosseum"
+    ],
+    "commonDrop": null,
+    "rareDrop": null,
+    "dropRates": null,
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-bone-ark",
+    "bestiaryNo": 76,
+    "name": "Bone Ark",
+    "altNames": [],
+    "level": "19",
+    "hp": "250",
+    "exp": "40",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "catacombs"
+    ],
+    "commonDrop": {
+      "itemId": "item-monster-vial-3",
+      "name": "Monster vial 3"
+    },
+    "rareDrop": {
+      "itemId": "item-skull-shield",
+      "name": "Skull shield"
+    },
+    "dropRates": {
+      "baseRate": 32,
+      "commonRate": 4,
+      "rareRate": 0
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Holy",
+      "Fire"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-valhalla-knight",
+    "bestiaryNo": 77,
+    "name": "Valhalla Knight",
+    "altNames": [],
+    "level": "19",
+    "hp": "161",
+    "exp": "100",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "colosseum",
+      "olroxs-quarters",
+      "reverse-clock-tower"
+    ],
+    "commonDrop": {
+      "itemId": "item-estoc",
+      "name": "Estoc"
+    },
+    "rareDrop": {
+      "itemId": "item-claymore",
+      "name": "Claymore"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 16,
+      "rareRate": 8
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Holy",
+      "Fire"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-cloaked-knight",
+    "bestiaryNo": 78,
+    "name": "Cloaked knight",
+    "altNames": [],
+    "level": "20",
+    "hp": "65",
+    "exp": "80",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "clock-tower",
+      "reverse-clock-tower"
+    ],
+    "commonDrop": {
+      "itemId": "item-flamberge",
+      "name": "Flamberge"
+    },
+    "rareDrop": {
+      "itemId": "item-heaven-sword",
+      "name": "Heaven sword"
+    },
+    "dropRates": {
+      "baseRate": 32,
+      "commonRate": 16,
+      "rareRate": 1
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-fishhead",
+    "bestiaryNo": 79,
+    "name": "Fishhead",
+    "altNames": [],
+    "level": "20",
+    "hp": "70",
+    "exp": "50",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "underground-caverns"
+    ],
+    "commonDrop": {
+      "itemId": "item-resist-ice",
+      "name": "Resist ice"
+    },
+    "rareDrop": {
+      "itemId": "item-icebrand",
+      "name": "Icebrand"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 32,
+      "rareRate": 8
+    },
+    "strong": [
+      "Fire"
+    ],
+    "immune": [],
+    "weak": [
+      "Holy"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-lesser-demon",
+    "bestiaryNo": 80,
+    "name": "Lesser Demon",
+    "altNames": [],
+    "level": "20",
+    "hp": "400",
+    "exp": "100",
+    "version": "PS1",
+    "isBoss": true,
+    "areas": [
+      "long-library",
+      "necromancy-laboratory"
+    ],
+    "commonDrop": {
+      "itemId": "item-obsidian-sword",
+      "name": "Obsidian sword"
+    },
+    "rareDrop": {
+      "itemId": "item-holbein-dagger",
+      "name": "Holbein dagger"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 8,
+      "rareRate": 8
+    },
+    "strong": [],
+    "immune": [
+      "Darkness"
+    ],
+    "weak": [
+      "Holy"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-lossoth",
+    "bestiaryNo": 81,
+    "name": "Lossoth",
+    "altNames": [],
+    "level": "20",
+    "hp": "99",
+    "exp": "50",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "catacombs"
+    ],
+    "commonDrop": {
+      "itemId": "item-sirloin",
+      "name": "Sirloin"
+    },
+    "rareDrop": {
+      "itemId": "item-firebrand",
+      "name": "Firebrand"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 12,
+      "rareRate": 8
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-salem-witch",
+    "bestiaryNo": 82,
+    "name": "Salem Witch",
+    "altNames": [],
+    "level": "20",
+    "hp": "180",
+    "exp": "80",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "abandoned-mine",
+      "necromancy-laboratory"
+    ],
+    "commonDrop": {
+      "itemId": "item-gold-circlet",
+      "name": "Gold circlet"
+    },
+    "rareDrop": {
+      "itemId": "item-shortcake",
+      "name": "Shortcake"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 8,
+      "rareRate": 5
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-blade",
+    "bestiaryNo": 83,
+    "name": "Blade",
+    "altNames": [],
+    "level": "21",
+    "hp": "380",
+    "exp": "100",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "black-marble-gallery",
+      "entrance",
+      "olroxs-quarters"
+    ],
+    "commonDrop": {
+      "itemId": "item-hunter-sword",
+      "name": "Hunter sword"
+    },
+    "rareDrop": {
+      "itemId": "item-gold-plate",
+      "name": "Gold plate"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 16,
+      "rareRate": 4
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-gurkha",
+    "bestiaryNo": 84,
+    "name": "Gurkha",
+    "altNames": [],
+    "level": "21",
+    "hp": "420",
+    "exp": "120",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "black-marble-gallery",
+      "entrance"
+    ],
+    "commonDrop": {
+      "itemId": "item-combat-knife",
+      "name": "Combat knife"
+    },
+    "rareDrop": {
+      "itemId": "item-gold-plate",
+      "name": "Gold plate"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 8,
+      "rareRate": 4
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-hammer",
+    "bestiaryNo": 85,
+    "name": "Hammer",
+    "altNames": [],
+    "level": "21",
+    "hp": "250",
+    "exp": "110",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "olroxs-quarters"
+    ],
+    "commonDrop": {
+      "itemId": "item-hammer",
+      "name": "Hammer"
+    },
+    "rareDrop": {
+      "itemId": "item-gold-plate",
+      "name": "Gold plate"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 32,
+      "rareRate": 4
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-discus-lord",
+    "bestiaryNo": 86,
+    "name": "Discus Lord",
+    "altNames": [],
+    "level": "22",
+    "hp": "450",
+    "exp": "140",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "catacombs"
+    ],
+    "commonDrop": {
+      "itemId": "item-chakram",
+      "name": "Chakram"
+    },
+    "rareDrop": {
+      "itemId": "item-jewel-sword",
+      "name": "Jewel Sword"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 16,
+      "rareRate": 32
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-karasuman",
+    "bestiaryNo": 87,
+    "name": "Karasuman",
+    "altNames": [],
+    "level": "22",
+    "hp": "500",
+    "exp": "1,000",
+    "version": "PS1",
+    "isBoss": true,
+    "areas": [
+      "clock-tower",
+      "reverse-colosseum"
+    ],
+    "commonDrop": {
+      "itemId": "item-resist-dark",
+      "name": "Resist dark"
+    },
+    "rareDrop": {
+      "itemId": "item-ring-of-feanor",
+      "name": "Ring of Feanor"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 24,
+      "rareRate": 2
+    },
+    "strong": [
+      "Darkness"
+    ],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-large-slime",
+    "bestiaryNo": 88,
+    "name": "Large Slime",
+    "altNames": [],
+    "level": "22",
+    "hp": "64",
+    "exp": "100",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "catacombs"
+    ],
+    "commonDrop": null,
+    "rareDrop": null,
+    "dropRates": null,
+    "strong": [],
+    "immune": [
+      "CUT"
+    ],
+    "weak": [
+      "Fire"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-hellfire-beast",
+    "bestiaryNo": 89,
+    "name": "Hellfire Beast",
+    "altNames": [],
+    "level": "23",
+    "hp": "380",
+    "exp": "150",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "catacombs"
+    ],
+    "commonDrop": {
+      "itemId": "item-lightning-mail",
+      "name": "Lightning mail"
+    },
+    "rareDrop": {
+      "itemId": "item-fire-mail",
+      "name": "Fire mail"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 4,
+      "rareRate": 3
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-cerberos",
+    "bestiaryNo": 90,
+    "name": "Cerberos",
+    "altNames": [],
+    "level": "24",
+    "hp": "800",
+    "exp": "1,500",
+    "version": "PS1",
+    "isBoss": true,
+    "areas": [
+      "abandoned-mine"
+    ],
+    "commonDrop": null,
+    "rareDrop": null,
+    "dropRates": null,
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Ice"
+    ],
+    "absorb": [
+      "Fire"
+    ],
+    "description": ""
+  },
+  {
+    "id": "enemy-killer-fish",
+    "bestiaryNo": 91,
+    "name": "Killer Fish",
+    "altNames": [],
+    "level": "25",
+    "hp": "120",
+    "exp": "100",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "reverse-caverns",
+      "underground-caverns"
+    ],
+    "commonDrop": {
+      "itemId": "item-aquamarine",
+      "name": "Aquamarine"
+    },
+    "rareDrop": {
+      "itemId": "item-sushi",
+      "name": "Sushi"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 32,
+      "rareRate": 2
+    },
+    "strong": [
+      "Fire",
+      "Water"
+    ],
+    "immune": [],
+    "weak": [
+      "Thunder"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-olrox",
+    "bestiaryNo": 92,
+    "name": "Olrox",
+    "altNames": [],
+    "level": "25",
+    "hp": "666",
+    "exp": "500",
+    "version": "PS1",
+    "isBoss": true,
+    "areas": [
+      "olroxs-quarters"
+    ],
+    "commonDrop": null,
+    "rareDrop": null,
+    "dropRates": null,
+    "strong": [
+      "Darkness"
+    ],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-succubus",
+    "bestiaryNo": 93,
+    "name": "Succubus",
+    "altNames": [],
+    "level": "25",
+    "hp": "666",
+    "exp": "2,000",
+    "version": "PS1",
+    "isBoss": true,
+    "areas": [
+      "underground-caverns"
+    ],
+    "commonDrop": null,
+    "rareDrop": null,
+    "dropRates": null,
+    "strong": [
+      "Darkness"
+    ],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-tombstone",
+    "bestiaryNo": 94,
+    "name": "Tombstone",
+    "altNames": [],
+    "level": "25",
+    "hp": "5",
+    "exp": "88",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "reverse-keep"
+    ],
+    "commonDrop": {
+      "itemId": "item-katana",
+      "name": "Katana"
+    },
+    "rareDrop": {
+      "itemId": "item-green-tea",
+      "name": "Green tea"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 16,
+      "rareRate": 6
+    },
+    "strong": [
+      "CUT"
+    ],
+    "immune": [
+      "Stone"
+    ],
+    "weak": [
+      "HIT"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-venus-weed",
+    "bestiaryNo": 95,
+    "name": "Venus Weed",
+    "altNames": [],
+    "level": "25",
+    "hp": "100",
+    "exp": "150",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "abandoned-mine"
+    ],
+    "commonDrop": {
+      "itemId": "item-coral-circlet",
+      "name": "Coral circlet"
+    },
+    "rareDrop": {
+      "itemId": "item-heart-refresh",
+      "name": "Heart Refresh"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 32,
+      "rareRate": 8
+    },
+    "strong": [
+      "HIT"
+    ],
+    "immune": [],
+    "weak": [
+      "Fire"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-lion",
+    "bestiaryNo": 96,
+    "name": "Lion",
+    "altNames": [],
+    "level": "27",
+    "hp": "150",
+    "exp": "1,000",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "forbidden-library"
+    ],
+    "commonDrop": {
+      "itemId": "item-gauntlet",
+      "name": "Gauntlet"
+    },
+    "rareDrop": {
+      "itemId": "item-fist-of-tulkas",
+      "name": "Fist of Tulkas"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 16,
+      "rareRate": 6
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-scarecrow",
+    "bestiaryNo": 97,
+    "name": "Scarecrow",
+    "altNames": [],
+    "level": "27",
+    "hp": "120",
+    "exp": "1,000",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "forbidden-library"
+    ],
+    "commonDrop": {
+      "itemId": "item-javelin",
+      "name": "Javelin"
+    },
+    "rareDrop": {
+      "itemId": "item-muramasa",
+      "name": "Muramasa"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 24,
+      "rareRate": 1
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-granfaloon",
+    "bestiaryNo": 98,
+    "name": "Granfaloon",
+    "altNames": [],
+    "level": "28",
+    "hp": "400",
+    "exp": "3,000",
+    "version": "PS1",
+    "isBoss": true,
+    "areas": [
+      "catacombs"
+    ],
+    "commonDrop": null,
+    "rareDrop": null,
+    "dropRates": null,
+    "strong": [
+      "Darkness"
+    ],
+    "immune": [],
+    "weak": [
+      "Holy"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-schmoo",
+    "bestiaryNo": 99,
+    "name": "Schmoo",
+    "altNames": [],
+    "level": "28",
+    "hp": "50",
+    "exp": "1,000",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "forbidden-library"
+    ],
+    "commonDrop": {
+      "itemId": "item-ramen",
+      "name": "Ramen"
+    },
+    "rareDrop": {
+      "itemId": "item-crissaegrim",
+      "name": "Crissaegrim"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 8,
+      "rareRate": 1
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Holy",
+      "Fire"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-tin-man",
+    "bestiaryNo": 100,
+    "name": "Tin man",
+    "altNames": [],
+    "level": "28",
+    "hp": "48",
+    "exp": "1,000",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "forbidden-library"
+    ],
+    "commonDrop": {
+      "itemId": "item-lunch-a",
+      "name": "Lunch A"
+    },
+    "rareDrop": {
+      "itemId": "item-mojo-mail",
+      "name": "Mojo mail"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 16,
+      "rareRate": 4
+    },
+    "strong": [
+      "CUT"
+    ],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-balloon-pod",
+    "bestiaryNo": 101,
+    "name": "Balloon pod",
+    "altNames": [],
+    "level": "29",
+    "hp": "3",
+    "exp": "88",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "anti-chapel",
+      "reverse-caverns"
+    ],
+    "commonDrop": null,
+    "rareDrop": null,
+    "dropRates": null,
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-yorick",
+    "bestiaryNo": 102,
+    "name": "Yorick",
+    "altNames": [],
+    "level": "29",
+    "hp": "10",
+    "exp": "300",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "reverse-keep"
+    ],
+    "commonDrop": {
+      "itemId": "item-monster-vial-3",
+      "name": "Monster vial 3"
+    },
+    "rareDrop": {
+      "itemId": "item-skull-shield",
+      "name": "Skull shield"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 32,
+      "rareRate": 16
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-bomb-knight",
+    "bestiaryNo": 103,
+    "name": "Bomb Knight",
+    "altNames": [],
+    "level": "30",
+    "hp": "46",
+    "exp": "140",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "reverse-clock-tower"
+    ],
+    "commonDrop": {
+      "itemId": "item-tnt",
+      "name": "TNT"
+    },
+    "rareDrop": {
+      "itemId": "item-dynamite",
+      "name": "Dynamite"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 16,
+      "rareRate": 8
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-flying-zombie",
+    "bestiaryNo": 104,
+    "name": "Flying Zombie",
+    "altNames": [],
+    "level": "32",
+    "hp": "190",
+    "exp": "50",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "reverse-colosseum",
+      "soul-prison"
+    ],
+    "commonDrop": {
+      "itemId": "item-shuriken",
+      "name": "Shuriken"
+    },
+    "rareDrop": {
+      "itemId": "item-frankfurter",
+      "name": "Frankfurter"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 16,
+      "rareRate": 8
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Holy",
+      "Fire"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-bitterfly",
+    "bestiaryNo": 105,
+    "name": "Bitterfly",
+    "altNames": [],
+    "level": "33",
+    "hp": "4",
+    "exp": "128",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "hell-garden",
+      "necromancy-laboratory"
+    ],
+    "commonDrop": {
+      "itemId": "item-luck-potion",
+      "name": "Luck potion"
+    },
+    "rareDrop": {
+      "itemId": "item-mystic-pendant",
+      "name": "Mystic pendant"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 48,
+      "rareRate": 16
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-jack-o-bones",
+    "bestiaryNo": 106,
+    "name": "Jack O'Bones",
+    "altNames": [],
+    "level": "33",
+    "hp": "20",
+    "exp": "150",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "black-marble-gallery",
+      "reverse-caverns",
+      "reverse-entrance",
+      "reverse-outer-wall",
+      "soul-prison"
+    ],
+    "commonDrop": {
+      "itemId": "item-shuriken",
+      "name": "Shuriken"
+    },
+    "rareDrop": {
+      "itemId": "item-flame-star",
+      "name": "Flame star"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 8,
+      "rareRate": 4
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Holy"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-archer",
+    "bestiaryNo": 107,
+    "name": "Archer",
+    "altNames": [],
+    "level": "34",
+    "hp": "300",
+    "exp": "140",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "anti-chapel"
+    ],
+    "commonDrop": {
+      "itemId": "item-heart-refresh",
+      "name": "Heart Refresh"
+    },
+    "rareDrop": {
+      "itemId": "item-vorpal-blade",
+      "name": "Vorpal blade"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 4,
+      "rareRate": 1
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-werewolf-green",
+    "bestiaryNo": 108,
+    "name": "Werewolf (Green)",
+    "altNames": [],
+    "level": "34",
+    "hp": "280",
+    "exp": "200",
+    "version": "PS1",
+    "isBoss": true,
+    "areas": [
+      "reverse-colosseum"
+    ],
+    "commonDrop": {
+      "itemId": "item-iron-fist",
+      "name": "Iron Fist"
+    },
+    "rareDrop": {
+      "itemId": "item-yasutsuna",
+      "name": "Yasutsuna"
+    },
+    "dropRates": null,
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-black-panther",
+    "bestiaryNo": 109,
+    "name": "Black Panther",
+    "altNames": [],
+    "level": "35",
+    "hp": "35",
+    "exp": "600",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "anti-chapel"
+    ],
+    "commonDrop": {
+      "itemId": "item-meal-ticket",
+      "name": "Meal ticket"
+    },
+    "rareDrop": {
+      "itemId": "item-masamune",
+      "name": "Masamune"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 16,
+      "rareRate": 1
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Fire"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-darkwing-bat",
+    "bestiaryNo": 110,
+    "name": "Darkwing Bat",
+    "altNames": [],
+    "level": "35",
+    "hp": "600",
+    "exp": "1,200",
+    "version": "PS1",
+    "isBoss": true,
+    "areas": [
+      "reverse-clock-tower"
+    ],
+    "commonDrop": null,
+    "rareDrop": null,
+    "dropRates": null,
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-dragon-rider",
+    "bestiaryNo": 111,
+    "name": "Dragon Rider",
+    "altNames": [],
+    "level": "35",
+    "hp": "120",
+    "exp": "150",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "reverse-entrance"
+    ],
+    "commonDrop": null,
+    "rareDrop": null,
+    "dropRates": null,
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-minotaur",
+    "bestiaryNo": 112,
+    "name": "Minotaur",
+    "altNames": [],
+    "level": "35",
+    "hp": "320",
+    "exp": "250",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "reverse-colosseum"
+    ],
+    "commonDrop": {
+      "itemId": "item-sirloin",
+      "name": "Sirloin"
+    },
+    "rareDrop": {
+      "itemId": "item-fury-plate",
+      "name": "Fury plate"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 16,
+      "rareRate": 4
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-nova-skeleton",
+    "bestiaryNo": 113,
+    "name": "Nova Skeleton",
+    "altNames": [],
+    "level": "35",
+    "hp": "20",
+    "exp": "444",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "black-marble-gallery",
+      "reverse-caverns",
+      "reverse-entrance",
+      "reverse-outer-wall",
+      "soul-prison"
+    ],
+    "commonDrop": {
+      "itemId": "item-monster-vial-3",
+      "name": "Monster vial 3"
+    },
+    "rareDrop": {
+      "itemId": "item-terminus-est",
+      "name": "Terminus Est"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 48,
+      "rareRate": 6
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-orobourous",
+    "bestiaryNo": 114,
+    "name": "Orobourous",
+    "altNames": [],
+    "level": "35",
+    "hp": "200",
+    "exp": "150",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "reverse-entrance"
+    ],
+    "commonDrop": {
+      "itemId": "item-karma-coin",
+      "name": "Karma Coin"
+    },
+    "rareDrop": {
+      "itemId": "item-lapis-lazuli",
+      "name": "Lapis lazuli"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 16,
+      "rareRate": 4
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-white-dragon",
+    "bestiaryNo": 115,
+    "name": "White Dragon",
+    "altNames": [],
+    "level": "35",
+    "hp": "260",
+    "exp": "150",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "reverse-colosseum"
+    ],
+    "commonDrop": null,
+    "rareDrop": null,
+    "dropRates": null,
+    "strong": [
+      "Fire"
+    ],
+    "immune": [],
+    "weak": [
+      "Holy"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-fire-warg",
+    "bestiaryNo": 116,
+    "name": "Fire Warg",
+    "altNames": [],
+    "level": "36",
+    "hp": "200",
+    "exp": "160",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "reverse-entrance"
+    ],
+    "commonDrop": {
+      "itemId": "item-turquoise",
+      "name": "Turquoise"
+    },
+    "rareDrop": {
+      "itemId": "item-karma-coin",
+      "name": "Karma Coin"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 20,
+      "rareRate": 4,
+      "saturnRareRate": 8
+    },
+    "strong": [],
+    "immune": [
+      "Fire"
+    ],
+    "weak": [
+      "Ice"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-rock-knight",
+    "bestiaryNo": 117,
+    "name": "Rock Knight",
+    "altNames": [],
+    "level": "36",
+    "hp": "160",
+    "exp": "250",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "reverse-caverns"
+    ],
+    "commonDrop": {
+      "itemId": "item-jewel-knuckles",
+      "name": "Jewel knuckles"
+    },
+    "rareDrop": {
+      "itemId": "item-platinum-mail",
+      "name": "Platinum mail"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 16,
+      "rareRate": 8
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-sniper-of-goth",
+    "bestiaryNo": 118,
+    "name": "Sniper of Goth",
+    "altNames": [],
+    "level": "36",
+    "hp": "50",
+    "exp": "200",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "anti-chapel"
+    ],
+    "commonDrop": {
+      "itemId": "item-magic-missile",
+      "name": "Magic Missile"
+    },
+    "rareDrop": {
+      "itemId": "item-brilliant-mail",
+      "name": "Brilliant mail"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 32,
+      "rareRate": 2
+    },
+    "strong": [
+      "Holy"
+    ],
+    "immune": [],
+    "weak": [
+      "Darkness"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-spectral-sword-spears-shields",
+    "bestiaryNo": 119,
+    "name": "Spectral Sword (Spears & Shields)",
+    "altNames": [],
+    "level": "36",
+    "hp": "540",
+    "exp": "400",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "anti-chapel"
+    ],
+    "commonDrop": {
+      "itemId": "item-gurthang",
+      "name": "Gurthang"
+    },
+    "rareDrop": {
+      "itemId": "item-mablung-sword",
+      "name": "Mablung Sword"
+    },
+    "dropRates": null,
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-ghost-dancer",
+    "bestiaryNo": 120,
+    "name": "Ghost Dancer",
+    "altNames": [],
+    "level": "37",
+    "hp": "30",
+    "exp": "160",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "death-wings-lair"
+    ],
+    "commonDrop": {
+      "itemId": "item-buffalo-star",
+      "name": "Buffalo star"
+    },
+    "rareDrop": {
+      "itemId": "item-stone-mask",
+      "name": "Stone mask"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 24,
+      "rareRate": 16
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Holy"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-warg-rider",
+    "bestiaryNo": 121,
+    "name": "Warg Rider",
+    "altNames": [],
+    "level": "37",
+    "hp": "120",
+    "exp": "160",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "reverse-entrance"
+    ],
+    "commonDrop": null,
+    "rareDrop": null,
+    "dropRates": null,
+    "strong": [
+      "CUT"
+    ],
+    "immune": [
+      "Fire"
+    ],
+    "weak": [
+      "Ice"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-cave-troll",
+    "bestiaryNo": 122,
+    "name": "Cave Troll",
+    "altNames": [
+      "Chupacabra"
+    ],
+    "level": "38",
+    "hp": "88",
+    "exp": "333",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "hell-garden",
+      "reverse-caverns"
+    ],
+    "commonDrop": {
+      "itemId": "item-neutron-bomb",
+      "name": "Neutron bomb"
+    },
+    "rareDrop": {
+      "itemId": "item-nauglamir",
+      "name": "Nauglamir"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 32,
+      "rareRate": 16
+    },
+    "strong": [
+      "Water"
+    ],
+    "immune": [],
+    "weak": [
+      "Fire"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-dark-octopus",
+    "bestiaryNo": 123,
+    "name": "Dark Octopus",
+    "altNames": [],
+    "level": "38",
+    "hp": "280",
+    "exp": "120",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "reverse-caverns"
+    ],
+    "commonDrop": {
+      "itemId": "item-sushi",
+      "name": "Sushi"
+    },
+    "rareDrop": {
+      "itemId": "item-green-tea",
+      "name": "Green tea"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 16,
+      "rareRate": 10
+    },
+    "strong": [
+      "Water"
+    ],
+    "immune": [],
+    "weak": [
+      "Fire",
+      "Thunder"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-fire-demon",
+    "bestiaryNo": 124,
+    "name": "Fire Demon",
+    "altNames": [],
+    "level": "38",
+    "hp": "320",
+    "exp": "666",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "necromancy-laboratory"
+    ],
+    "commonDrop": {
+      "itemId": "item-fire-shield",
+      "name": "Fire shield"
+    },
+    "rareDrop": {
+      "itemId": "item-marsil",
+      "name": "Marsil"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 6,
+      "rareRate": 4
+    },
+    "strong": [],
+    "immune": [
+      "Fire"
+    ],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-gorgon",
+    "bestiaryNo": 125,
+    "name": "Gorgon",
+    "altNames": [],
+    "level": "38",
+    "hp": "240",
+    "exp": "555",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "black-marble-gallery"
+    ],
+    "commonDrop": {
+      "itemId": "item-hammer",
+      "name": "Hammer"
+    },
+    "rareDrop": {
+      "itemId": "item-stone-sword",
+      "name": "Stone sword"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 20,
+      "rareRate": 8
+    },
+    "strong": [
+      "Fire",
+      "Stone",
+      "CUT",
+      "HIT"
+    ],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-malachi",
+    "bestiaryNo": 126,
+    "name": "Malachi",
+    "altNames": [],
+    "level": "39",
+    "hp": "450",
+    "exp": "666",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "death-wings-lair"
+    ],
+    "commonDrop": {
+      "itemId": "item-dark-shield",
+      "name": "Dark shield"
+    },
+    "rareDrop": {
+      "itemId": "item-dark-armor",
+      "name": "Dark armor"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 8,
+      "rareRate": 4
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Holy"
+    ],
+    "absorb": [
+      "Darkness"
+    ],
+    "description": ""
+  },
+  {
+    "id": "enemy-akmodan-ii",
+    "bestiaryNo": 127,
+    "name": "Akmodan II",
+    "altNames": [],
+    "level": "40",
+    "hp": "1,200",
+    "exp": "2,500",
+    "version": "PS1",
+    "isBoss": true,
+    "areas": [
+      "death-wings-lair"
+    ],
+    "commonDrop": null,
+    "rareDrop": null,
+    "dropRates": null,
+    "strong": [],
+    "immune": [
+      "Stone",
+      "Poison",
+      "Curse"
+    ],
+    "weak": [
+      "Holy",
+      "Fire"
+    ],
+    "absorb": [
+      "Darkness"
+    ],
+    "description": ""
+  },
+  {
+    "id": "enemy-blue-venus-weed",
+    "bestiaryNo": 128,
+    "name": "Blue Venus Weed",
+    "altNames": [],
+    "level": "40",
+    "hp": "100",
+    "exp": "1,000",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "hell-garden",
+      "reverse-caverns",
+      "reverse-entrance"
+    ],
+    "commonDrop": {
+      "itemId": "item-zwei-hander",
+      "name": "Zwei hander"
+    },
+    "rareDrop": {
+      "itemId": "item-heart-refresh",
+      "name": "Heart Refresh"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 16,
+      "rareRate": 4
+    },
+    "strong": [
+      "HIT"
+    ],
+    "immune": [],
+    "weak": [
+      "Fire"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-doppleganger40",
+    "bestiaryNo": 129,
+    "name": "Doppleganger40",
+    "altNames": [],
+    "level": "40",
+    "hp": "777",
+    "exp": "2,001",
+    "version": "PS1",
+    "isBoss": true,
+    "areas": [
+      "reverse-caverns"
+    ],
+    "commonDrop": null,
+    "rareDrop": null,
+    "dropRates": null,
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-medusa",
+    "bestiaryNo": 130,
+    "name": "Medusa",
+    "altNames": [],
+    "level": "40",
+    "hp": "1,100",
+    "exp": "2,500",
+    "version": "PS1",
+    "isBoss": true,
+    "areas": [
+      "anti-chapel"
+    ],
+    "commonDrop": null,
+    "rareDrop": null,
+    "dropRates": null,
+    "strong": [
+      "HIT"
+    ],
+    "immune": [],
+    "weak": [],
+    "absorb": [
+      "Stone"
+    ],
+    "description": ""
+  },
+  {
+    "id": "enemy-the-creature",
+    "bestiaryNo": 131,
+    "name": "The Creature",
+    "altNames": [],
+    "level": "40",
+    "hp": "1,100",
+    "exp": "2,500",
+    "version": "PS1",
+    "isBoss": true,
+    "areas": [
+      "reverse-outer-wall"
+    ],
+    "commonDrop": null,
+    "rareDrop": null,
+    "dropRates": null,
+    "strong": [],
+    "immune": [
+      "Thunder"
+    ],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-fake-grant",
+    "bestiaryNo": 132,
+    "name": "Fake Grant",
+    "altNames": [],
+    "level": "41",
+    "hp": "800",
+    "exp": "1,200",
+    "version": "PS1",
+    "isBoss": true,
+    "areas": [
+      "reverse-colosseum"
+    ],
+    "commonDrop": null,
+    "rareDrop": null,
+    "dropRates": null,
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-fake-trevor",
+    "bestiaryNo": 133,
+    "name": "Fake Trevor",
+    "altNames": [],
+    "level": "41",
+    "hp": "1,200",
+    "exp": "1,000",
+    "version": "PS1",
+    "isBoss": true,
+    "areas": [
+      "reverse-colosseum"
+    ],
+    "commonDrop": null,
+    "rareDrop": null,
+    "dropRates": null,
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-imp",
+    "bestiaryNo": 134,
+    "name": "Imp",
+    "altNames": [],
+    "level": "41",
+    "hp": "43",
+    "exp": "66",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "anti-chapel",
+      "necromancy-laboratory",
+      "reverse-caverns"
+    ],
+    "commonDrop": {
+      "itemId": "item-luck-potion",
+      "name": "Luck potion"
+    },
+    "rareDrop": {
+      "itemId": "item-king-s-stone",
+      "name": "King's stone"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 32,
+      "rareRate": 4
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-fake-sypha",
+    "bestiaryNo": 135,
+    "name": "Fake Sypha",
+    "altNames": [],
+    "level": "42",
+    "hp": "1,000",
+    "exp": "1,500",
+    "version": "PS1",
+    "isBoss": true,
+    "areas": [
+      "reverse-colosseum"
+    ],
+    "commonDrop": null,
+    "rareDrop": null,
+    "dropRates": null,
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-beezelbub",
+    "bestiaryNo": 136,
+    "name": "Beezelbub",
+    "altNames": [],
+    "level": "44",
+    "hp": "2,000",
+    "exp": "4,444",
+    "version": "PS1",
+    "isBoss": true,
+    "areas": [
+      "necromancy-laboratory"
+    ],
+    "commonDrop": null,
+    "rareDrop": null,
+    "dropRates": null,
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Holy"
+    ],
+    "absorb": [
+      "Darkness"
+    ],
+    "description": ""
+  },
+  {
+    "id": "enemy-azaghal",
+    "bestiaryNo": 137,
+    "name": "Azaghal",
+    "altNames": [],
+    "level": "45",
+    "hp": "330",
+    "exp": "700",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "death-wings-lair",
+      "reverse-colosseum"
+    ],
+    "commonDrop": {
+      "itemId": "item-covenant-stone",
+      "name": "Covenant stone"
+    },
+    "rareDrop": {
+      "itemId": "item-mourneblade",
+      "name": "Mourneblade"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 12,
+      "rareRate": 4
+    },
+    "strong": [
+      "Darkness",
+      "HIT"
+    ],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-frozen-half",
+    "bestiaryNo": 138,
+    "name": "Frozen Half",
+    "altNames": [],
+    "level": "45",
+    "hp": "118",
+    "exp": "600",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "floating-catacombs"
+    ],
+    "commonDrop": {
+      "itemId": "item-necklace-of-j",
+      "name": "Necklace of J"
+    },
+    "rareDrop": {
+      "itemId": "item-opal-circlet",
+      "name": "Opal circlet"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 16,
+      "rareRate": 6
+    },
+    "strong": [
+      "Water"
+    ],
+    "immune": [],
+    "weak": [
+      "Fire"
+    ],
+    "absorb": [
+      "Ice"
+    ],
+    "description": ""
+  },
+  {
+    "id": "enemy-salome",
+    "bestiaryNo": 139,
+    "name": "Salome",
+    "altNames": [],
+    "level": "45",
+    "hp": "210",
+    "exp": "450",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "floating-catacombs"
+    ],
+    "commonDrop": {
+      "itemId": "item-wizard-hat",
+      "name": "Wizard hat"
+    },
+    "rareDrop": {
+      "itemId": "item-manna-prism",
+      "name": "Manna prism"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 8,
+      "rareRate": 6
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-richter-belmont",
+    "bestiaryNo": 140,
+    "name": "Richter Belmont",
+    "altNames": [],
+    "level": "48",
+    "hp": "400",
+    "exp": "",
+    "version": "PS1",
+    "isBoss": true,
+    "areas": [
+      "castle-keep"
+    ],
+    "commonDrop": null,
+    "rareDrop": null,
+    "dropRates": null,
+    "strong": [],
+    "immune": [
+      "Holy",
+      "Stone"
+    ],
+    "weak": [
+      "Darkness"
+    ],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-dodo-bird",
+    "bestiaryNo": 141,
+    "name": "Dodo Bird",
+    "altNames": [],
+    "level": "49",
+    "hp": "2",
+    "exp": "111",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "reverse-entrance"
+    ],
+    "commonDrop": {
+      "itemId": "item-heart-broach",
+      "name": "Heart broach"
+    },
+    "rareDrop": {
+      "itemId": "item-runesword",
+      "name": "Runesword"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 8,
+      "rareRate": 2
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-galamoth",
+    "bestiaryNo": 142,
+    "name": "Galamoth",
+    "altNames": [],
+    "level": "50",
+    "hp": "12,000",
+    "exp": "9,999",
+    "version": "PS1",
+    "isBoss": true,
+    "areas": [
+      "floating-catacombs"
+    ],
+    "commonDrop": null,
+    "rareDrop": null,
+    "dropRates": null,
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-guardian",
+    "bestiaryNo": 143,
+    "name": "Guardian",
+    "altNames": [],
+    "level": "60",
+    "hp": "500",
+    "exp": "1,500",
+    "version": "PS1",
+    "isBoss": false,
+    "areas": [
+      "black-marble-gallery"
+    ],
+    "commonDrop": {
+      "itemId": "item-great-sword",
+      "name": "Great Sword"
+    },
+    "rareDrop": {
+      "itemId": "item-god-s-garb",
+      "name": "God's Garb"
+    },
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 1,
+      "rareRate": 2
+    },
+    "strong": [
+      "CUT"
+    ],
+    "immune": [
+      "Fire",
+      "Thunder",
+      "Ice"
+    ],
+    "weak": [],
+    "absorb": [
+      "Darkness"
+    ],
+    "description": ""
+  },
+  {
+    "id": "enemy-death",
+    "bestiaryNo": 144,
+    "name": "Death",
+    "altNames": [],
+    "level": "66",
+    "hp": "888",
+    "exp": "4,444",
+    "version": "PS1",
+    "isBoss": true,
+    "areas": [
+      "cave"
+    ],
+    "commonDrop": null,
+    "rareDrop": null,
+    "dropRates": null,
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Holy"
+    ],
+    "absorb": [
+      "Darkness"
+    ],
+    "description": ""
+  },
+  {
+    "id": "enemy-shaft",
+    "bestiaryNo": 145,
+    "name": "Shaft",
+    "altNames": [],
+    "level": "88",
+    "hp": "1,300",
+    "exp": "",
+    "version": "PS1",
+    "isBoss": true,
+    "areas": [
+      "black-marble-gallery"
+    ],
+    "commonDrop": null,
+    "rareDrop": null,
+    "dropRates": null,
+    "strong": [],
+    "immune": [
+      "Poison"
+    ],
+    "weak": [],
+    "absorb": [],
+    "description": ""
+  },
+  {
+    "id": "enemy-dracula-final-boss",
+    "bestiaryNo": 146,
+    "name": "Dracula (Final Boss)",
+    "altNames": [],
+    "level": "98",
+    "hp": "10,000",
+    "exp": "",
+    "version": "PS1",
+    "isBoss": true,
+    "areas": [
+      "black-marble-gallery"
+    ],
+    "commonDrop": null,
+    "rareDrop": null,
+    "dropRates": null,
+    "strong": [
+      "Fire",
+      "Thunder"
+    ],
+    "immune": [
+      "Poison"
+    ],
+    "weak": [],
+    "absorb": [
+      "Darkness"
+    ],
+    "description": ""
+  },
+  {
+    "id": "enemy-gargoyle-lv15",
+    "bestiaryNo": 147,
+    "name": "Gargoyle (Lv.15)",
+    "altNames": [
+      "Red Gargoyle",
+      "Terra-cotta Gargoyle"
+    ],
+    "level": "15",
+    "hp": "50",
+    "exp": "50",
+    "version": "Saturn",
+    "isBoss": false,
+    "areas": [
+      "underground-garden"
+    ],
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 16,
+      "rareRate": 4
+    },
+    "strong": [
+      "Stone"
+    ],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": "A living statue. The castle's crime prevention system.",
+    "commonDrop": {
+      "itemId": "item-100",
+      "name": "$100"
+    },
+    "rareDrop": {
+      "itemId": "item-zircon",
+      "name": "Zircon"
+    }
+  },
+  {
+    "id": "enemy-gargoyle-lv25",
+    "bestiaryNo": 148,
+    "name": "Gargoyle (Lv.25)",
+    "altNames": [
+      "Red Gargoyle",
+      "Marble Gargoyle"
+    ],
+    "level": "25",
+    "hp": "80",
+    "exp": "150",
+    "version": "Saturn",
+    "isBoss": false,
+    "areas": [
+      "cursed-prison"
+    ],
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 16,
+      "rareRate": 4
+    },
+    "strong": [
+      "Stone"
+    ],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": "A living statue. The castle's crime prevention system.",
+    "commonDrop": {
+      "itemId": "item-100",
+      "name": "$100"
+    },
+    "rareDrop": {
+      "itemId": "item-zircon",
+      "name": "Zircon"
+    }
+  },
+  {
+    "id": "enemy-gargoyle-lv35",
+    "bestiaryNo": 149,
+    "name": "Gargoyle (Lv.35)",
+    "altNames": [
+      "Granite Gargoyle",
+      "Black Gargoyle"
+    ],
+    "level": "35",
+    "hp": "110",
+    "exp": "250",
+    "version": "Saturn",
+    "isBoss": false,
+    "areas": [
+      "soul-prison"
+    ],
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 16,
+      "rareRate": 2
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": "A living statue. The castle's crime prevention system.",
+    "commonDrop": {
+      "itemId": "item-100",
+      "name": "$100"
+    },
+    "rareDrop": {
+      "itemId": "item-double-blade-axe",
+      "name": "Double Blade Axe"
+    }
+  },
+  {
+    "id": "enemy-water-leaper",
+    "bestiaryNo": 150,
+    "name": "Water Leaper",
+    "altNames": [],
+    "level": "3",
+    "hp": "10",
+    "exp": "12",
+    "version": "Saturn",
+    "isBoss": false,
+    "areas": [
+      "underground-garden"
+    ],
+    "dropRates": null,
+    "strong": [],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": "Jolly creature of the river. Tastes like chicken.",
+    "commonDrop": null,
+    "rareDrop": null
+  },
+  {
+    "id": "enemy-skeleton-beast",
+    "bestiaryNo": 151,
+    "name": "Skeleton Beast",
+    "altNames": [],
+    "level": "3",
+    "hp": "6",
+    "exp": "8",
+    "version": "Saturn",
+    "isBoss": false,
+    "areas": [
+      "underground-garden"
+    ],
+    "dropRates": null,
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Holy"
+    ],
+    "absorb": [],
+    "description": "Artificial beast made from various animal bones.",
+    "commonDrop": null,
+    "rareDrop": null
+  },
+  {
+    "id": "enemy-skeleton-breeder",
+    "bestiaryNo": 152,
+    "name": "Skel. Breeder",
+    "altNames": [
+      "Skeleton Breeder"
+    ],
+    "level": "4",
+    "hp": "12",
+    "exp": "10",
+    "version": "Saturn",
+    "isBoss": false,
+    "areas": [
+      "underground-garden"
+    ],
+    "dropRates": null,
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Holy"
+    ],
+    "absorb": [],
+    "description": "Skeleton of a tracker who walks with Skeleton Beasts.",
+    "commonDrop": null,
+    "rareDrop": null
+  },
+  {
+    "id": "enemy-gardener",
+    "bestiaryNo": 153,
+    "name": "Gardener",
+    "altNames": [],
+    "level": "20",
+    "hp": "130",
+    "exp": "120",
+    "version": "Saturn",
+    "isBoss": false,
+    "areas": [
+      "underground-garden"
+    ],
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 24,
+      "rareRate": 8
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Fire"
+    ],
+    "absorb": [],
+    "description": "The castle's mad gardener kills all who ruin the garden.",
+    "commonDrop": {
+      "itemId": "item-orange",
+      "name": "Orange"
+    },
+    "rareDrop": {
+      "itemId": "item-peanuts",
+      "name": "Peanuts"
+    }
+  },
+  {
+    "id": "enemy-human-face-tree",
+    "bestiaryNo": 154,
+    "name": "Human Face Tree",
+    "altNames": [
+      "Jinmenju",
+      "Jinnunja"
+    ],
+    "level": "21",
+    "hp": "250",
+    "exp": "125",
+    "version": "Saturn",
+    "isBoss": false,
+    "areas": [
+      "underground-garden"
+    ],
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 24,
+      "rareRate": 8
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Holy"
+    ],
+    "absorb": [
+      "Darkness"
+    ],
+    "description": "Always smiling due to its fruitful, human-faced crop.",
+    "commonDrop": {
+      "itemId": "item-apple",
+      "name": "Apple"
+    },
+    "rareDrop": {
+      "itemId": "item-antivenom",
+      "name": "Antivenom"
+    }
+  },
+  {
+    "id": "enemy-man-eater",
+    "bestiaryNo": 155,
+    "name": "Man Eater",
+    "altNames": [
+      "Venus Man Trap",
+      "Hitotorisou"
+    ],
+    "level": "22",
+    "hp": "128",
+    "exp": "140",
+    "version": "Saturn",
+    "isBoss": false,
+    "areas": [
+      "underground-garden"
+    ],
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 16,
+      "rareRate": 4
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Fire"
+    ],
+    "absorb": [],
+    "description": "Giant venus fly trap that preys on humans, not flies.",
+    "commonDrop": {
+      "itemId": "item-banana",
+      "name": "Banana"
+    },
+    "rareDrop": {
+      "itemId": "item-woodland-shield",
+      "name": "Woodland Shield"
+    }
+  },
+  {
+    "id": "enemy-skeleton-leader",
+    "bestiaryNo": 156,
+    "name": "Skeleton Leader",
+    "altNames": [],
+    "level": "24",
+    "hp": "444",
+    "exp": "400",
+    "version": "Saturn",
+    "isBoss": true,
+    "areas": [
+      "underground-garden"
+    ],
+    "dropRates": null,
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Holy"
+    ],
+    "absorb": [],
+    "description": "Leader of skeleton soldiers. Its bones broke in a duel. Rewards a Life Max Up.",
+    "commonDrop": null,
+    "rareDrop": null
+  },
+  {
+    "id": "enemy-will-o-wisp",
+    "bestiaryNo": 157,
+    "name": "Will O' Wisp",
+    "altNames": [
+      "Will-o'-Wisp"
+    ],
+    "level": "23",
+    "hp": "4",
+    "exp": "90",
+    "version": "Saturn",
+    "isBoss": false,
+    "areas": [
+      "cursed-prison"
+    ],
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 16,
+      "rareRate": 4
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Holy"
+    ],
+    "absorb": [],
+    "description": "The light manipulating the corpse is the true body.",
+    "commonDrop": {
+      "itemId": "item-potion",
+      "name": "Potion"
+    },
+    "rareDrop": {
+      "itemId": "item-manna-prism",
+      "name": "Manna prism"
+    }
+  },
+  {
+    "id": "enemy-specter",
+    "bestiaryNo": 158,
+    "name": "Specter",
+    "altNames": [
+      "Spectre"
+    ],
+    "level": "25",
+    "hp": "20",
+    "exp": "120",
+    "version": "Saturn",
+    "isBoss": false,
+    "areas": [
+      "cursed-prison"
+    ],
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 16,
+      "rareRate": 4
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Holy"
+    ],
+    "absorb": [],
+    "description": "An immaterial ghost. Only holy weapons can kill it.",
+    "commonDrop": {
+      "itemId": "item-antivenom",
+      "name": "Antivenom"
+    },
+    "rareDrop": {
+      "itemId": "item-manna-prism",
+      "name": "Manna prism"
+    }
+  },
+  {
+    "id": "enemy-copper-armor",
+    "bestiaryNo": 159,
+    "name": "Copper Armor",
+    "altNames": [],
+    "level": "30",
+    "hp": "230",
+    "exp": "300",
+    "version": "Saturn",
+    "isBoss": false,
+    "areas": [
+      "hell-garden"
+    ],
+    "dropRates": null,
+    "strong": [
+      "CUT"
+    ],
+    "immune": [],
+    "weak": [],
+    "absorb": [],
+    "description": "An antique piece that is very valuable.",
+    "commonDrop": null,
+    "rareDrop": null
+  },
+  {
+    "id": "enemy-wraith",
+    "bestiaryNo": 160,
+    "name": "Wraith",
+    "altNames": [],
+    "level": "32",
+    "hp": "300",
+    "exp": "220",
+    "version": "Saturn",
+    "isBoss": false,
+    "areas": [
+      "soul-prison"
+    ],
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 16,
+      "rareRate": 2
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Holy"
+    ],
+    "absorb": [],
+    "description": "Beware of contact with this terrible spirit of death.",
+    "commonDrop": {
+      "itemId": "item-pentagram",
+      "name": "Pentagram"
+    },
+    "rareDrop": {
+      "itemId": "item-muramasa",
+      "name": "Muramasa"
+    }
+  },
+  {
+    "id": "enemy-wight",
+    "bestiaryNo": 161,
+    "name": "Wight",
+    "altNames": [],
+    "level": "34",
+    "hp": "280",
+    "exp": "210",
+    "version": "Saturn",
+    "isBoss": false,
+    "areas": [
+      "soul-prison"
+    ],
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 8,
+      "rareRate": 2
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Holy"
+    ],
+    "absorb": [],
+    "description": "A desecrated soul whose hatred never fades.",
+    "commonDrop": {
+      "itemId": "item-dark-shield",
+      "name": "Dark shield"
+    },
+    "rareDrop": {
+      "itemId": "item-skull-shield",
+      "name": "Skull shield"
+    }
+  },
+  {
+    "id": "enemy-skel-guardian",
+    "bestiaryNo": 162,
+    "name": "Skel. Guardian",
+    "altNames": [
+      "Skeleton Guardian"
+    ],
+    "level": "37",
+    "hp": "320",
+    "exp": "500",
+    "version": "Saturn",
+    "isBoss": false,
+    "areas": [
+      "hell-garden"
+    ],
+    "dropRates": null,
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Holy"
+    ],
+    "absorb": [],
+    "description": "Skeleton with shield and spear. Guards key places.",
+    "commonDrop": null,
+    "rareDrop": null
+  },
+  {
+    "id": "enemy-ifrit",
+    "bestiaryNo": 163,
+    "name": "Ifrit",
+    "altNames": [
+      "Efreet"
+    ],
+    "level": "46",
+    "hp": "330",
+    "exp": "700",
+    "version": "Saturn",
+    "isBoss": false,
+    "areas": [
+      "hell-garden"
+    ],
+    "dropRates": {
+      "baseRate": 64,
+      "commonRate": 8,
+      "rareRate": 2
+    },
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Ice"
+    ],
+    "absorb": [
+      "Fire"
+    ],
+    "description": "Angry demon. Literally, a man who burns.",
+    "commonDrop": {
+      "itemId": "item-fire-mail",
+      "name": "Fire mail"
+    },
+    "rareDrop": {
+      "itemId": "item-marsil",
+      "name": "Marsil"
+    }
+  },
+  {
+    "id": "enemy-maria-renard",
+    "bestiaryNo": 164,
+    "name": "Maria Renard",
+    "altNames": [
+      "Maria (Saturn/PSP Boss)"
+    ],
+    "level": "46 (PSP) / 48 (Saturn)",
+    "hp": "400",
+    "exp": "0",
+    "version": "PSP / Saturn",
+    "isBoss": true,
+    "areas": [
+      "marble-gallery"
+    ],
+    "dropRates": null,
+    "strong": [
+      "Holy (PSP)"
+    ],
+    "immune": [
+      "Stone (PSP)"
+    ],
+    "weak": [
+      "Darkness"
+    ],
+    "absorb": [],
+    "description": "Vampire hunter. 4 beasts of legend. Seeks Richter. Optional boss in Castle Center (Marble Gallery) before receiving Holy Glasses.",
+    "commonDrop": null,
+    "rareDrop": null
+  },
+  {
+    "id": "enemy-ghost-skull",
+    "bestiaryNo": 165,
+    "name": "Ghost Skull",
+    "altNames": [
+      "Cut Outer Wall Skull (0xB1)"
+    ],
+    "level": "12",
+    "hp": "16",
+    "exp": "20",
+    "version": "Cut / Optional",
+    "isBoss": false,
+    "areas": [
+      "outer-wall"
+    ],
+    "dropRates": null,
+    "strong": [],
+    "immune": [],
+    "weak": [
+      "Holy"
+    ],
+    "absorb": [],
+    "description": "A burning skull that rides the night winds of the wall. Optional cut Outer Wall enemy (MOD_OUTER_WALL_GHOST in SOTN Ultimate).",
+    "commonDrop": null,
+    "rareDrop": null
+  }
+]

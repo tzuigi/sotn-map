@@ -1,0 +1,17 @@
+node_modules
+dist
+.git
+.gitignore
+.github
+scratch
+sync-data
+sync/__pycache__
+coverage
+*.log
+*.tsbuildinfo
+.env
+.env.*
+.DS_Store
+Thumbs.db
+Desktop.ini
+README.md

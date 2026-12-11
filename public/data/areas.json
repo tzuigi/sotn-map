@@ -1,0 +1,1059 @@
+[
+  {
+    "id": "entrance",
+    "numericId": 1,
+    "name": "Entrance",
+    "castle": "normal",
+    "isSaturn": false,
+    "color": "#bea647",
+    "savePoints": 2,
+    "heartMaxUps": 2,
+    "lifeMaxUps": 3,
+    "hasWarp": true,
+    "connections": [
+      "Alchemy Laboratory",
+      "Marble Gallery",
+      "Underground Caverns",
+      "Underground Garden"
+    ],
+    "notes": "SOTN Ultimate extends the left shaft down to (2,44) to connect to Underground Garden, moves the hidden Save Room to (3,43), and adds Warp Room #6 at (2,45).",
+    "enemyIds": [
+      "enemy-bat",
+      "enemy-zombie",
+      "enemy-merman-orange",
+      "enemy-warg",
+      "enemy-bone-scimitar",
+      "enemy-merman-red",
+      "enemy-bloody-zombie",
+      "enemy-owl",
+      "enemy-owl-knight",
+      "enemy-blade",
+      "enemy-gurkha"
+    ],
+    "interactions": [
+      {
+        "roomId": "N-20-40",
+        "x": 20,
+        "y": 40,
+        "castle": "normal",
+        "title": "Death appears and takes all of your gear",
+        "detail": "Death appears here and strips your equipment — get out before he reaches you."
+      }
+    ],
+    "description": "Death takes your starting equipment in the opening passage. Collect Cube of Zoe so candles release items, then head east to Alchemy Laboratory; the lower shaft is an optional detour into Underground Garden. Return with Soul of Bat from Long Library to fly up the entrance shaft for Power of Wolf and reach the upper corridor containing Holy Mail. For Jewel Sword and Life Apple, break both sides of the large rock, pass through its tunnel left-to-right as a Wolf, then right-to-left as a Bat. The original upper warp is unlocked from inside: arrive through another warp, collect the Heart Max Up, and step on the switch to open the wall back into Entrance."
+  },
+  {
+    "id": "alchemy-laboratory",
+    "numericId": 2,
+    "name": "Alchemy Laboratory",
+    "castle": "normal",
+    "isSaturn": false,
+    "color": "#ce5b5b",
+    "savePoints": 3,
+    "heartMaxUps": 1,
+    "lifeMaxUps": 2,
+    "hasWarp": false,
+    "connections": [
+      "Entrance",
+      "Marble Gallery",
+      "Royal Chapel"
+    ],
+    "notes": "",
+    "enemyIds": [
+      "enemy-blood-skeleton",
+      "enemy-skeleton",
+      "enemy-bone-scimitar",
+      "enemy-spittle-bone",
+      "enemy-axe-knight-green",
+      "enemy-bloody-zombie",
+      "enemy-gaibon",
+      "enemy-slogra"
+    ],
+    "interactions": [],
+    "description": "Use the switches and movable boxes to cross the spike traps and collect the equipment on the tables. Defeat Slogra and Gaibon, then follow the passage to Marble Gallery. Buy Jewel of Open from the Master Librarian in Long Library and return to unlock the blue door to Royal Chapel. Later, use Soul of Bat to fly into the high rooms containing Bat Card and Skill of Wolf. Check the breakable floor near the lower rooms for a hidden Life Max Up."
+  },
+  {
+    "id": "marble-gallery",
+    "numericId": 3,
+    "name": "Marble Gallery",
+    "castle": "normal",
+    "isSaturn": false,
+    "color": "#d8b183",
+    "savePoints": 2,
+    "heartMaxUps": 2,
+    "lifeMaxUps": 2,
+    "hasWarp": false,
+    "connections": [
+      "Alchemy Laboratory",
+      "Cursed Prison",
+      "Entrance",
+      "Olrox's Quarters",
+      "Outer Wall",
+      "Underground Caverns"
+    ],
+    "notes": "",
+    "enemyIds": [
+      "enemy-skeleton",
+      "enemy-axe-knight-green",
+      "enemy-slinger",
+      "enemy-ouija-table",
+      "enemy-skelerang",
+      "enemy-ghost",
+      "enemy-marionette",
+      "enemy-diplocephalus",
+      "enemy-flea-man",
+      "enemy-plate-lord",
+      "enemy-stone-rose",
+      "enemy-ctulhu",
+      "enemy-maria-renard"
+    ],
+    "interactions": [
+      {
+        "roomId": "N-40-24",
+        "x": 40,
+        "y": 24,
+        "castle": "normal",
+        "title": "Floor opened by switch at (45, 20)",
+        "detail": "A floor panel opens once the switch at (45, 20) is pulled."
+      },
+      {
+        "roomId": "N-46-24",
+        "x": 46,
+        "y": 24,
+        "castle": "normal",
+        "title": "Switch opens floors at (39, 20) and (43, 21)",
+        "detail": "Pulling this switch opens the floors at (39, 20) and (43, 21)."
+      },
+      {
+        "roomId": "N-44-25",
+        "x": 44,
+        "y": 25,
+        "castle": "normal",
+        "title": "Floor opened by switch at (45, 20)",
+        "detail": "A floor panel opens once the switch at (45, 20) is pulled."
+      }
+    ],
+    "description": "Cross the gallery toward Outer Wall, collecting Spirit Orb along the lower route. After buying Jewel of Open in Long Library, open the blue door and activate the switch that opens the red floor passages. Return with Leap Stone from Castle Keep to double-jump into the Clock Room's upper branches; the moving statue opens the route toward Olrox's Quarters, while the Clock subweapon opens the opposite statue route to the Alucart equipment. Soul of Bat lets you fly above the clock to Gravity Boots. Equip Gold Ring from Underground Caverns and Silver Ring from Royal Chapel together in the Clock Room to open the floor; descend to meet Maria and receive Holy Glasses."
+  },
+  {
+    "id": "outer-wall",
+    "numericId": 4,
+    "name": "Outer Wall",
+    "castle": "normal",
+    "isSaturn": false,
+    "color": "#5d49e9",
+    "savePoints": 2,
+    "heartMaxUps": 1,
+    "lifeMaxUps": 2,
+    "hasWarp": true,
+    "connections": [
+      "Clock Tower",
+      "Long Library",
+      "Marble Gallery"
+    ],
+    "notes": "",
+    "enemyIds": [
+      "enemy-skeleton",
+      "enemy-medusa-head-blue",
+      "enemy-bone-musket",
+      "enemy-medusa-head-yellow",
+      "enemy-axe-knight-blue",
+      "enemy-bone-archer",
+      "enemy-doppleganger10",
+      "enemy-skeleton-ape",
+      "enemy-spear-guard",
+      "enemy-sword-lord",
+      "enemy-armor-lord",
+      "enemy-ghost-skull"
+    ],
+    "interactions": [
+      {
+        "roomId": "N-60-15",
+        "x": 60,
+        "y": 15,
+        "castle": "normal",
+        "title": "Switch activates elevator",
+        "detail": "Pull the switch to start the elevator."
+      }
+    ],
+    "description": "Defeat Doppleganger10 and climb the tower. Activate the elevator switch, then collect Soul of Wolf beside the elevator shaft. Enter the warp room above the elevator and use it to reach the original Entrance warp; leave that warp and step on its switch to unlock the shortcut. Take the middle branch to Long Library for Jewel of Open. Return with Leap Stone to double-jump to the Garnet ledge, and use Form of Mist to pass the lower grate to Mirror Cuirass and Jewel Knuckles. The upper exit leads into Clock Tower."
+  },
+  {
+    "id": "long-library",
+    "numericId": 5,
+    "name": "Long Library",
+    "castle": "normal",
+    "isSaturn": false,
+    "color": "#9a7313",
+    "savePoints": 1,
+    "heartMaxUps": 0,
+    "lifeMaxUps": 2,
+    "hasWarp": false,
+    "connections": [
+      "Outer Wall"
+    ],
+    "notes": "",
+    "enemyIds": [
+      "enemy-skeleton",
+      "enemy-thornweed",
+      "enemy-flea-man",
+      "enemy-spellbook",
+      "enemy-ectoplasm",
+      "enemy-dhuron",
+      "enemy-magic-tome",
+      "enemy-corpseweed",
+      "enemy-mudman",
+      "enemy-flea-armor",
+      "enemy-lesser-demon"
+    ],
+    "interactions": [
+      {
+        "roomId": "N-49-20",
+        "x": 49,
+        "y": 20,
+        "castle": "normal",
+        "title": "Master Librarian",
+        "detail": "Shop counter — buy and sell equipment."
+      }
+    ],
+    "description": "Buy Jewel of Open from the Master Librarian for $500, then take it to Alchemy Laboratory's blue door to reach Royal Chapel. Return after collecting Leap Stone in Castle Keep and Form of Mist in Colosseum: double-jump onto the upper route, defeat Lesser Demon, and pass the grate as Mist to collect Soul of Bat. Bat flight then reaches Faerie Card and the high consumable room. Push the bookshelf to reveal Holy Rod and Topaz Circlet. After finding Gravity Boots above Marble Gallery's clock, super-jump into the Librarian's chair from below for his hidden rewards."
+  },
+  {
+    "id": "clock-tower",
+    "numericId": 6,
+    "name": "Clock Tower",
+    "castle": "normal",
+    "isSaturn": false,
+    "color": "#3823cc",
+    "savePoints": 0,
+    "heartMaxUps": 1,
+    "lifeMaxUps": 2,
+    "hasWarp": false,
+    "connections": [
+      "Castle Keep",
+      "Outer Wall"
+    ],
+    "notes": "",
+    "enemyIds": [
+      "enemy-flea-man",
+      "enemy-medusa-head-blue",
+      "enemy-medusa-head-yellow",
+      "enemy-phantom-skull",
+      "enemy-sword-lord",
+      "enemy-skull-lord",
+      "enemy-flail-guard",
+      "enemy-vandal-sword",
+      "enemy-flea-armor",
+      "enemy-harpy",
+      "enemy-cloaked-knight",
+      "enemy-karasuman"
+    ],
+    "interactions": [
+      {
+        "roomId": "N-50-13",
+        "x": 50,
+        "y": 13,
+        "castle": "normal",
+        "title": "Gear 4",
+        "detail": "Clock tower gear mechanism."
+      },
+      {
+        "roomId": "N-51-13",
+        "x": 51,
+        "y": 13,
+        "castle": "normal",
+        "title": "Gear 1",
+        "detail": "Clock tower gear mechanism."
+      },
+      {
+        "roomId": "N-51-13",
+        "x": 51,
+        "y": 13,
+        "castle": "normal",
+        "title": "Gear 2",
+        "detail": "Clock tower gear mechanism."
+      },
+      {
+        "roomId": "N-50-14",
+        "x": 50,
+        "y": 14,
+        "castle": "normal",
+        "title": "Gear 3",
+        "detail": "Clock tower gear mechanism."
+      }
+    ],
+    "description": "Climb from Outer Wall through the gear rooms and cross the pendulum passages toward Castle Keep. Leap Stone's double jump helps with the ledges; Soul of Bat provides a direct way to reach Fire of Bat and the high equipment pedestals. Strike each of the four large gears until it makes a distinct click, then leave that gear alone and move to the next; all four release the hidden room containing Steel Helm, Gold Plate and Star Flail. Look for Rainbow Mantle on the small platform between the two vessels. Defeat Karasuman to clear the final passage into Castle Keep."
+  },
+  {
+    "id": "underground-caverns",
+    "numericId": 7,
+    "name": "Underground Caverns",
+    "castle": "normal",
+    "isSaturn": false,
+    "color": "#d1c87c",
+    "savePoints": 3,
+    "heartMaxUps": 2,
+    "lifeMaxUps": 6,
+    "hasWarp": false,
+    "connections": [
+      "Abandoned Mine",
+      "Cursed Prison",
+      "Entrance",
+      "Marble Gallery"
+    ],
+    "notes": "",
+    "enemyIds": [
+      "enemy-bat",
+      "enemy-bone-archer",
+      "enemy-scylla-wyrm",
+      "enemy-skeleton-ape",
+      "enemy-spear-guard",
+      "enemy-toad",
+      "enemy-frog",
+      "enemy-frozen-shade",
+      "enemy-scylla",
+      "enemy-fishhead",
+      "enemy-killer-fish",
+      "enemy-succubus"
+    ],
+    "interactions": [
+      {
+        "roomId": "N-40-41",
+        "x": 40,
+        "y": 41,
+        "castle": "normal",
+        "title": "Ferryman",
+        "detail": "Ride the ferry boat across the water."
+      },
+      {
+        "roomId": "N-16-42",
+        "x": 16,
+        "y": 42,
+        "castle": "normal",
+        "title": "Ferryman",
+        "detail": "Ride the ferry boat across the water."
+      }
+    ],
+    "description": "Enter the cavern network from Marble Gallery and explore the water passages for Scylla, the ferryman and the routes to Entrance and Abandoned Mine. Collect Merman Statue from the ferry route, then follow the newly available ferry passage to Holy Symbol; it prevents damage while underwater. Use Soul of Bat to reach the Herald Shield room and activate its switch, then let a Skeleton Ape throw its barrel into the bridge to break it and open the descent toward Abandoned Mine. Enter the suspicious save room to face Succubus and obtain Gold Ring. Take that ring and Royal Chapel's Silver Ring to Marble Gallery's Clock Room, equipping both to open the floor."
+  },
+  {
+    "id": "royal-chapel",
+    "numericId": 8,
+    "name": "Royal Chapel",
+    "castle": "normal",
+    "isSaturn": false,
+    "color": "#3d2871",
+    "savePoints": 2,
+    "heartMaxUps": 0,
+    "lifeMaxUps": 2,
+    "hasWarp": false,
+    "connections": [
+      "Alchemy Laboratory",
+      "Castle Keep",
+      "Colosseum",
+      "Olrox's Quarters"
+    ],
+    "notes": "",
+    "enemyIds": [
+      "enemy-bat",
+      "enemy-skelerang",
+      "enemy-bone-pillar",
+      "enemy-winged-guard",
+      "enemy-corner-guard",
+      "enemy-black-crow",
+      "enemy-blue-raven",
+      "enemy-bone-halberd",
+      "enemy-hunting-girl",
+      "enemy-spectral-sword-swords",
+      "enemy-hippogryph"
+    ],
+    "interactions": [
+      {
+        "roomId": "N-16-21",
+        "x": 16,
+        "y": 21,
+        "castle": "normal",
+        "title": "Confession booth",
+        "detail": "Step into the booth to confess."
+      }
+    ],
+    "description": "Enter from Alchemy Laboratory after buying Jewel of Open in Long Library. Climb the stairways and bell towers, defeat Hippogryph, and continue to Castle Keep for Leap Stone. Its double jump lets you reach more of the chapel's vase ledges; Soul of Bat reaches the remaining high alcoves. For Silver Ring, return with Form of Mist from Colosseum and Spike Breaker armor from Catacombs: use Mist at the grate and equip Spike Breaker for the spike corridor. Take Silver Ring and Underground Caverns' Gold Ring to Marble Gallery's Clock Room and wear them together."
+  },
+  {
+    "id": "castle-keep",
+    "numericId": 9,
+    "name": "Castle Keep",
+    "castle": "normal",
+    "isSaturn": false,
+    "color": "#a949e9",
+    "savePoints": 1,
+    "heartMaxUps": 3,
+    "lifeMaxUps": 2,
+    "hasWarp": true,
+    "connections": [
+      "Clock Tower",
+      "Reverse Keep",
+      "Royal Chapel"
+    ],
+    "notes": "",
+    "enemyIds": [
+      "enemy-axe-knight-blue",
+      "enemy-flea-rider",
+      "enemy-richter-belmont"
+    ],
+    "interactions": [
+      {
+        "roomId": "N-36-8",
+        "x": 36,
+        "y": 8,
+        "castle": "normal",
+        "title": "Switch to create stairway",
+        "detail": "Pull the switch to create the stairway."
+      }
+    ],
+    "description": "Approach from Royal Chapel or Clock Tower and collect Leap Stone for the double jump. Look for God Speed Shoes in the main hall, then return to earlier areas to use the double jump; the next useful stops are Colosseum for Form of Mist and Long Library for Soul of Bat. Return with Bat flight for Power of Mist and the high rooms containing Ghost Card and stat upgrades. Before confronting Richter, obtain Holy Glasses through the two-ring route beneath Marble Gallery's Clock Room. Wear them during the fight and destroy the orb above Richter to free him and open the Inverted Castle."
+  },
+  {
+    "id": "olroxs-quarters",
+    "numericId": 10,
+    "name": "Olrox's Quarters",
+    "castle": "normal",
+    "isSaturn": false,
+    "color": "#c655c6",
+    "savePoints": 1,
+    "heartMaxUps": 1,
+    "lifeMaxUps": 1,
+    "hasWarp": true,
+    "connections": [
+      "Colosseum",
+      "Marble Gallery",
+      "Royal Chapel"
+    ],
+    "notes": "",
+    "enemyIds": [
+      "enemy-bloody-zombie",
+      "enemy-skelerang",
+      "enemy-spectral-sword-many-weapons",
+      "enemy-valhalla-knight",
+      "enemy-blade",
+      "enemy-hammer",
+      "enemy-olrox"
+    ],
+    "interactions": [],
+    "description": "From Marble Gallery's Clock Room, use Leap Stone to reach the upper-left route when the statue moves aside; the wing also connects to Royal Chapel and Colosseum. Activate the warp room to make return trips easier. Defeat Olrox and collect Echo of Bat beyond his chamber; use its sonar with Soul of Bat to navigate the dark spike room in Catacombs. For Sprite Card, break the ceiling and fly into the hidden chamber with Soul of Bat. Search the other side rooms for Sword Card, then use the Colosseum route if you still need Form of Mist."
+  },
+  {
+    "id": "colosseum",
+    "numericId": 11,
+    "name": "Colosseum",
+    "castle": "normal",
+    "isSaturn": false,
+    "color": "#c6712a",
+    "savePoints": 2,
+    "heartMaxUps": 1,
+    "lifeMaxUps": 1,
+    "hasWarp": false,
+    "connections": [
+      "Olrox's Quarters",
+      "Royal Chapel"
+    ],
+    "notes": "",
+    "enemyIds": [
+      "enemy-bone-scimitar",
+      "enemy-blade-soldier",
+      "enemy-plate-lord",
+      "enemy-axe-knight-blue",
+      "enemy-owl",
+      "enemy-armor-lord",
+      "enemy-hunting-girl",
+      "enemy-owl-knight",
+      "enemy-paranthropus",
+      "enemy-blade-master",
+      "enemy-grave-keeper",
+      "enemy-minotaurus",
+      "enemy-werewolf-gray",
+      "enemy-valhalla-knight"
+    ],
+    "interactions": [],
+    "description": "Reach the arena from Royal Chapel or Olrox's Quarters and defeat Minotaur and Werewolf. Use Leap Stone to jump across to Form of Mist, which lets you pass through iron grates. Take Mist and the double jump back to Long Library to reach Soul of Bat. Shield Rod is in a lower side room, and Blood Cloak is another useful detour before leaving. Return with Bat flight, break the ceiling, and enter the hidden upper room for Nose Devil Card."
+  },
+  {
+    "id": "abandoned-mine",
+    "numericId": 12,
+    "name": "Abandoned Mine",
+    "castle": "normal",
+    "isSaturn": false,
+    "color": "#cee949",
+    "savePoints": 1,
+    "heartMaxUps": 0,
+    "lifeMaxUps": 1,
+    "hasWarp": true,
+    "connections": [
+      "Catacombs",
+      "Underground Caverns"
+    ],
+    "notes": "",
+    "enemyIds": [
+      "enemy-thornweed",
+      "enemy-corpseweed",
+      "enemy-gremlin",
+      "enemy-salem-witch",
+      "enemy-cerberos",
+      "enemy-venus-weed"
+    ],
+    "interactions": [],
+    "description": "From Underground Caverns, open the route by activating the Herald Shield room's switch and letting a Skeleton Ape's barrel destroy the bridge. Descend into the mine, defeat Cerberus, and collect Demon Card before continuing toward Catacombs. Summon the Demon Familiar beside the out-of-reach switch to open the side passage to Ring of Ares. Break the wall beyond that branch for Power of Sire. The warp room provides a return point after collecting Spike Breaker in Catacombs."
+  },
+  {
+    "id": "catacombs",
+    "numericId": 13,
+    "name": "Catacombs",
+    "castle": "normal",
+    "isSaturn": false,
+    "color": "#8cd15e",
+    "savePoints": 2,
+    "heartMaxUps": 2,
+    "lifeMaxUps": 2,
+    "hasWarp": false,
+    "connections": [
+      "Abandoned Mine"
+    ],
+    "notes": "",
+    "enemyIds": [
+      "enemy-blood-skeleton",
+      "enemy-thornweed",
+      "enemy-slime",
+      "enemy-wereskeleton",
+      "enemy-grave-keeper",
+      "enemy-gremlin",
+      "enemy-bone-ark",
+      "enemy-lossoth",
+      "enemy-discus-lord",
+      "enemy-large-slime",
+      "enemy-hellfire-beast",
+      "enemy-granfaloon"
+    ],
+    "interactions": [],
+    "description": "Enter from Abandoned Mine and make Spike Breaker your main objective. Bring Soul of Bat and Echo of Bat from Olrox's Quarters: fly through the dark spike room and use sonar to see the safe route. After collecting Spike Breaker, equip it to walk back through the spikes, then return to Royal Chapel for Silver Ring. Granfaloon guards the western branch, where Mormegil and other equipment reward the detour. Look for Lyrics Card on the floor, and break the wall beside Walk Armor's branch to reach Icebrand."
+  },
+  {
+    "id": "reverse-entrance",
+    "numericId": 14,
+    "name": "Reverse Entrance",
+    "castle": "inverted",
+    "isSaturn": false,
+    "color": "#d18861",
+    "savePoints": 2,
+    "heartMaxUps": 1,
+    "lifeMaxUps": 1,
+    "hasWarp": true,
+    "connections": [
+      "Black Marble Gallery",
+      "Hell Garden",
+      "Necromancy Laboratory",
+      "Reverse Caverns"
+    ],
+    "notes": "SOTN Ultimate extends the right shaft up to (61,19) to connect to Hell Garden, moves the Save Room to (60,20), and adds Reverse Warp Room #6 at (61,18).",
+    "enemyIds": [
+      "enemy-jack-o-bones",
+      "enemy-dragon-rider",
+      "enemy-nova-skeleton",
+      "enemy-orobourous",
+      "enemy-fire-warg",
+      "enemy-warg-rider",
+      "enemy-blue-venus-weed",
+      "enemy-dodo-bird"
+    ],
+    "interactions": [],
+    "description": "Use Soul of Bat to search the inverted shaft and ceiling ledges, then follow the side branch into Hell Garden for Alucard Spear. Open the hidden rock passage by traversing its tunnel in both Wolf and Bat forms; it contains Beryl Circlet as well as gems. Keep Beryl Circlet for Galamoth in Floating Catacombs, where it absorbs lightning. The warp provides a return point for this side of the castle. Leave through Necromancy Laboratory, Black Marble Gallery or Reverse Caverns to continue the Vlad relic hunt."
+  },
+  {
+    "id": "necromancy-laboratory",
+    "numericId": 15,
+    "name": "Necromancy Laboratory",
+    "castle": "inverted",
+    "isSaturn": false,
+    "color": "#5488de",
+    "savePoints": 3,
+    "heartMaxUps": 1,
+    "lifeMaxUps": 2,
+    "hasWarp": false,
+    "connections": [
+      "Anti-Chapel",
+      "Black Marble Gallery",
+      "Reverse Entrance"
+    ],
+    "notes": "",
+    "enemyIds": [
+      "enemy-ctulhu",
+      "enemy-gremlin",
+      "enemy-lesser-demon",
+      "enemy-salem-witch",
+      "enemy-bitterfly",
+      "enemy-fire-demon",
+      "enemy-imp",
+      "enemy-beezelbub"
+    ],
+    "interactions": [],
+    "description": "Travel through this wing between Reverse Entrance, Black Marble Gallery and Anti-Chapel. Use Soul of Bat to reach the ceiling-mounted tables, including the one holding Ring of Arcana; equip the ring when farming enemy drops. Break the ceiling on the Katana branch and the upper wall leading to the hidden Heart Max Up. Beelzebub occupies the large chamber and rewards a Life Max Up when defeated. Continue into Anti-Chapel for Medusa and Heart of Vlad, or return to Black Marble Gallery to take a different relic route."
+  },
+  {
+    "id": "black-marble-gallery",
+    "numericId": 16,
+    "name": "Black Marble Gallery",
+    "castle": "inverted",
+    "isSaturn": false,
+    "color": "#4aad3d",
+    "savePoints": 2,
+    "heartMaxUps": 1,
+    "lifeMaxUps": 1,
+    "hasWarp": false,
+    "connections": [
+      "Death Wing's Lair",
+      "Necromancy Laboratory",
+      "Reverse Caverns",
+      "Reverse Entrance",
+      "Reverse Outer Wall",
+      "Soul Prison"
+    ],
+    "notes": "",
+    "enemyIds": [
+      "enemy-stone-skull",
+      "enemy-thornweed",
+      "enemy-medusa-head-blue",
+      "enemy-medusa-head-yellow",
+      "enemy-blade",
+      "enemy-gurkha",
+      "enemy-jack-o-bones",
+      "enemy-nova-skeleton",
+      "enemy-gorgon",
+      "enemy-guardian",
+      "enemy-shaft",
+      "enemy-dracula-final-boss"
+    ],
+    "interactions": [],
+    "description": "Use the central gallery to move between the inverted castle's wings while collecting the five Vlad relics. The bosses are Darkwing Bat in Reverse Clock Tower, The Creature in Reverse Outer Wall, Medusa in Anti-Chapel, Akmodan II in Death Wing's Lair and Death in Cave. Use the Clock subweapon at the central clock to open the side room containing resistance potions. Once all five relics are collected, return to the central clock chamber to open the route to Shaft and Dracula. Soul Prison is a connecting detour between this gallery and Reverse Caverns."
+  },
+  {
+    "id": "reverse-outer-wall",
+    "numericId": 17,
+    "name": "Reverse Outer Wall",
+    "castle": "inverted",
+    "isSaturn": false,
+    "color": "#5d49e9",
+    "savePoints": 2,
+    "heartMaxUps": 1,
+    "lifeMaxUps": 1,
+    "hasWarp": true,
+    "connections": [
+      "Black Marble Gallery",
+      "Forbidden Library",
+      "Reverse Clock Tower"
+    ],
+    "notes": "",
+    "enemyIds": [
+      "enemy-stone-skull",
+      "enemy-paranthropus",
+      "enemy-jack-o-bones",
+      "enemy-nova-skeleton",
+      "enemy-the-creature"
+    ],
+    "interactions": [],
+    "description": "Explore the inverted tower and defeat The Creature to obtain Tooth of Vlad. Use Soul of Bat to search the shaft and vase ledges, and Form of Mist to pass the grate to Shotel and Hammer. Break the upper-right wall of the small side room for Dim Sum Set. Activate the warp for later return trips. Detour into Forbidden Library for equipment and enemy drops, or continue through Reverse Clock Tower to face Darkwing Bat for Ring of Vlad."
+  },
+  {
+    "id": "forbidden-library",
+    "numericId": 18,
+    "name": "Forbidden Library",
+    "castle": "inverted",
+    "isSaturn": false,
+    "color": "#cf8821",
+    "savePoints": 1,
+    "heartMaxUps": 0,
+    "lifeMaxUps": 0,
+    "hasWarp": false,
+    "connections": [
+      "Reverse Outer Wall"
+    ],
+    "notes": "",
+    "enemyIds": [
+      "enemy-lion",
+      "enemy-scarecrow",
+      "enemy-schmoo",
+      "enemy-tin-man"
+    ],
+    "interactions": [],
+    "description": "Enter from Reverse Outer Wall; this is an equipment and farming detour rather than a Vlad relic route. Use Form of Mist at the grate for Staurolite. Push the bookshelf to open the room containing Badelaire, and search the ceiling-side tables and containers for the other pickups. Schmoos can rarely drop Crissaegrim, so equip Ring of Arcana and increase LCK if you choose to farm them. Return through Reverse Outer Wall, then continue toward The Creature or Darkwing Bat if you still need their relics."
+  },
+  {
+    "id": "reverse-clock-tower",
+    "numericId": 19,
+    "name": "Reverse Clock Tower",
+    "castle": "inverted",
+    "isSaturn": false,
+    "color": "#e949e9",
+    "savePoints": 0,
+    "heartMaxUps": 1,
+    "lifeMaxUps": 1,
+    "hasWarp": false,
+    "connections": [
+      "Reverse Keep",
+      "Reverse Outer Wall"
+    ],
+    "notes": "",
+    "enemyIds": [
+      "enemy-medusa-head-yellow",
+      "enemy-valhalla-knight",
+      "enemy-cloaked-knight",
+      "enemy-bomb-knight",
+      "enemy-darkwing-bat"
+    ],
+    "interactions": [
+      {
+        "roomId": "I-13-49",
+        "x": 13,
+        "y": 49,
+        "castle": "inverted",
+        "title": "Gear 2",
+        "detail": "Clock tower gear mechanism."
+      },
+      {
+        "roomId": "I-12-50",
+        "x": 12,
+        "y": 50,
+        "castle": "inverted",
+        "title": "Gear 3",
+        "detail": "Clock tower gear mechanism."
+      },
+      {
+        "roomId": "I-12-50",
+        "x": 12,
+        "y": 50,
+        "castle": "inverted",
+        "title": "Gear 4",
+        "detail": "Clock tower gear mechanism."
+      },
+      {
+        "roomId": "I-13-50",
+        "x": 13,
+        "y": 50,
+        "castle": "inverted",
+        "title": "Gear 1",
+        "detail": "Clock tower gear mechanism."
+      }
+    ],
+    "description": "Travel between Reverse Keep and Reverse Outer Wall and defeat Darkwing Bat to claim Ring of Vlad. Use Soul of Bat to control your movement around the inverted gears and ceiling platforms. As in the normal tower, strike each of the four gears until it clicks to open the treasure room; here it contains Diamond, Life Apple and Sunstone. Break the upper-right wall of the large chamber for Moon Rod. If Tooth of Vlad is still missing, continue into Reverse Outer Wall and defeat The Creature."
+  },
+  {
+    "id": "reverse-caverns",
+    "numericId": 20,
+    "name": "Reverse Caverns",
+    "castle": "inverted",
+    "isSaturn": false,
+    "color": "#d5451a",
+    "savePoints": 3,
+    "heartMaxUps": 2,
+    "lifeMaxUps": 3,
+    "hasWarp": false,
+    "connections": [
+      "Black Marble Gallery",
+      "Cave",
+      "Reverse Entrance",
+      "Soul Prison"
+    ],
+    "notes": "Includes the +0.6% (6 extra ceiling cells) exclusive to the US PS1 release.",
+    "enemyIds": [
+      "enemy-killer-fish",
+      "enemy-balloon-pod",
+      "enemy-jack-o-bones",
+      "enemy-nova-skeleton",
+      "enemy-rock-knight",
+      "enemy-cave-troll",
+      "enemy-dark-octopus",
+      "enemy-blue-venus-weed",
+      "enemy-doppleganger40",
+      "enemy-imp"
+    ],
+    "interactions": [],
+    "description": "Use these passages to reach Cave, Reverse Entrance, Black Marble Gallery and Soul Prison. Keep Holy Symbol active to avoid water damage, and use Gravity Boots to jump up into the ceiling pools for the hidden stat upgrades; Bat flight alone does not provide the same underwater ascent. Search the side branches for Alucard Shield and Force of Echo, and defeat Doppleganger40 if you explore its chamber. Continue into Cave to face Death for Eye of Vlad. Return through Black Marble Gallery when you have collected the remaining Vlad relics."
+  },
+  {
+    "id": "anti-chapel",
+    "numericId": 21,
+    "name": "Anti-Chapel",
+    "castle": "inverted",
+    "isSaturn": false,
+    "color": "#3a1ad5",
+    "savePoints": 2,
+    "heartMaxUps": 2,
+    "lifeMaxUps": 1,
+    "hasWarp": false,
+    "connections": [
+      "Death Wing's Lair",
+      "Necromancy Laboratory",
+      "Reverse Colosseum",
+      "Reverse Keep"
+    ],
+    "notes": "",
+    "enemyIds": [
+      "enemy-balloon-pod",
+      "enemy-archer",
+      "enemy-black-panther",
+      "enemy-sniper-of-goth",
+      "enemy-spectral-sword-spears-shields",
+      "enemy-medusa",
+      "enemy-imp"
+    ],
+    "interactions": [],
+    "description": "Use Soul of Bat to traverse the inverted bell towers and collect the items in ceiling-side vases. Defeat Medusa for Heart of Vlad; Mirror Cuirass from Outer Wall protects against petrification during the approach and fight. Equip Spike Breaker to cross the spike corridor for Twilight Cloak. The exit to Reverse Colosseum leads toward the false heroes and Death Wing's Lair, where Akmodan II holds Rib of Vlad. Reverse Keep and Necromancy Laboratory provide alternate ways out of this wing."
+  },
+  {
+    "id": "reverse-keep",
+    "numericId": 22,
+    "name": "Reverse Keep",
+    "castle": "inverted",
+    "isSaturn": false,
+    "color": "#a949e9",
+    "savePoints": 1,
+    "heartMaxUps": 3,
+    "lifeMaxUps": 3,
+    "hasWarp": true,
+    "connections": [
+      "Anti-Chapel",
+      "Castle Keep",
+      "Reverse Clock Tower"
+    ],
+    "notes": "",
+    "enemyIds": [
+      "enemy-skull-lord",
+      "enemy-tombstone",
+      "enemy-yorick"
+    ],
+    "interactions": [],
+    "description": "You arrive here after freeing Richter in the normal Castle Keep. Use Soul of Bat to explore the inverted towers and collect Royal Cloak from the statue room. Break the wall beneath the right-hand platform for Sword of Dawn, and check the alcove wall for Iron Ball. Take the Reverse Clock Tower route to Darkwing Bat for Ring of Vlad, or the Anti-Chapel route to Medusa for Heart of Vlad. You can return to the normal castle through the central castle-transfer point if you need missed relics or supplies."
+  },
+  {
+    "id": "death-wings-lair",
+    "numericId": 23,
+    "name": "Death Wing's Lair",
+    "castle": "inverted",
+    "isSaturn": false,
+    "color": "#8532bd",
+    "savePoints": 1,
+    "heartMaxUps": 1,
+    "lifeMaxUps": 1,
+    "hasWarp": true,
+    "connections": [
+      "Anti-Chapel",
+      "Black Marble Gallery",
+      "Reverse Colosseum"
+    ],
+    "notes": "",
+    "enemyIds": [
+      "enemy-medusa-head-blue",
+      "enemy-medusa-head-yellow",
+      "enemy-ghost-dancer",
+      "enemy-malachi",
+      "enemy-akmodan-ii",
+      "enemy-azaghal"
+    ],
+    "interactions": [],
+    "description": "Reach the wing from Black Marble Gallery, Anti-Chapel or Reverse Colosseum. Defeat Akmodan II to collect Rib of Vlad; Topaz Circlet can help against poison. Use Soul of Bat to search the high branches for Alucard Mail and the vase holding Sword of Hador. Break the floor above the hidden Heart Refresh room to drop inside. After taking the relic, return to Black Marble Gallery, or cross Reverse Colosseum to Anti-Chapel if you still need Medusa's Heart of Vlad."
+  },
+  {
+    "id": "reverse-colosseum",
+    "numericId": 24,
+    "name": "Reverse Colosseum",
+    "castle": "inverted",
+    "isSaturn": false,
+    "color": "#e94993",
+    "savePoints": 2,
+    "heartMaxUps": 2,
+    "lifeMaxUps": 2,
+    "hasWarp": false,
+    "connections": [
+      "Anti-Chapel",
+      "Death Wing's Lair"
+    ],
+    "notes": "",
+    "enemyIds": [
+      "enemy-stone-skull",
+      "enemy-ctulhu",
+      "enemy-karasuman",
+      "enemy-flying-zombie",
+      "enemy-werewolf-green",
+      "enemy-minotaur",
+      "enemy-white-dragon",
+      "enemy-fake-grant",
+      "enemy-fake-trevor",
+      "enemy-fake-sypha",
+      "enemy-azaghal"
+    ],
+    "interactions": [],
+    "description": "Enter from Anti-Chapel or Death Wing's Lair and defeat Fake Trevor, Fake Grant and Fake Sypha in the arena. Search the side corridors for Gram, then break the floor on the left side of the lower branch to reach Fury Plate. Soul of Bat helps you search the ceiling ledges and return from the lower rooms. This arena does not award a Vlad relic: continue to Death Wing's Lair for Akmodan II's Rib of Vlad, or to Anti-Chapel for Medusa's Heart of Vlad."
+  },
+  {
+    "id": "cave",
+    "numericId": 25,
+    "name": "Cave",
+    "castle": "inverted",
+    "isSaturn": false,
+    "color": "#1a40d5",
+    "savePoints": 1,
+    "heartMaxUps": 0,
+    "lifeMaxUps": 0,
+    "hasWarp": true,
+    "connections": [
+      "Floating Catacombs",
+      "Reverse Caverns"
+    ],
+    "notes": "",
+    "enemyIds": [
+      "enemy-bat",
+      "enemy-thornweed",
+      "enemy-gaibon",
+      "enemy-slogra",
+      "enemy-corpseweed",
+      "enemy-death"
+    ],
+    "interactions": [],
+    "description": "Enter from Reverse Caverns and defeat Death to claim Eye of Vlad. Search the upper branch for Alucard Sword before continuing into Floating Catacombs. Summon the Demon Familiar beside the switch to open the hidden side passage; break the wall beyond it for Green Tea and the adjoining treasure room. Floating Catacombs is optional for the final route, but contains Gas Cloud and Galamoth. Once all five Vlad relics are collected, return through Reverse Caverns to Black Marble Gallery's central clock chamber."
+  },
+  {
+    "id": "floating-catacombs",
+    "numericId": 26,
+    "name": "Floating Catacombs",
+    "castle": "inverted",
+    "isSaturn": false,
+    "color": "#e94d49",
+    "savePoints": 2,
+    "heartMaxUps": 2,
+    "lifeMaxUps": 2,
+    "hasWarp": false,
+    "connections": [
+      "Cave"
+    ],
+    "notes": "",
+    "enemyIds": [
+      "enemy-blood-skeleton",
+      "enemy-bat",
+      "enemy-skeleton",
+      "enemy-frozen-half",
+      "enemy-salome",
+      "enemy-galamoth"
+    ],
+    "interactions": [],
+    "description": "Enter from Cave and use Soul of Bat to reach the inverted ceiling passages and side chambers. Galamoth guards the branch containing Gas Cloud and Ruby Circlet. Equip Beryl Circlet from Reverse Entrance to absorb his lightning, while avoiding his staff and body attacks. Gas Cloud upgrades Mist so it damages enemies you touch. Break the wall leading into the hidden room for Necklace of J. Leave through Cave when finished; this detour does not award a Vlad relic."
+  },
+  {
+    "id": "underground-garden",
+    "numericId": 27,
+    "name": "Underground Garden",
+    "castle": "normal",
+    "isSaturn": true,
+    "color": "#9a1326",
+    "savePoints": 1,
+    "heartMaxUps": 0,
+    "lifeMaxUps": 1,
+    "hasWarp": true,
+    "connections": [
+      "Entrance"
+    ],
+    "notes": "Sega Saturn exclusive area (STAGE_15) backported in SOTN Ultimate. Accessed from the extended Castle Entrance shaft (2,44) or Bear-Head Warp Room #6 (2,45). Ends in the Skeleton Leader boss fight.",
+    "enemyIds": [
+      "enemy-slinger",
+      "enemy-thornweed",
+      "enemy-corpseweed",
+      "enemy-gargoyle-lv15",
+      "enemy-water-leaper",
+      "enemy-skeleton-beast",
+      "enemy-skeleton-breeder",
+      "enemy-gardener",
+      "enemy-human-face-tree",
+      "enemy-man-eater",
+      "enemy-skeleton-leader"
+    ],
+    "interactions": [],
+    "description": "Descend the lower Entrance shaft and cross the gray transition into the garden. Break the special candle in the bridge room for Signed Pencil Board, then continue along the garden route to Skeleton Leader. Defeat the boss for a Life Max Up. Man Eater can drop Woodland Shield if you want to farm it. The nearby lower warp is separate from the original upper Entrance warp; use it for return trips, then leave through Entrance to resume the route toward Alchemy Laboratory."
+  },
+  {
+    "id": "cursed-prison",
+    "numericId": 28,
+    "name": "Cursed Prison",
+    "castle": "normal",
+    "isSaturn": true,
+    "color": "#717128",
+    "savePoints": 1,
+    "heartMaxUps": 0,
+    "lifeMaxUps": 0,
+    "hasWarp": false,
+    "connections": [
+      "Marble Gallery",
+      "Underground Caverns"
+    ],
+    "notes": "Sega Saturn exclusive area (STAGE_16) backported in SOTN Ultimate. Features a 5-floor cell-block tower with a floor switch lowering the shortcut stone block between Marble Gallery and Underground Caverns.",
+    "enemyIds": [
+      "enemy-slinger",
+      "enemy-bone-archer",
+      "enemy-spear-guard",
+      "enemy-gargoyle-lv25",
+      "enemy-will-o-wisp",
+      "enemy-specter"
+    ],
+    "interactions": [],
+    "description": "Use the prison as a passage between Marble Gallery and Underground Caverns, entering through the gray transition at either end. Break the corridor item holders for Karma Coin, Astral Dagger and Smelly Rice. Continue through to the opposite exit to rejoin the castle routes. For the main relic progression, return toward Marble Gallery and Outer Wall if you still need Jewel of Open, or explore Underground Caverns for the ferryman route and Gold Ring."
+  },
+  {
+    "id": "hell-garden",
+    "numericId": 29,
+    "name": "Hell Garden",
+    "castle": "inverted",
+    "isSaturn": true,
+    "color": "#d51a3b",
+    "savePoints": 1,
+    "heartMaxUps": 0,
+    "lifeMaxUps": 0,
+    "hasWarp": true,
+    "connections": [
+      "Reverse Entrance"
+    ],
+    "notes": "Sega Saturn exclusive inverted area (RSTAGE15) backported in SOTN Ultimate. Houses Ifrit, Copper Armor, Cave Troll (Chupacabra), Skeleton Guardian, and the Alucard Spear.",
+    "enemyIds": [
+      "enemy-bitterfly",
+      "enemy-cave-troll",
+      "enemy-blue-venus-weed",
+      "enemy-copper-armor",
+      "enemy-skel-guardian",
+      "enemy-ifrit"
+    ],
+    "interactions": [],
+    "description": "Take the side passage from Reverse Entrance through the gray transition into Hell Garden. Follow the garden route and collect Alucard Spear from its chamber, checking the side rooms before returning. The nearby warp is a useful return point for this corner of the Inverted Castle. Leave through Reverse Entrance and take Reverse Caverns toward Cave for Eye of Vlad, or Necromancy Laboratory toward Anti-Chapel for Heart of Vlad."
+  },
+  {
+    "id": "soul-prison",
+    "numericId": 30,
+    "name": "Soul Prison",
+    "castle": "inverted",
+    "isSaturn": true,
+    "color": "#1a75d5",
+    "savePoints": 1,
+    "heartMaxUps": 0,
+    "lifeMaxUps": 0,
+    "hasWarp": false,
+    "connections": [
+      "Black Marble Gallery",
+      "Reverse Caverns"
+    ],
+    "notes": "Sega Saturn exclusive inverted area (RSTAGE16) backported in SOTN Ultimate. Houses Wight, Wraith, and Granite Gargoyle (Lv.35, drops Double Blade Axe).",
+    "enemyIds": [
+      "enemy-flying-zombie",
+      "enemy-jack-o-bones",
+      "enemy-nova-skeleton",
+      "enemy-gargoyle-lv35",
+      "enemy-wraith",
+      "enemy-wight"
+    ],
+    "interactions": [],
+    "description": "Cross Soul Prison to travel between Reverse Caverns and Black Marble Gallery. Break its corridor item holders for Library Card, Opal and Delicious Meal. Library Card returns you to the Master Librarian in the normal Long Library, so save it for shopping or an escape rather than using it as a shortcut to the final chamber. Leave toward Reverse Caverns to reach Death in Cave for Eye of Vlad, or toward Black Marble Gallery to continue the five-relic route."
+  }
+]
