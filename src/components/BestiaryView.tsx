@@ -3,6 +3,7 @@ import { CheckSquare, MapPin, Search, Square } from 'lucide-react';
 import { useData } from '../data/DataContext';
 import { EnemyIcon } from './EnemyIcon';
 import { ItemIcon } from './ItemIcon';
+import { GoldText } from './GoldText';
 import { formatDropRate } from '../utils/dropCalc';
 import type { BalanceMode, EnemyData } from '../types';
 
@@ -64,13 +65,13 @@ export const BestiaryView: React.FC<BestiaryViewProps> = ({
           <Search size={14} style={{ color: 'var(--text-muted)' }} />
           <input
             type="text"
-            placeholder="Search enemies (e.g. Chupacabra, Ifrit, Crissaegrim, Fire Warg)..."
+            placeholder="Search enemies (e.g. Chupacabra, Ifrit, Crissaegrim, Fire Warg)..." inputMode="search" enterKeyHint="search" autoComplete="off" autoCorrect="off" autoCapitalize="off" spellCheck={false}
             value={query}
             onChange={(e) => setQuery(e.target.value)}
           />
         </div>
 
-        <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
+        <div className="db-filters">
           <select className="select-dark" value={areaFilter} onChange={(e) => setAreaFilter(e.target.value)}>
             <option value="all">All 30 Areas</option>
             {AREAS.map((a) => (
@@ -85,8 +86,8 @@ export const BestiaryView: React.FC<BestiaryViewProps> = ({
             value={versionFilter}
             onChange={(e) => setVersionFilter(e.target.value as 'all' | 'saturn' | 'ps1' | 'boss')}
           >
-            <option value="all">All Bestiary ({ENEMIES.length})</option>
-            <option value="saturn">Saturn / PSP / Cut Exclusive</option>
+            <option value="all">All Enemies</option>
+            <option value="saturn">Saturn / PSP / Cut</option>
             <option value="ps1">Standard PS1</option>
             <option value="boss">Bosses Only</option>
           </select>
@@ -168,7 +169,7 @@ export const BestiaryView: React.FC<BestiaryViewProps> = ({
                     )}
                     {e.description && (
                       <div style={{ fontSize: 11, color: 'var(--text-secondary)', maxWidth: 220, marginTop: 2 }}>
-                        {e.description}
+                        <GoldText text={e.description} />
                       </div>
                     )}
                   </td>
@@ -267,9 +268,9 @@ export const BestiaryView: React.FC<BestiaryViewProps> = ({
                             className="locate-btn"
                             onClick={() => onLocateEnemyOnMap(e)}
                             title="Locate this enemy on the map"
+                            aria-label={`Locate ${e.name} on the map`}
                           >
-                            <MapPin size={14} />
-                            Locate
+                            <MapPin size={18} />
                           </button>
                         </>
                       ) : (

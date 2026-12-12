@@ -75,16 +75,18 @@ export function ToastProvider({ children }: { children: ReactNode }) {
                 <span className="toast-locate-text">
                   <span className="toast-locate-title">{title}</span>
                   {rest.join('\n') && (
-                    <span className="toast-locate-sub">{rest.join('\n')}</span>
+                    <span className="toast-locate-sub" title={rest.join('\n')}>
+                      {rest.join('\n')}
+                    </span>
                   )}
                 </span>
                 <button
                   type="button"
-                  className="toast-close"
+                  className="sheet-close"
                   aria-label="Dismiss notification"
                   onClick={() => dismiss(toast.id)}
                 >
-                  <X size={16} />
+                  <X size={20} />
                 </button>
               </div>
             );

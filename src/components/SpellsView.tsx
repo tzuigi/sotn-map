@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { Search } from 'lucide-react';
 import { useData } from '../data/DataContext';
 import { ItemIcon } from './ItemIcon';
+import { GoldText } from './GoldText';
 import type { SpellEntry } from '../types';
 
 interface SpellsViewProps {
@@ -69,7 +70,7 @@ export const SpellsView: React.FC<SpellsViewProps> = ({ initialSearch = '' }) =>
           <Search size={14} style={{ color: 'var(--text-muted)' }} />
           <input
             type="text"
-            placeholder="Search spells, inputs, effects, or where to learn them..."
+            placeholder="Search spells, inputs, effects, or where to learn them..." inputMode="search" enterKeyHint="search" autoComplete="off" autoCorrect="off" autoCapitalize="off" spellCheck={false}
             value={query}
             onChange={(e) => setQuery(e.target.value)}
           />
@@ -94,7 +95,7 @@ export const SpellsView: React.FC<SpellsViewProps> = ({ initialSearch = '' }) =>
             Maria
           </button>
         </div>
-        <span style={{ fontSize: 11, fontFamily: 'var(--font-mono)', color: 'var(--text-secondary)' }}>
+        <span className="spells-count" style={{ fontSize: 11, fontFamily: 'var(--font-mono)', color: 'var(--text-secondary)' }}>
           Showing {filtered.length} / {byCharacter.length} spells
         </span>
       </div>
@@ -142,7 +143,9 @@ export const SpellsView: React.FC<SpellsViewProps> = ({ initialSearch = '' }) =>
                     </div>
                   )}
                   {spell.notes && (
-                    <div className="spells-notes">{spell.notes}</div>
+                    <div className="spells-notes">
+                      <GoldText text={spell.notes} />
+                    </div>
                   )}
                 </td>
                 <td className="spells-input-cell">
@@ -168,7 +171,9 @@ export const SpellsView: React.FC<SpellsViewProps> = ({ initialSearch = '' }) =>
                 </td>
                 <td style={{ maxWidth: 320 }}>
                   {spell.effect ? (
-                    <span style={{ fontSize: 12, color: 'var(--text-secondary)' }}>{spell.effect}</span>
+                    <span style={{ fontSize: 12, color: 'var(--text-secondary)' }}>
+                      <GoldText text={spell.effect} />
+                    </span>
                   ) : (
                     <span style={{ color: 'var(--text-muted)' }}>—</span>
                   )}
@@ -176,7 +181,7 @@ export const SpellsView: React.FC<SpellsViewProps> = ({ initialSearch = '' }) =>
                 <td style={{ maxWidth: 320 }}>
                   {spell.obtainedFrom ? (
                     <span style={{ fontSize: 12, color: 'var(--text-secondary)' }}>
-                      {spell.obtainedFrom}
+                      <GoldText text={spell.obtainedFrom} />
                     </span>
                   ) : (
                     <span style={{ color: 'var(--text-muted)' }}>—</span>

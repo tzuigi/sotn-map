@@ -5,18 +5,42 @@ import type { AreaData } from '../types';
 
 interface AreasViewProps {
   visitedRooms: Record<string, boolean>;
-  checkedAreas: Record<string, boolean>;
-  onToggleAreaChecked: (areaId: string) => void;
   onMarkAreaRoomsVisited: (roomIds: string[], visited: boolean) => void;
   onJumpToAreaOnMap: (areaId: string) => void;
 }
 
-type SortKey = 'numericId' | 'name' | 'savePoints' | 'heartMaxUps' | 'lifeMaxUps' | 'progress';
+type SortKey = 'numericId' | 'name' | 'savePoints' | 'heartMaxUps' | 'lifeMaxUps' | 'progress' | 'progression';
+
+// Default list order: castle first (Normal, then Inverted), then
+// first-playthrough walkthrough order within the castle — the same order
+// the map chevrons use (CastleCanvas progressionByRoom), so the Saturn
+// areas sit with their castle peers instead of sinking to the end by
+// numericId (Underground Garden/Cursed Prison among Normal areas,
+// Hell Garden/Soul Prison among Inverted ones).
+const PROGRESSION_ORDER: Record<string, string[]> = {
+  normal: [
+    'entrance', 'alchemy-laboratory', 'underground-garden', 'marble-gallery',
+    'cursed-prison', 'outer-wall', 'long-library', 'royal-chapel',
+    'olroxs-quarters', 'colosseum', 'clock-tower', 'underground-caverns',
+    'abandoned-mine', 'catacombs', 'castle-keep',
+  ],
+  inverted: [
+    'reverse-keep', 'reverse-clock-tower', 'reverse-outer-wall', 'forbidden-library',
+    'anti-chapel', 'death-wings-lair', 'reverse-colosseum', 'reverse-caverns',
+    'soul-prison', 'necromancy-laboratory', 'reverse-entrance', 'hell-garden',
+    'cave', 'floating-catacombs', 'black-marble-gallery',
+  ],
+};
+
+const progressionRank = (a: AreaData): number => {
+  const castleRank = a.castle === 'normal' ? 0 : 1;
+  const order = PROGRESSION_ORDER[a.castle] ?? [];
+  const idx = order.indexOf(a.id);
+  return castleRank * 1000 + (idx >= 0 ? idx : 900 + a.numericId);
+};
 
 export const AreasView: React.FC<AreasViewProps> = ({
   visitedRooms,
-  checkedAreas,
-  onToggleAreaChecked,
   onMarkAreaRoomsVisited,
   onJumpToAreaOnMap,
 }) => {
@@ -24,7 +48,7 @@ export const AreasView: React.FC<AreasViewProps> = ({
   const [query, setQuery] = useState('');
   const [castleFilter, setCastleFilter] = useState<'all' | 'normal' | 'inverted'>('all');
   const [versionFilter, setVersionFilter] = useState<'all' | 'saturn' | 'ps1'>('all');
-  const [sortKey, setSortKey] = useState<SortKey>('numericId');
+  const [sortKey, setSortKey] = useState<SortKey>('progression');
   const [sortAsc, setSortAsc] = useState(true);
 
   const areaRoomStats = useMemo(() => {
@@ -51,14 +75,14 @@ export const AreasView: React.FC<AreasViewProps> = ({
       if (!q) return true;
       return (
         a.name.toLowerCase().includes(q) ||
-        a.connections.some((c) => c.toLowerCase().includes(q)) ||
-        a.notes.toLowerCase().includes(q)
+        a.connections.some((c) => c.toLowerCase().includes(q))
       );
     });
 
     list.sort((a, b) => {
       let cmp = 0;
-      if (sortKey === 'numericId') cmp = a.numericId - b.numericId;
+      if (sortKey === 'progression') cmp = progressionRank(a) - progressionRank(b);
+      else if (sortKey === 'numericId') cmp = a.numericId - b.numericId;
       else if (sortKey === 'name') cmp = a.name.localeCompare(b.name);
       else if (sortKey === 'savePoints') cmp = a.savePoints - b.savePoints;
       else if (sortKey === 'heartMaxUps') cmp = a.heartMaxUps - b.heartMaxUps;
@@ -116,21 +140,21 @@ export const AreasView: React.FC<AreasViewProps> = ({
           <Search size={14} style={{ color: 'var(--text-muted)' }} />
           <input
             type="text"
-            placeholder="Filter 30 areas by name or connection..."
+            placeholder="Filter 30 areas by name or connection..." inputMode="search" enterKeyHint="search" autoComplete="off" autoCorrect="off" autoCapitalize="off" spellCheck={false}
             value={query}
             onChange={(e) => setQuery(e.target.value)}
           />
         </div>
 
-        <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
+        <div className="db-filters">
           <select
             className="select-dark"
             value={castleFilter}
             onChange={(e) => setCastleFilter(e.target.value as 'all' | 'normal' | 'inverted')}
           >
-            <option value="all">Both Castles (30 Areas)</option>
-            <option value="normal">Normal Castle (15 Areas)</option>
-            <option value="inverted">Inverted Castle (15 Areas)</option>
+            <option value="all">Both Castles</option>
+            <option value="normal">Normal Castle</option>
+            <option value="inverted">Inverted Castle</option>
           </select>
 
           <select
@@ -138,9 +162,9 @@ export const AreasView: React.FC<AreasViewProps> = ({
             value={versionFilter}
             onChange={(e) => setVersionFilter(e.target.value as 'all' | 'saturn' | 'ps1')}
           >
-            <option value="all">All Versions (PS1 + Saturn)</option>
-            <option value="saturn">Sega Saturn Exclusive (4)</option>
-            <option value="ps1">Standard PS1 Areas (26)</option>
+            <option value="all">All Versions</option>
+            <option value="saturn">Saturn Exclusive (4)</option>
+            <option value="ps1">Standard PS1 (26)</option>
           </select>
 
           <span style={{ fontSize: 11, fontFamily: 'var(--font-mono)', color: 'var(--text-secondary)' }}>
@@ -168,18 +192,18 @@ export const AreasView: React.FC<AreasViewProps> = ({
             {filtered.map((a: AreaData) => {
               const st = areaRoomStats[a.id];
               const pct = st.total > 0 ? Math.round((st.visited / st.total) * 100) : 0;
-              const isChecked = Boolean(checkedAreas[a.id]);
+              const allVisited = st.total > 0 && st.visited >= st.total;
               return (
                 <tr key={a.id}>
                   <td>
                     <button
                       type="button"
-                      className="round-mark"
-                      onClick={() => onToggleAreaChecked(a.id)}
-                      style={{ background: 'none', border: 'none', cursor: 'pointer', color: isChecked ? 'var(--gold-bright)' : 'var(--text-muted)', padding: 2 }}
-                      title="Toggle area checklist"
+                      className={`round-mark${allVisited ? ' is-done' : ''}`}
+                      onClick={() => onMarkAreaRoomsVisited(st.roomIds, !allVisited)}
+                      title={allVisited ? 'Clear area visited' : 'Mark area visited'}
+                      aria-label={allVisited ? 'Clear area visited' : 'Mark area visited'}
                     >
-                      {isChecked ? <CheckSquare size={16} /> : <Square size={16} />}
+                      {allVisited ? <CheckSquare size={20} /> : <Square size={20} />}
                     </button>
                   </td>
                   <td>
@@ -201,7 +225,7 @@ export const AreasView: React.FC<AreasViewProps> = ({
                             background: 'none',
                             border: 'none',
                             padding: 0,
-                            color: a.isSaturn ? '#34d399' : 'var(--text-primary)',
+                            color: 'var(--text-primary)',
                             fontWeight: 700,
                             fontSize: 13,
                             cursor: 'pointer',
@@ -210,16 +234,20 @@ export const AreasView: React.FC<AreasViewProps> = ({
                         >
                           {a.name}
                         </button>
-                        {a.notes && (
-                          <div style={{ fontSize: 11, color: 'var(--text-muted)', maxWidth: 320, marginTop: 2 }}>
-                            {a.notes}
-                          </div>
-                        )}
                       </div>
+                      <button
+                        type="button"
+                        className="locate-btn"
+                        onClick={() => onJumpToAreaOnMap(a.id)}
+                        title="Show on map"
+                        aria-label={`Locate ${a.name} on the map`}
+                      >
+                        <MapPin size={18} />
+                      </button>
                     </div>
                   </td>
                   <td>
-                    <div style={{ display: 'flex', gap: 4, flexWrap: 'wrap' }}>
+                    <div className="area-version-pills">
                       <span className={`badge ${a.castle === 'normal' ? 'badge-cyan' : 'badge-purple'}`}>
                         {a.castle}
                       </span>
@@ -239,28 +267,9 @@ export const AreasView: React.FC<AreasViewProps> = ({
                     </span>
                   </td>
                   <td>
-                    <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-                      <span style={{ fontFamily: 'var(--font-mono)', fontSize: 11 }}>
-                        {st.visited}/{st.total} ({pct}%)
-                      </span>
-                      <button
-                        type="button"
-                        className="btn-ghost"
-                        style={{ padding: '2px 6px', fontSize: 10 }}
-                        onClick={() => onMarkAreaRoomsVisited(st.roomIds, st.visited < st.total)}
-                      >
-                        {st.visited < st.total ? 'Fill' : 'Clear'}
-                      </button>
-                      <button
-                        type="button"
-                        className="btn-ghost"
-                        style={{ padding: '2px 6px', fontSize: 10 }}
-                        onClick={() => onJumpToAreaOnMap(a.id)}
-                        title="Show on map"
-                      >
-                        <MapPin size={11} />
-                      </button>
-                    </div>
+                    <span style={{ fontFamily: 'var(--font-mono)', fontSize: 11 }}>
+                      {st.visited}/{st.total} ({pct}%)
+                    </span>
                   </td>
                   <td>
                     <div style={{ display: 'flex', flexWrap: 'wrap', maxWidth: 300 }}>

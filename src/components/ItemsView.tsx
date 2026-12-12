@@ -2,6 +2,8 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { CheckSquare, MapPin, Search, Square } from 'lucide-react';
 import { useData } from '../data/DataContext';
 import { ItemIcon } from './ItemIcon';
+import { EnemyIcon } from './EnemyIcon';
+import { GoldText } from './GoldText';
 import { formatDropRate } from '../utils/dropCalc';
 import type { BalanceMode, ItemData } from '../types';
 
@@ -86,13 +88,13 @@ export const ItemsView: React.FC<ItemsViewProps> = ({
           <Search size={14} style={{ color: 'var(--text-muted)' }} />
           <input
             type="text"
-            placeholder="Search weapons, armor, relics, Saturn gear, or dropped by..."
+            placeholder="Search weapons, armor, relics, Saturn gear, or dropped by..." inputMode="search" enterKeyHint="search" autoComplete="off" autoCorrect="off" autoCapitalize="off" spellCheck={false}
             value={query}
             onChange={(e) => setQuery(e.target.value)}
           />
         </div>
 
-        <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
+        <div className="db-filters">
           <select className="select-dark" value={category} onChange={(e) => setCategory(e.target.value)}>
             {CATEGORIES.map((c) => (
               <option key={c} value={c}>
@@ -106,7 +108,7 @@ export const ItemsView: React.FC<ItemsViewProps> = ({
             value={version}
             onChange={(e) => setVersion(e.target.value as 'all' | 'Saturn' | 'PS1')}
           >
-            <option value="all">All Versions ({ITEMS.length})</option>
+            <option value="all">All Versions</option>
             <option value="Saturn">Saturn / Ultimate Exclusive</option>
             <option value="PS1">Standard PS1</option>
           </select>
@@ -199,7 +201,7 @@ export const ItemsView: React.FC<ItemsViewProps> = ({
                     </div>
                     {it.notes && (
                       <div style={{ fontSize: 11, color: 'var(--text-secondary)', marginTop: 2 }}>
-                        {it.notes}
+                        <GoldText text={it.notes} />
                       </div>
                     )}
                   </td>
@@ -263,8 +265,12 @@ export const ItemsView: React.FC<ItemsViewProps> = ({
                                   fontWeight: 600,
                                   fontSize: 11,
                                   cursor: 'pointer',
+                                  display: 'inline-flex',
+                                  alignItems: 'center',
+                                  gap: 5,
                                 }}
                               >
+                                <EnemyIcon enemyId={d.enemyId} size={20} boss={en?.isBoss ?? false} />
                                 {d.enemyName}
                               </button>
                               <span style={{ fontFamily: 'var(--font-mono)', fontSize: 10, color: 'var(--text-muted)' }}>

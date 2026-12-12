@@ -327,7 +327,15 @@
     "item-woodland-shield": "item-woodland-shield.png",
     "item-yasutsuna": "item-yasutsuna.png",
     "item-zircon": "item-zircon.png",
-    "item-zwei-hander": "item-zwei-hander.png"
+    "item-zwei-hander": "item-zwei-hander.png",
+    "maria-energy-shot": "maria-energy-shot.png",
+    "maria-guardians-knuckle": "maria-guardians-knuckle.png",
+    "maria-summon-bai-hu": "maria-summon-bai-hu.png",
+    "maria-summon-genbu": "maria-summon-genbu.png",
+    "maria-summon-zhu-que": "maria-summon-zhu-que.png",
+    "maria-summon-qing-long": "maria-summon-qing-long.png",
+    "alucard-summon-vines": "alucard-summon-vines.png",
+    "maria-summon-four-holy-beasts": "maria-summon-four-holy-beasts.png"
   },
   "source": "Castlevania Wiki (Fandom) Symphony of the Night sprites"
 }

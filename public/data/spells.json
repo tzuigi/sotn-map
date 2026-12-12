@@ -7,7 +7,7 @@
     "input": "← ↖ ↑ ↗ → + Attack",
     "inputPlain": "Left, Up-Left, Up, Up-Right, Right + Attack",
     "mp": 10,
-    "effect": "Heal HP by shedding blood — blood splashing on Alucard heals 8 HP on contact.",
+    "effect": "Blood shed in combat restores 8 HP each time it splashes onto Alucard.",
     "obtainedFrom": "Master Librarian shop: Magic Scroll 1 — $500 (available on first meeting the Librarian)",
     "notes": "Alucard — usable from the start of the game."
   },
@@ -31,7 +31,7 @@
     "input": "↑ ↓ ↘ → + Attack; ←/→ to move during teleport; hold ↑ for Dark Inferno variation or ↓ to cancel",
     "inputPlain": "Up, Down, Down-Right, Right + Attack",
     "mp": 15,
-    "effect": "Transport and fireball attack — teleport, then launches fireballs; Left/Right to move during teleport, hold Up for the Dark Inferno variation or Down to cancel. (ATT +30; Fire)",
+    "effect": "Alucard teleports, then launches fireballs. Press Left or Right to move during the teleport. Hold Up for Dark Inferno or Down to cancel. (ATT +30; Fire)",
     "obtainedFrom": "Master Librarian shop: Magic Scroll 3 — $5,000 (PSX: after defeating Minotaur and Werewolf; Saturn/DXC: after acquiring Soul of Bat)",
     "notes": "Alucard."
   },
@@ -65,11 +65,11 @@
     "character": "alucard",
     "versions": [],
     "input": "↓ ↘ → + Attack",
-    "inputPlain": "Down, Down-Right, Right + Attack (Wolf form)",
+    "inputPlain": "Down, Down-Right, Right + Attack (Form of Wolf)",
     "mp": 10,
-    "effect": "Powerful lunging attack in Wolf form. (ATT +30; Cut)",
+    "effect": "Use Form of Wolf to lunge at enemies. (ATT +30; Cut)",
     "obtainedFrom": "No PS1 scroll: perform it after obtaining Soul of Wolf + Skill of Wolf. DXC-only Magic Scroll 6 from the Librarian — $4,000 once both relics are obtained. Ultimate 1.5's shop still sells only Magic Scrolls 1–5, so Scroll 6 is not purchasable there either — perform the input to learn it.",
-    "notes": "Alucard, Wolf form only — requires Soul of Wolf and Skill of Wolf."
+    "notes": "Alucard, Form of Wolf only — requires Soul of Wolf and Skill of Wolf."
   },
   {
     "id": "item-wing-smash",
@@ -77,11 +77,11 @@
     "character": "alucard",
     "versions": [],
     "input": "Hold Jump, ↑ ↖ ← ↙ ↓ ↘ →, release Jump",
-    "inputPlain": "Hold Jump, Up, Up-Left, Left, Down-Left, Down, Down-Right, Right, release Jump (Bat form)",
+    "inputPlain": "Hold Jump, Up, Up-Left, Left, Down-Left, Down, Down-Right, Right, release Jump (Form of Bat)",
     "mp": 8,
-    "effect": "Powerful attack by Bat — bat dashes at high velocity, damaging everything in its path. (ATT +50; Hit)",
+    "effect": "Use Form of Bat to dash at high speed, damaging everything in your path. (ATT +50; Hit)",
     "obtainedFrom": "No PS1 scroll: perform it after obtaining Soul of Bat. DXC-only Magic Scroll 7 from the Librarian — $2,000 once Soul of Bat is obtained. Ultimate 1.5's shop still sells only Magic Scrolls 1–5, so Scroll 7 is not purchasable there either — perform the input to learn it.",
-    "notes": "Alucard, Bat form only — requires Soul of Bat."
+    "notes": "Alucard, Form of Bat only — requires Soul of Bat."
   },
   {
     "id": "item-sword-brothers",
@@ -93,16 +93,18 @@
     "mp": 30,
     "effect": "Summons Sword Brothers — damages all enemies on screen. (ATT +20; Cut)",
     "obtainedFrom": "No PS1 scroll: perform it with the Sword Familiar active. DXC-only Magic Scroll 8 from the Librarian — $6,000 once the Sword Familiar reaches level 50. Ultimate 1.5's shop still sells only Magic Scrolls 1–5, so Scroll 8 is not purchasable there either — perform the input to learn it.",
-    "notes": "Alucard, with the Sword Familiar deployed as a familiar (not equipped in hand). The only familiar-performed spell."
+    "notes": "Alucard, with the Sword Familiar active (not equipped in hand). This is the only spell cast by a familiar."
   },
   {
     "id": "alucard-summon-vines",
     "name": "Summon Vines",
     "character": "alucard",
-    "versions": [],
+    "versions": [
+      "saturn"
+    ],
     "asterisk": true,
     "input": "Both attack buttons (Woodland Shield + Shield Rod or Mablung Sword)",
-    "inputPlain": "Press both attack buttons — requires Woodland Shield equipped with Shield Rod or Mablung Sword in the other hand",
+    "inputPlain": "Equip Woodland Shield in one hand and Shield Rod or Mablung Sword in the other, then press both attack buttons",
     "mp": 30,
     "effect": "Vines immobilize and damage enemies. (ATT +30; Hit)",
     "obtainedFrom": "Woodland Shield (rare drop: Venus Man Trap, Saturn/Ultimate Underground Garden) paired with Shield Rod or Mablung Sword in the other hand. Saturn original; in SotN Ultimate 1.5 it works on both balances.",
@@ -112,11 +114,13 @@
     "id": "maria-energy-shot",
     "name": "Energy Shot",
     "character": "maria",
-    "versions": ["saturn"],
+    "versions": [
+      "saturn"
+    ],
     "input": "Fire (hold to charge)",
     "inputPlain": "Fire/Attack button — hold to charge up to 4 levels (5/10/30/60 MP by level)",
     "mp": null,
-    "effect": "Chargeable energy ball in 4 levels: L1 ATT +15 Hit (5 MP); L2 ATT +30 Fire (10 MP); L3 ATT +40 Hit (30 MP); L4 beam ATT +45 Hit plus fire projectiles ATT +30 (60 MP), with an energy shield that blocks projectiles while charging at L4.",
+    "effect": "Energy ball with 4 charge levels: L1 ATT +15 Hit (5 MP); L2 ATT +30 Fire (10 MP); L3 ATT +40 Hit (30 MP); L4 beam ATT +45 Hit plus fire projectiles ATT +30 (60 MP), with an energy shield that blocks projectiles while charging at L4.",
     "obtainedFrom": "Saturn Maria only — starts with it (no scroll, no shop). In Ultimate 1.5: Saturn Maria's standard shot (hold Square).",
     "notes": "Maria (Saturn). MP cost depends on charge level."
   },
@@ -124,11 +128,14 @@
     "id": "maria-guardians-knuckle",
     "name": "Guardians Knuckle",
     "character": "maria",
-    "versions": ["saturn", "psp"],
+    "versions": [
+      "saturn",
+      "psp"
+    ],
     "input": "↓ ↘ → + Attack",
-    "inputPlain": "Down, Down-Right, Right + Attack (Saturn); PSP: Doll Item Crash with ↑ + Sub-Weapon attack",
+    "inputPlain": "Down, Down-Right, Right + Attack (Saturn); PSP: Doll Item Crash with Special button (default Triangle) while Doll is equipped (Up + Sub-Weapon attack is normal sub-weapon use, which has no effect for Doll)",
     "mp": 40,
-    "effect": "Electric dash punch. (ATT +50; Holy; Saturn, 40 MP). PSP form: the Doll sub-weapon has no normal attack — Item Crash only (8 Hearts; ATT +18; Holy), the summoned guardian punches in front of Maria.",
+    "effect": "Electric dash punch. (ATT +50; Holy; Saturn, 40 MP). PSP form: the Doll sub-weapon has no normal attack — Item Crash only (8 Hearts; ATT +18; Holy). The summoned guardian punches in front of Maria.",
     "obtainedFrom": "Saturn: starts with it. PSP/DXC (and Ultimate's PSP Maria): Doll from containers that would hold a Bible — a new game starts with two Dolls.",
     "notes": "Maria — both versions, different systems (Saturn MP spell vs PSP Doll crash). Often spelled Guardian's Knuckle."
   },
@@ -136,7 +143,10 @@
     "id": "maria-summon-bai-hu",
     "name": "Summon Bai Hu",
     "character": "maria",
-    "versions": ["saturn", "psp"],
+    "versions": [
+      "saturn",
+      "psp"
+    ],
     "input": "↑ ↓ ↘ → + Attack",
     "inputPlain": "Up, Down, Down-Right, Right + Attack (Saturn); PSP: Cat sub-weapon",
     "mp": 100,
@@ -148,11 +158,14 @@
     "id": "maria-summon-genbu",
     "name": "Summon Genbu",
     "character": "maria",
-    "versions": ["saturn", "psp"],
+    "versions": [
+      "saturn",
+      "psp"
+    ],
     "input": "← ↖ ↑ ↗ → + Attack",
     "inputPlain": "Left, Up-Left, Up, Up-Right, Right + Attack (Saturn); PSP: Turtle sub-weapon",
     "mp": 80,
-    "effect": "HP recovery — heals 25% of max HP. (Saturn, 80 MP). PSP form: Turtle sub-weapon (1 Heart) — a turtle shield that blocks projectiles for ~3 seconds; Item Crash 20 Hearts (ATT +5 Holy, Soul-Steal effect healing 4 HP per hit).",
+    "effect": "Restores 25% of max HP. (Saturn, 80 MP). PSP form: Turtle sub-weapon (1 Heart) — a turtle shield that blocks projectiles for ~3 seconds; Item Crash 20 Hearts (ATT +5 Holy, Soul-Steal effect healing 4 HP per hit).",
     "obtainedFrom": "Saturn: starts with it. PSP: Turtle from containers that would hold Holy Water.",
     "notes": "Maria — both versions. The Saturn spell heals; the PSP Turtle is defensive."
   },
@@ -160,11 +173,14 @@
     "id": "maria-summon-zhu-que",
     "name": "Summon Zhu Que",
     "character": "maria",
-    "versions": ["saturn", "psp"],
+    "versions": [
+      "saturn",
+      "psp"
+    ],
     "input": "(Hold) ↑, ↗ → ↘ ↓ + Attack; then ↑ to perch",
     "inputPlain": "(Hold) Up, Up-Right, Right, Down-Right, Down + Attack; then Up to call the bird to Maria's shoulder (Saturn); PSP: Cardinal sub-weapon",
     "mp": 60,
-    "effect": "Summons an owl familiar for ~33 seconds that swoops at enemies; press/hold Up to call it to perch on Maria's shoulder. (ATT +30; Holy; Saturn, 60 MP). PSP form: Cardinal (Bird) sub-weapon (2 Hearts; ATT +32 Holy/Fire — two damaging wings) — Item Crash 25 Hearts.",
+    "effect": "Summons an owl familiar that swoops at enemies for ~33 seconds; press/hold Up to call it to perch on Maria's shoulder. (ATT +30; Holy; Saturn, 60 MP). PSP form: Cardinal (Bird) sub-weapon (2 Hearts; ATT +32 Holy/Fire — two damaging wings) — Item Crash 25 Hearts.",
     "obtainedFrom": "Saturn: starts with it. PSP: Cardinal from containers that would hold an Axe.",
     "notes": "Maria — Summon Suzaku. Both versions (Saturn spell / PSP sub-weapon)."
   },
@@ -172,7 +188,10 @@
     "id": "maria-summon-qing-long",
     "name": "Summon Qing Long",
     "character": "maria",
-    "versions": ["saturn", "psp"],
+    "versions": [
+      "saturn",
+      "psp"
+    ],
     "input": "← → ↘ ↓ ↙ ← → + Attack",
     "inputPlain": "Left, Right, Down-Right, Down, Down-Left, Left, Right + Attack — steer the dragon for ~10 s (Saturn); PSP: Dragon sub-weapon",
     "mp": 120,
@@ -184,12 +203,14 @@
     "id": "maria-summon-four-holy-beasts",
     "name": "Summon Four Holy Beasts",
     "character": "maria",
-    "versions": ["saturn"],
+    "versions": [
+      "saturn"
+    ],
     "input": "↑ ↗ → ↘ ↓ ↙ ← ↖ ↑ (hold), ↓ + Attack",
     "inputPlain": "Up, Up-Right, Right, Down-Right, Down, Down-Left, Left, Up-Left, Up (hold), Down + Attack",
     "mp": 150,
     "effect": "All four beasts at once: invincibility for ~34 seconds, contact damage (ATT +20; Holy), and doubled damage for Drop Kick, High Jump, Slide and sub-weapons.",
     "obtainedFrom": "Saturn Maria only — starts with it (no shop). No single PSP equivalent: there the four beasts are separate sub-weapons. In the Saturn prelude, boss Maria casts this to protect Richter.",
-    "notes": "Maria (Saturn). In Ultimate 1.5 the Saturn Maria's cast shows the countdown digits behind her head."
+    "notes": "Maria (Saturn). In Ultimate 1.5, a countdown appears behind Saturn Maria's head when she casts the spell."
   }
 ]

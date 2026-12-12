@@ -14,6 +14,7 @@ import {
 } from 'lucide-react';
 import { useData } from '../data/DataContext';
 import { EnemyIcon } from './EnemyIcon';
+import { GoldText } from './GoldText';
 import { ItemIcon } from './ItemIcon';
 import { formatDropRate } from '../utils/dropCalc';
 import type { BalanceMode, EnemyData, RoomData } from '../types';
@@ -30,6 +31,7 @@ interface RoomInspectorProps {
   onTogglePickup: (roomId: string, itemId: string) => void;
   onToggleBoss: (bossKey: string) => void;
   onSelectRoom: (roomId: string) => void;
+  onLocateItem: (itemId: string) => void;
   onNavigateToItem: (itemId: string) => void;
   onNavigateToEnemy: (enemyId: string) => void;
   onHighlightEnemy: (enemy: EnemyData) => void;
@@ -47,6 +49,7 @@ export const RoomInspector: React.FC<RoomInspectorProps> = ({
   onTogglePickup,
   onToggleBoss,
   onSelectRoom,
+  onLocateItem,
   onNavigateToItem,
   onNavigateToEnemy,
   onHighlightEnemy,
@@ -151,9 +154,9 @@ export const RoomInspector: React.FC<RoomInspectorProps> = ({
             className="locate-btn"
             onClick={() => onHighlightEnemy(en)}
             title="Locate this enemy on the map"
+            aria-label={`Locate ${en.name} on the map`}
           >
-            <MapPin size={13} />
-            Locate
+            <MapPin size={18} />
           </button>
         </div>
 
@@ -348,7 +351,7 @@ export const RoomInspector: React.FC<RoomInspectorProps> = ({
       <div className="room-inspector-body">
         {room.notes && (
           <div className="card-box" style={{ fontSize: 12, lineHeight: 1.5, color: 'var(--text-secondary)', borderColor: 'rgba(212, 175, 55, 0.25)' }}>
-            {room.notes}
+            <GoldText text={room.notes} />
           </div>
         )}
 
@@ -402,7 +405,7 @@ export const RoomInspector: React.FC<RoomInspectorProps> = ({
                     background: 'rgba(244, 114, 182, 0.08)',
                   }}
                 >
-                  {sec}
+                  <GoldText text={sec} />
                 </div>
               ))}
             </div>
@@ -506,6 +509,15 @@ export const RoomInspector: React.FC<RoomInspectorProps> = ({
                       </div>
                       <button
                         type="button"
+                        className="locate-btn"
+                        onClick={() => onLocateItem(p.itemId)}
+                        title="Locate on the map"
+                        aria-label={`Locate ${p.name} on the map`}
+                      >
+                        <MapPin size={18} />
+                      </button>
+                      <button
+                        type="button"
                         onClick={() => onTogglePickup(room.id, p.itemId)}
                         className={`round-mark${collected ? ' is-done' : ''}`}
                         title={collected ? 'Mark not collected' : 'Mark collected'}
@@ -516,7 +528,7 @@ export const RoomInspector: React.FC<RoomInspectorProps> = ({
                     </div>
                     {p.howToFind && (
                       <div style={{ fontSize: 11, color: 'var(--text-secondary)', lineHeight: 1.4 }}>
-                        {p.howToFind}
+                        <GoldText text={p.howToFind} />
                       </div>
                     )}
                   </div>
