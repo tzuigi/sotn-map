@@ -66,7 +66,7 @@
     },
     "rareDrop": {
       "itemId": "item-monster-vial-2",
-      "name": "Monster vial 2"
+      "name": "Monster Vial 2"
     },
     "dropRates": {
       "baseRate": 32,
@@ -122,7 +122,7 @@
     },
     "rareDrop": {
       "itemId": "item-cloth-tunic",
-      "name": "Cloth tunic"
+      "name": "Cloth Tunic"
     },
     "dropRates": {
       "baseRate": 16,
@@ -157,7 +157,7 @@
     },
     "rareDrop": {
       "itemId": "item-monster-vial-1",
-      "name": "Monster vial 1"
+      "name": "Monster Vial 1"
     },
     "dropRates": {
       "baseRate": 16,
@@ -194,11 +194,11 @@
     ],
     "commonDrop": {
       "itemId": "item-shield-potion",
-      "name": "Shield potion"
+      "name": "Shield Potion"
     },
     "rareDrop": {
       "itemId": "item-monster-vial-3",
-      "name": "Monster vial 3"
+      "name": "Monster Vial 3"
     },
     "dropRates": {
       "baseRate": 32,
@@ -254,7 +254,7 @@
     ],
     "commonDrop": {
       "itemId": "item-short-sword",
-      "name": "Short sword"
+      "name": "Short Sword"
     },
     "rareDrop": {
       "itemId": "item-red-rust",
@@ -290,7 +290,7 @@
     },
     "rareDrop": {
       "itemId": "item-monster-vial-1",
-      "name": "Monster vial 1"
+      "name": "Monster Vial 1"
     },
     "dropRates": {
       "baseRate": 16,
@@ -384,7 +384,7 @@
     ],
     "commonDrop": {
       "itemId": "item-cloth-tunic",
-      "name": "Cloth tunic"
+      "name": "Cloth Tunic"
     },
     "rareDrop": {
       "itemId": "item-basilard",
@@ -421,11 +421,11 @@
     ],
     "commonDrop": {
       "itemId": "item-leather-shield",
-      "name": "Leather shield"
+      "name": "Leather Shield"
     },
     "rareDrop": {
       "itemId": "item-knight-shield",
-      "name": "Knight shield"
+      "name": "Knight Shield"
     },
     "dropRates": {
       "baseRate": 64,
@@ -455,11 +455,11 @@
     ],
     "commonDrop": {
       "itemId": "item-barley-tea",
-      "name": "Barley tea"
+      "name": "Barley Tea"
     },
     "rareDrop": {
       "itemId": "item-morning-set",
-      "name": "Morning set"
+      "name": "Morning Set"
     },
     "dropRates": {
       "baseRate": 64,
@@ -493,7 +493,7 @@
     },
     "rareDrop": {
       "itemId": "item-fire-boomerang",
-      "name": "Fire boomerang"
+      "name": "Fire Boomerang"
     },
     "dropRates": {
       "baseRate": 64,
@@ -561,7 +561,8 @@
     "isBoss": true,
     "areas": [
       "alchemy-laboratory",
-      "cave"
+      "cave",
+      "entrance"
     ],
     "commonDrop": null,
     "rareDrop": null,
@@ -623,7 +624,7 @@
     ],
     "commonDrop": {
       "itemId": "item-smart-potion",
-      "name": "Smart potion"
+      "name": "Smart Potion"
     },
     "rareDrop": {
       "itemId": "item-circlet",
@@ -654,7 +655,8 @@
     "isBoss": true,
     "areas": [
       "alchemy-laboratory",
-      "cave"
+      "cave",
+      "entrance"
     ],
     "commonDrop": null,
     "rareDrop": null,
@@ -754,11 +756,11 @@
     ],
     "commonDrop": {
       "itemId": "item-resist-stone",
-      "name": "Resist stone"
+      "name": "Resist Stone"
     },
     "rareDrop": {
       "itemId": "item-medusa-shield",
-      "name": "Medusa shield"
+      "name": "Medusa Shield"
     },
     "dropRates": {
       "baseRate": 32,
@@ -816,6 +818,7 @@
     "version": "PS1",
     "isBoss": false,
     "areas": [
+      "colosseum",
       "outer-wall"
     ],
     "commonDrop": {
@@ -858,11 +861,11 @@
     ],
     "commonDrop": {
       "itemId": "item-resist-stone",
-      "name": "Resist stone"
+      "name": "Resist Stone"
     },
     "rareDrop": {
       "itemId": "item-medusa-shield",
-      "name": "Medusa shield"
+      "name": "Medusa Shield"
     },
     "dropRates": {
       "baseRate": 32,
@@ -893,7 +896,7 @@
     ],
     "commonDrop": {
       "itemId": "item-iron-ball",
-      "name": "Iron ball"
+      "name": "Iron Ball"
     },
     "rareDrop": {
       "itemId": "item-neutron-bomb",
@@ -925,11 +928,11 @@
     ],
     "commonDrop": {
       "itemId": "item-leather-shield",
-      "name": "Leather shield"
+      "name": "Leather Shield"
     },
     "rareDrop": {
       "itemId": "item-meal-ticket",
-      "name": "Meal ticket"
+      "name": "Meal Ticket"
     },
     "dropRates": {
       "baseRate": 64,
@@ -969,7 +972,7 @@
     },
     "rareDrop": {
       "itemId": "item-axelord-shield",
-      "name": "AxeLord shield"
+      "name": "AxeLord Shield"
     },
     "dropRates": {
       "baseRate": 64,
@@ -995,7 +998,7 @@
     "areas": [
       "marble-gallery",
       "necromancy-laboratory",
-      "reverse-colosseum"
+      "death-wings-lair"
     ],
     "commonDrop": {
       "itemId": "item-pentagram",
@@ -1073,7 +1076,7 @@
     },
     "rareDrop": {
       "itemId": "item-ballroom-mask",
-      "name": "Ballroom mask"
+      "name": "Ballroom Mask"
     },
     "dropRates": {
       "baseRate": 64,
@@ -1150,11 +1153,11 @@
     ],
     "commonDrop": {
       "itemId": "item-felt-hat",
-      "name": "Felt hat"
+      "name": "Felt Hat"
     },
     "rareDrop": {
       "itemId": "item-resist-dark",
-      "name": "Resist dark"
+      "name": "Resist Dark"
     },
     "dropRates": {
       "baseRate": 64,
@@ -1253,7 +1256,7 @@
     },
     "rareDrop": {
       "itemId": "item-iron-cuirass",
-      "name": "Iron cuirass"
+      "name": "Iron Cuirass"
     },
     "dropRates": {
       "baseRate": 64,
@@ -1319,7 +1322,7 @@
     ],
     "commonDrop": {
       "itemId": "item-iron-shield",
-      "name": "Iron shield"
+      "name": "Iron Shield"
     },
     "rareDrop": {
       "itemId": "item-javelin",
@@ -1355,7 +1358,7 @@
     },
     "rareDrop": {
       "itemId": "item-manna-prism",
-      "name": "Manna prism"
+      "name": "Manna Prism"
     },
     "dropRates": {
       "baseRate": 64,
@@ -1421,7 +1424,7 @@
     ],
     "commonDrop": {
       "itemId": "item-blue-knuckles",
-      "name": "Blue knuckles"
+      "name": "Blue Knuckles"
     },
     "rareDrop": {
       "itemId": "item-pizza",
@@ -1497,7 +1500,7 @@
     },
     "rareDrop": {
       "itemId": "item-damascus-sword",
-      "name": "Damascus sword"
+      "name": "Damascus Sword"
     },
     "dropRates": {
       "baseRate": 64,
@@ -1525,7 +1528,7 @@
     ],
     "commonDrop": {
       "itemId": "item-hide-cuirass",
-      "name": "Hide cuirass"
+      "name": "Hide Cuirass"
     },
     "rareDrop": {
       "itemId": "item-rapier",
@@ -1559,7 +1562,7 @@
     ],
     "commonDrop": {
       "itemId": "item-knuckle-duster",
-      "name": "Knuckle duster"
+      "name": "Knuckle Duster"
     },
     "rareDrop": {
       "itemId": "item-pizza",
@@ -1596,11 +1599,11 @@
     ],
     "commonDrop": {
       "itemId": "item-ice-mail",
-      "name": "Ice mail"
+      "name": "Ice Mail"
     },
     "rareDrop": {
       "itemId": "item-ice-cream",
-      "name": "Ice cream"
+      "name": "Ice Cream"
     },
     "dropRates": {
       "baseRate": 64,
@@ -1675,7 +1678,7 @@
     },
     "rareDrop": {
       "itemId": "item-skull-shield",
-      "name": "Skull shield"
+      "name": "Skull Shield"
     },
     "dropRates": {
       "baseRate": 64,
@@ -1711,7 +1714,7 @@
     },
     "rareDrop": {
       "itemId": "item-red-bean-bun",
-      "name": "Red bean bun"
+      "name": "Red Bean Bun"
     },
     "dropRates": {
       "baseRate": 32,
@@ -1745,7 +1748,7 @@
     },
     "rareDrop": {
       "itemId": "item-pork-bun",
-      "name": "Pork bun"
+      "name": "Pork Bun"
     },
     "dropRates": {
       "baseRate": 32,
@@ -1772,6 +1775,7 @@
     "isBoss": false,
     "areas": [
       "abandoned-mine",
+      "black-marble-gallery",
       "cave",
       "long-library",
       "underground-garden"
@@ -1818,7 +1822,7 @@
     },
     "rareDrop": {
       "itemId": "item-pot-roast",
-      "name": "Pot roast"
+      "name": "Pot Roast"
     },
     "dropRates": {
       "baseRate": 64,
@@ -1852,7 +1856,7 @@
     },
     "rareDrop": {
       "itemId": "item-ham-and-eggs",
-      "name": "Ham and eggs"
+      "name": "Ham and Eggs"
     },
     "dropRates": {
       "baseRate": 32,
@@ -1884,9 +1888,12 @@
     },
     "rareDrop": {
       "itemId": "item-bastard-sword",
-      "name": "Bastard sword"
+      "name": "Bastard Sword"
     },
-    "dropRates": null,
+    "dropRates": {
+      "commonRate": 16,
+      "rareRate": 4
+    },
     "strong": [],
     "immune": [],
     "weak": [],
@@ -1912,7 +1919,7 @@
     },
     "rareDrop": {
       "itemId": "item-ham-and-eggs",
-      "name": "Ham and eggs"
+      "name": "Ham and Eggs"
     },
     "dropRates": {
       "baseRate": 64,
@@ -2065,9 +2072,12 @@
     },
     "rareDrop": {
       "itemId": "item-bastard-sword",
-      "name": "Bastard sword"
+      "name": "Bastard Sword"
     },
-    "dropRates": null,
+    "dropRates": {
+      "commonRate": 16,
+      "rareRate": 4
+    },
     "strong": [],
     "immune": [],
     "weak": [],
@@ -2089,7 +2099,7 @@
     ],
     "commonDrop": {
       "itemId": "item-holy-sword",
-      "name": "Holy sword"
+      "name": "Holy Sword"
     },
     "rareDrop": {
       "itemId": "item-muramasa",
@@ -2124,11 +2134,11 @@
     ],
     "commonDrop": {
       "itemId": "item-high-potion",
-      "name": "High potion"
+      "name": "High Potion"
     },
     "rareDrop": {
       "itemId": "item-iron-cuirass",
-      "name": "Iron cuirass"
+      "name": "Iron Cuirass"
     },
     "dropRates": {
       "baseRate": 64,
@@ -2245,7 +2255,7 @@
     },
     "rareDrop": {
       "itemId": "item-cross-shuriken",
-      "name": "Cross shuriken"
+      "name": "Cross Shuriken"
     },
     "dropRates": {
       "baseRate": 64,
@@ -2273,7 +2283,7 @@
     ],
     "commonDrop": {
       "itemId": "item-str-potion",
-      "name": "Str. potion"
+      "name": "Strength Potion"
     },
     "rareDrop": {
       "itemId": "item-garnet",
@@ -2308,7 +2318,7 @@
     ],
     "commonDrop": {
       "itemId": "item-miso-soup",
-      "name": "Miso soup"
+      "name": "Miso Soup"
     },
     "rareDrop": {
       "itemId": "item-natou",
@@ -2346,11 +2356,11 @@
     ],
     "commonDrop": {
       "itemId": "item-resist-fire",
-      "name": "Resist fire"
+      "name": "Resist Fire"
     },
     "rareDrop": {
       "itemId": "item-fire-mail",
-      "name": "Fire mail"
+      "name": "Fire Mail"
     },
     "dropRates": {
       "baseRate": 64,
@@ -2386,7 +2396,7 @@
     },
     "rareDrop": {
       "itemId": "item-life-apple",
-      "name": "Life apple"
+      "name": "Life Apple"
     },
     "dropRates": {
       "baseRate": 64,
@@ -2460,16 +2470,16 @@
     ],
     "commonDrop": {
       "itemId": "item-monster-vial-3",
-      "name": "Monster vial 3"
+      "name": "Monster Vial 3"
     },
     "rareDrop": {
       "itemId": "item-skull-shield",
-      "name": "Skull shield"
+      "name": "Skull Shield"
     },
     "dropRates": {
       "baseRate": 32,
-      "commonRate": 4,
-      "rareRate": 0
+      "commonRate": 16,
+      "rareRate": 4
     },
     "strong": [],
     "immune": [],
@@ -2529,6 +2539,7 @@
     "isBoss": false,
     "areas": [
       "clock-tower",
+      "hell-garden",
       "reverse-clock-tower"
     ],
     "commonDrop": {
@@ -2537,7 +2548,7 @@
     },
     "rareDrop": {
       "itemId": "item-heaven-sword",
-      "name": "Heaven sword"
+      "name": "Heaven Sword"
     },
     "dropRates": {
       "baseRate": 32,
@@ -2565,7 +2576,7 @@
     ],
     "commonDrop": {
       "itemId": "item-resist-ice",
-      "name": "Resist ice"
+      "name": "Resist Ice"
     },
     "rareDrop": {
       "itemId": "item-icebrand",
@@ -2602,11 +2613,11 @@
     ],
     "commonDrop": {
       "itemId": "item-obsidian-sword",
-      "name": "Obsidian sword"
+      "name": "Obsidian Sword"
     },
     "rareDrop": {
       "itemId": "item-holbein-dagger",
-      "name": "Holbein dagger"
+      "name": "Holbein Dagger"
     },
     "dropRates": {
       "baseRate": 64,
@@ -2671,7 +2682,7 @@
     ],
     "commonDrop": {
       "itemId": "item-gold-circlet",
-      "name": "Gold circlet"
+      "name": "Gold Circlet"
     },
     "rareDrop": {
       "itemId": "item-shortcake",
@@ -2709,7 +2720,7 @@
     },
     "rareDrop": {
       "itemId": "item-gold-plate",
-      "name": "Gold plate"
+      "name": "Gold Plate"
     },
     "dropRates": {
       "baseRate": 64,
@@ -2738,11 +2749,11 @@
     ],
     "commonDrop": {
       "itemId": "item-combat-knife",
-      "name": "Combat knife"
+      "name": "Combat Knife"
     },
     "rareDrop": {
       "itemId": "item-gold-plate",
-      "name": "Gold plate"
+      "name": "Gold Plate"
     },
     "dropRates": {
       "baseRate": 64,
@@ -2774,7 +2785,7 @@
     },
     "rareDrop": {
       "itemId": "item-gold-plate",
-      "name": "Gold plate"
+      "name": "Gold Plate"
     },
     "dropRates": {
       "baseRate": 64,
@@ -2831,11 +2842,11 @@
     "isBoss": true,
     "areas": [
       "clock-tower",
-      "reverse-colosseum"
+      "death-wings-lair"
     ],
     "commonDrop": {
       "itemId": "item-resist-dark",
-      "name": "Resist dark"
+      "name": "Resist Dark"
     },
     "rareDrop": {
       "itemId": "item-ring-of-feanor",
@@ -2895,11 +2906,11 @@
     ],
     "commonDrop": {
       "itemId": "item-lightning-mail",
-      "name": "Lightning mail"
+      "name": "Lightning Mail"
     },
     "rareDrop": {
       "itemId": "item-fire-mail",
-      "name": "Fire mail"
+      "name": "Fire Mail"
     },
     "dropRates": {
       "baseRate": 64,
@@ -3043,7 +3054,7 @@
     },
     "rareDrop": {
       "itemId": "item-green-tea",
-      "name": "Green tea"
+      "name": "Green Tea"
     },
     "dropRates": {
       "baseRate": 64,
@@ -3077,7 +3088,7 @@
     ],
     "commonDrop": {
       "itemId": "item-coral-circlet",
-      "name": "Coral circlet"
+      "name": "Coral Circlet"
     },
     "rareDrop": {
       "itemId": "item-heart-refresh",
@@ -3242,7 +3253,7 @@
     },
     "rareDrop": {
       "itemId": "item-mojo-mail",
-      "name": "Mojo mail"
+      "name": "Mojo Mail"
     },
     "dropRates": {
       "baseRate": 64,
@@ -3295,11 +3306,11 @@
     ],
     "commonDrop": {
       "itemId": "item-monster-vial-3",
-      "name": "Monster vial 3"
+      "name": "Monster Vial 3"
     },
     "rareDrop": {
       "itemId": "item-skull-shield",
-      "name": "Skull shield"
+      "name": "Skull Shield"
     },
     "dropRates": {
       "baseRate": 64,
@@ -3355,7 +3366,7 @@
     "version": "PS1",
     "isBoss": false,
     "areas": [
-      "reverse-colosseum",
+      "death-wings-lair",
       "soul-prison"
     ],
     "commonDrop": {
@@ -3396,11 +3407,11 @@
     ],
     "commonDrop": {
       "itemId": "item-luck-potion",
-      "name": "Luck potion"
+      "name": "Luck Potion"
     },
     "rareDrop": {
       "itemId": "item-mystic-pendant",
-      "name": "Mystic pendant"
+      "name": "Mystic Pendant"
     },
     "dropRates": {
       "baseRate": 64,
@@ -3436,7 +3447,7 @@
     },
     "rareDrop": {
       "itemId": "item-flame-star",
-      "name": "Flame star"
+      "name": "Flame Star"
     },
     "dropRates": {
       "baseRate": 64,
@@ -3470,7 +3481,7 @@
     },
     "rareDrop": {
       "itemId": "item-vorpal-blade",
-      "name": "Vorpal blade"
+      "name": "Vorpal Blade"
     },
     "dropRates": {
       "baseRate": 64,
@@ -3492,7 +3503,7 @@
     "hp": "280",
     "exp": "200",
     "version": "PS1",
-    "isBoss": true,
+    "isBoss": false,
     "areas": [
       "reverse-colosseum"
     ],
@@ -3526,7 +3537,7 @@
     ],
     "commonDrop": {
       "itemId": "item-meal-ticket",
-      "name": "Meal ticket"
+      "name": "Meal Ticket"
     },
     "rareDrop": {
       "itemId": "item-masamune",
@@ -3608,7 +3619,7 @@
     },
     "rareDrop": {
       "itemId": "item-fury-plate",
-      "name": "Fury plate"
+      "name": "Fury Plate"
     },
     "dropRates": {
       "baseRate": 64,
@@ -3640,7 +3651,7 @@
     ],
     "commonDrop": {
       "itemId": "item-monster-vial-3",
-      "name": "Monster vial 3"
+      "name": "Monster Vial 3"
     },
     "rareDrop": {
       "itemId": "item-terminus-est",
@@ -3767,11 +3778,11 @@
     ],
     "commonDrop": {
       "itemId": "item-jewel-knuckles",
-      "name": "Jewel knuckles"
+      "name": "Jewel Knuckles"
     },
     "rareDrop": {
       "itemId": "item-platinum-mail",
-      "name": "Platinum mail"
+      "name": "Platinum Mail"
     },
     "dropRates": {
       "baseRate": 64,
@@ -3803,7 +3814,7 @@
     },
     "rareDrop": {
       "itemId": "item-brilliant-mail",
-      "name": "Brilliant mail"
+      "name": "Brilliant Mail"
     },
     "dropRates": {
       "baseRate": 64,
@@ -3841,7 +3852,10 @@
       "itemId": "item-mablung-sword",
       "name": "Mablung Sword"
     },
-    "dropRates": null,
+    "dropRates": {
+      "commonRate": 16,
+      "rareRate": 2
+    },
     "strong": [],
     "immune": [],
     "weak": [],
@@ -3863,11 +3877,11 @@
     ],
     "commonDrop": {
       "itemId": "item-buffalo-star",
-      "name": "Buffalo star"
+      "name": "Buffalo Star"
     },
     "rareDrop": {
       "itemId": "item-stone-mask",
-      "name": "Stone mask"
+      "name": "Stone Mask"
     },
     "dropRates": {
       "baseRate": 64,
@@ -3968,7 +3982,7 @@
     },
     "rareDrop": {
       "itemId": "item-green-tea",
-      "name": "Green tea"
+      "name": "Green Tea"
     },
     "dropRates": {
       "baseRate": 64,
@@ -4001,7 +4015,7 @@
     ],
     "commonDrop": {
       "itemId": "item-fire-shield",
-      "name": "Fire shield"
+      "name": "Fire Shield"
     },
     "rareDrop": {
       "itemId": "item-marsil",
@@ -4039,7 +4053,7 @@
     },
     "rareDrop": {
       "itemId": "item-stone-sword",
-      "name": "Stone sword"
+      "name": "Stone Sword"
     },
     "dropRates": {
       "baseRate": 64,
@@ -4072,11 +4086,11 @@
     ],
     "commonDrop": {
       "itemId": "item-dark-shield",
-      "name": "Dark shield"
+      "name": "Dark Shield"
     },
     "rareDrop": {
       "itemId": "item-dark-armor",
-      "name": "Dark armor"
+      "name": "Dark Armor"
     },
     "dropRates": {
       "baseRate": 64,
@@ -4141,7 +4155,7 @@
     ],
     "commonDrop": {
       "itemId": "item-zwei-hander",
-      "name": "Zwei hander"
+      "name": "Zwei Hander"
     },
     "rareDrop": {
       "itemId": "item-heart-refresh",
@@ -4295,11 +4309,11 @@
     ],
     "commonDrop": {
       "itemId": "item-luck-potion",
-      "name": "Luck potion"
+      "name": "Luck Potion"
     },
     "rareDrop": {
       "itemId": "item-king-s-stone",
-      "name": "King's stone"
+      "name": "King's Stone"
     },
     "dropRates": {
       "baseRate": 64,
@@ -4376,7 +4390,7 @@
     ],
     "commonDrop": {
       "itemId": "item-covenant-stone",
-      "name": "Covenant stone"
+      "name": "Covenant Stone"
     },
     "rareDrop": {
       "itemId": "item-mourneblade",
@@ -4415,7 +4429,7 @@
     },
     "rareDrop": {
       "itemId": "item-opal-circlet",
-      "name": "Opal circlet"
+      "name": "Opal Circlet"
     },
     "dropRates": {
       "baseRate": 64,
@@ -4449,11 +4463,11 @@
     ],
     "commonDrop": {
       "itemId": "item-wizard-hat",
-      "name": "Wizard hat"
+      "name": "Wizard Hat"
     },
     "rareDrop": {
       "itemId": "item-manna-prism",
-      "name": "Manna prism"
+      "name": "Manna Prism"
     },
     "dropRates": {
       "baseRate": 64,
@@ -4508,7 +4522,7 @@
     ],
     "commonDrop": {
       "itemId": "item-heart-broach",
-      "name": "Heart broach"
+      "name": "Heart Broach"
     },
     "rareDrop": {
       "itemId": "item-runesword",
@@ -4598,7 +4612,8 @@
     "version": "PS1",
     "isBoss": true,
     "areas": [
-      "cave"
+      "cave",
+      "entrance"
     ],
     "commonDrop": null,
     "rareDrop": null,
@@ -4736,8 +4751,8 @@
       "name": "$100"
     },
     "rareDrop": {
-      "itemId": "item-zircon",
-      "name": "Zircon"
+      "itemId": "item-resist-stone",
+      "name": "Resist Stone"
     }
   },
   {
@@ -4947,7 +4962,7 @@
       "Fire"
     ],
     "absorb": [],
-    "description": "Giant venus fly trap that preys on humans, not flies.",
+    "description": "Giant Venus flytrap that preys on humans, not flies.",
     "commonDrop": {
       "itemId": "item-banana",
       "name": "Banana"
@@ -4977,7 +4992,7 @@
       "Holy"
     ],
     "absorb": [],
-    "description": "Leader of skeleton soldiers. Its bones broke in a duel. Rewards a Life Max Up.",
+    "description": "Leader of skeleton soldiers. Its bones broke in a duel. Drops a Life Max Up.",
     "commonDrop": null,
     "rareDrop": null
   },
@@ -5007,14 +5022,14 @@
       "Holy"
     ],
     "absorb": [],
-    "description": "The light manipulating the corpse is the true body.",
+    "description": "A desecrated soul whose hatred never fades.",
     "commonDrop": {
       "itemId": "item-potion",
       "name": "Potion"
     },
     "rareDrop": {
       "itemId": "item-manna-prism",
-      "name": "Manna prism"
+      "name": "Manna Prism"
     }
   },
   {
@@ -5050,7 +5065,7 @@
     },
     "rareDrop": {
       "itemId": "item-manna-prism",
-      "name": "Manna prism"
+      "name": "Manna Prism"
     }
   },
   {
@@ -5135,14 +5150,14 @@
       "Holy"
     ],
     "absorb": [],
-    "description": "A desecrated soul whose hatred never fades.",
+    "description": "The light manipulating the corpse is the true body.",
     "commonDrop": {
       "itemId": "item-dark-shield",
-      "name": "Dark shield"
+      "name": "Dark Shield"
     },
     "rareDrop": {
       "itemId": "item-skull-shield",
-      "name": "Skull shield"
+      "name": "Skull Shield"
     }
   },
   {
@@ -5202,7 +5217,7 @@
     "description": "Angry demon. Literally, a man who burns.",
     "commonDrop": {
       "itemId": "item-fire-mail",
-      "name": "Fire mail"
+      "name": "Fire Mail"
     },
     "rareDrop": {
       "itemId": "item-marsil",
@@ -5261,7 +5276,7 @@
       "Holy"
     ],
     "absorb": [],
-    "description": "A burning skull that rides the night winds of the wall. Optional cut Outer Wall enemy (MOD_OUTER_WALL_GHOST in SOTN Ultimate).",
+    "description": "A burning skull that rides the night winds of the wall. SotN Ultimate restores this optional enemy cut from Outer Wall.",
     "commonDrop": null,
     "rareDrop": null
   }

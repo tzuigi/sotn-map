@@ -126,6 +126,27 @@ STAGE_ID_ALIASES = {
     ('LIB', 0x37): 'enemy-ectoplasm',
     ('CAT', 0x4A): 'enemy-large-slime',
     ('CAT', 0x4C): 'enemy-slime',
+    # NO4 0x5E func_us_801C582C (src/st/no4/first_c_file.c): when the
+    # Herald Shield switch (0x5D, func_us_801C5628, same stage) sets
+    # NO4_SKELETON_APE_AND_BRIDGE, this placed entity becomes
+    # EntitySkeletonApe (params=1, barrel ape) in the bridge room.
+    ('NO4', 0x5E): 'enemy-skeleton-ape',
+    # RNO4 0x3D func_us_801D511C (src/st/rno4/e_dark_octopus.c):
+    # InitializeEntity(g_EInitDarkOctopus); the stage enum mislabels
+    # this id E_SUBWPN_IN_CONT (its shadow-clone sub-entity reuses it).
+    ('RNO4', 0x3D): 'enemy-dark-octopus',
+    # RNO4 0x40 func_us_801D5E90 (src/st/rno4/e_cave_troll.c):
+    # InitializeEntity(g_EInitCaveTroll); enum name is just E_UNK_40.
+    ('RNO4', 0x40): 'enemy-cave-troll',
+    # EntityVenusWeed in the blue stages is the Blue Venus Weed:
+    # rno3/e_blue_venus_weed.c and rno4/e_blue_venus_weed.c both
+    # #define BLUE and their g_EInitVenusWeedRoot uses
+    # ENEMY_BLUE_VENUS_WEED_ROOT; Ultimate TE3 (spawn_enums_te/
+    # te3_e_init.c) likewise. CHI's VenusWeedRoot is the green
+    # ENEMY_VENUS_WEED_ROOT and stays unmatched by these aliases.
+    ('RNO3', 0x34): 'enemy-blue-venus-weed',
+    ('RNO4', 0x43): 'enemy-blue-venus-weed',
+    ('TE3', 0x1F): 'enemy-blue-venus-weed',
 }
 
 
@@ -480,6 +501,38 @@ def main():
             if stage_alias_id and stage_alias_id in enemy_by_id:
                 enemy = enemy_by_id[stage_alias_id]
                 symbol = f'E_{enemy["name"].upper().replace(" ", "_")}'
+            elif enum_symbol == 'E_COFFIN' and (entity['params'] & 0xFF) == 0:
+                # Coffin with params&0xFF==0 spawns a Blood Skeleton when
+                # broken (decomp src/st/cat/e_coffin.c); other params are
+                # item drops. CAT stage only.
+                enemy_targets = ['enemy-blood-skeleton']
+            elif enum_symbol == 'E_BOMB_KNIGHT':
+                # One function, two enemies (src/st/e_bomb_knight.h):
+                # rock_knight_mode = params & 1 selects g_EInitRockKnight
+                # (params!=0) vs g_EInitBombKnight (params==0). RNO4
+                # places all 9 with params=1 (Rock Knights); RNZ1 all
+                # params=0 (Bomb Knights).
+                enemy_targets = [
+                    'enemy-rock-knight' if (entity['params'] & 1)
+                    else 'enemy-bomb-knight'
+                ]
+            elif enum_symbol == 'E_FLEA_ARMOR':
+                # EntityFleaArmor death (step 8, src/st/e_flea_armor.h)
+                # transforms the same entity into E_FLEA_MAN
+                # (pfnUpdate = EntityFleaMan): the mount flea under the
+                # armour. Count the room for both, merged with Flea Man's
+                # own direct placements (set-unioned per stage below).
+                enemy_targets = ['enemy-flea-armor', 'enemy-flea-man']
+            elif enum_symbol == 'E_SWORD_LORD' and stage == 'NZ1':
+                # Sword Lord death (step 6, src/st/e_sword_lord.h) spawns
+                # exactly one E_VANDAL_SWORD, guarded by #ifdef
+                # STAGE_IS_NZ1 -- Clock Tower only, never the NO1
+                # Outer Wall Sword Lord.
+                enemy_targets = ['enemy-sword-lord', 'enemy-vandal-sword']
+            elif enum_symbol == 'E_BOSS_DOOR_TRIGGER' and stage == 'NZ1':
+                # EntityBossFightManager (src/st/nz1/bossfight.c) creates
+                # E_KARASUMAN in the boss room at this trigger's cell.
+                enemy_targets = ['enemy-karasuman']
             elif enum_symbol == 'E_MEDUSA_HEAD_SPAWNER':
                 # params indexes medusaHeadSpawnerParams[] in e_medusa_head.h;
                 # yellowChance is out of 16 (0 = always Blue, 16 = always Yellow).

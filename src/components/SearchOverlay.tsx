@@ -52,13 +52,21 @@ export function SearchOverlay({
   const results = useMemo(() => runSearch(index, query), [index, query]);
 
   const groups = useMemo(() => {
+    // Groups are ordered by their best-ranked entry (results come back
+    // tier-sorted from runSearch), so name matches lead and related
+    // results follow, whichever kind they are.
     const byKind = new Map<SearchKind, SearchEntry[]>();
+    const order: SearchKind[] = [];
     for (const result of results) {
       const list = byKind.get(result.kind);
       if (list) list.push(result);
-      else byKind.set(result.kind, [result]);
+      else {
+        byKind.set(result.kind, [result]);
+        order.push(result.kind);
+      }
     }
-    return KIND_ORDER.filter((kind) => byKind.has(kind)).map((kind) => ({
+    const rest = KIND_ORDER.filter((kind) => byKind.has(kind) && !order.includes(kind));
+    return [...order, ...rest].map((kind) => ({
       kind,
       entries: byKind.get(kind) ?? [],
     }));
@@ -97,7 +105,9 @@ export function SearchOverlay({
           <Search size={20} className="search-leading" />
           <input
             ref={inputRef}
-            type="search"
+            type="text"
+            inputMode="search"
+            enterKeyHint="search"
             value={query}
             onChange={(event) => setQuery(event.target.value)}
             placeholder="Room, enemy, or item…"

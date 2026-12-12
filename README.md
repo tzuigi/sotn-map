@@ -31,7 +31,7 @@ rooms where everything lives in v1.5.
   resistances.
 - **Locate** — "Locate" on any enemy or item pinpoints its rooms and opens
   the current room/area sheet there: disc-derived spawn rooms parsed from the
-  v1.5 stage binaries (`public/data/spawns.json`, 134/165 enemies incl. 16/17
+  v1.5 stage binaries (`public/data/spawns.json`, 138/165 enemies incl. 16/17
   Saturn-only), recorded boss/summon rooms, and spawner-parent mappings (e.g.
   Mudman → the Lesser Demon boss room). Enemies with no exact room pulse their
   area perimeter instead of teleporting you across the castle.
@@ -134,7 +134,7 @@ scratch/                     data pipeline: stage-BIN parsing, sprite fetching, 
 
 - 2,000 room cells on one canvas with viewport culling and DPR-aware backing
   stores; O(1) grid hit-testing; the render loop idles when nothing changes.
-- Initial JS entry ≈133 KB gzip; codex views are lazy-loaded chunks. Game data
+- Initial JS entry ≈136 KB gzip; codex views are lazy-loaded chunks. Game data
   is served from `dist/data/*.json`, never bundled into JS.
 
 ## Data model
@@ -149,6 +149,125 @@ room_id ↔ enemy_id ↔ item_id
   enemies via the `sotn-decomp` entity enums and the Ultimate mod's own
   stage entity tables (`scratch/build_spawns.py`); `public/data/spawns.json`
   is the generated output.
+
+## Recent changes — December 2026 audit consolidation
+
+Everything below was verified against the Ultimate v1.5 disc binaries
+(`scratch/disc_st/`, parsed by `scratch/build_spawns.py`), the
+`sotn-decomp`/Ultimate-mod source, and at least two independent guides
+(GamerCorner, StrategyWiki, Castlevania Wiki, Zach Keene's FAQ) — guide
+text alone was never treated as ground truth.
+
+### Data correctness (11-category disc/decomp audit)
+
+- Pickups 611 → 678, mirrored exactly between `items.json` and
+  `rooms.json`: $100/$250 wrong-room fixes, $400 verified perfect, the
+  only $1,000/$2,000 candle rooms relabelled from $1/$2, and the 36 true
+  $1 coin candles now listed. Missing placements added (Pork Bun, Red
+  Bean Bun, Green Tea layout, Galamoth's Life Max Up, second Heart Max
+  Up at I-40-40, alternate Heart placement at N-9-43) — vessel totals
+  now match the disc exactly: **Life 48 / Heart 33**.
+- Wrong-room clusters fixed in both files: Olrox urns
+  (Broadsword/Cheese/Onyx → N-32-22), Cross Shuriken/Karma Coin urn
+  cells, Resist scrolls, Hammer, Shiitake, Manna Prism, Shield Potion,
+  Resist Stone; holder rooms corrected from disc type-2 holders —
+  Cursed Prison tower corners (Karma Coin/Astral Dagger/Smelly Rice) and
+  Soul Prison tower (Library Card/Delicious Meal). Shop prices filled
+  in (Castle Map, Magic Scrolls 1–5, Jewel of Open); Smelly Rice note
+  corrected (poison damage, not healing).
+- Bosses: Entrance Slogra & Gaibon retreat fight added; Scylla entry
+  gains its wyrm; spurious Reverse Colosseum boss removed and
+  `enemy-werewolf-green` is no longer a boss. Drops/rates fixed
+  (Gargoyle Lv.25 rare = Resist Stone, Bone Ark 16/4, Spectral Swords
+  rates, swapped Wight/Will O' Wisp descriptions).
+- Spawns: Corpseweed rooms filtered to params=1 (Thornweed-form)
+  placements (22 rooms); TE-area `specificEnemies` regenerated from
+  disc placements (290 → 100 refs; spawner-only Skeleton Beast removed).
+  Coverage: 138/165 enemies, incl. Maria Renard.
+- All 131 sentence-case item names retitled to the romhack's Title Case
+  display spelling (derived from the disc item tables), with disc
+  spellings honoured where they differ (`Godspeed Shoes` one word,
+  `Cat-Eye Circlet` expanded from the disc abbreviation, `Str. Potion`
+  expanded to `Strength Potion`). Subweapon stats/Item Crash costs and
+  the Maria Doll crash input verified/corrected.
+
+### Guides, methods and hints (10 + 10 + 10 area batches)
+
+- 64 area-description corrections: factual fixes (Cursed Prison
+  stone-block gate, Hell Garden's unguarded Alucard Spear, Soul Prison
+  tower-holder enemy counts, Succubus via the purple save point,
+  Faerie Scroll in its upper-floor alcove, Dark Blade in the adjoining
+  room, Talwar/Dragon Helm locations) plus phrasing cleanup.
+- 200 how-to-find corrections, mirrored in both data files: methods
+  verified per pickup with ≥2 sources; where two methods work the text
+  says both (e.g. "double jump up to it, or use Form of Bat to fly up
+  to it"); redundant "(Item name)" parentheticals and filler tails
+  ("to get what is hidden behind it") removed throughout.
+- All 116 previously-empty hints now give the item's actual in-room
+  position (pedestal, ledge, floor end, raised platform…) from disc
+  entity positions + guides. **Zero empty hints remain.**
+- Clock Tower gear pins now state the exact strike counts from the
+  decomp (`e_gear_puzzle.c` targets): Gear 1 = 2, Gear 2 = 8,
+  Gear 3 = 3, Gear 4 = 14.
+- Form references standardized everywhere (descriptions, hints,
+  secrets, notes, spells) to "Use Form of Bat / Form of Mist / Form of
+  Wolf". No internal room codes, flag names (`NO4_OPEN`, `params-0`),
+  or gear-code jargon remains in player-facing prose; the Entrance
+  Death pin was removed (equipment loss is intended progression —
+  Death Skip glitches are explained in the Entrance description).
+
+### Map, search and UI
+
+- Selected-area colouring now covers the whole corridor chain touching
+  the area (fill, not just border), and area perimeters no longer paint
+  over door dashes at connection doorways. Castle plates render
+  borderless on the black background (no plate outline), and in
+  installed-PWA mode the canvas top axis sits at inset+0 (on the
+  safe-area boundary just below the Dynamic Island: 54pt
+  status-bar frame, 59–62pt top safe area, island bottom ≈48pt)
+  with the TopBar dropped below the axis labels so no tick number hides
+  under the search/hamburger row. A fixed, visually empty black
+  top-edge strip gives iOS WebKit a solid status-bar colour to
+  sample, suppressing the standalone progressive blur over the
+  axis without moving the TopBar.
+- Areas codex: the Done button now fills/clears the area's rooms (the
+  separate Fill/Clear button and checklist state are gone), the locate
+  pin sits beside the area name, the default sort groups by castle in
+  first-playthrough order (Saturn areas sit with their castle peers),
+  Castle/Version pills stack cleanly, and the Saturn name tint was
+  removed (the pill already signals it). Progress & Settings counts
+  fully-visited areas.
+- Locate highlights **all** spawn rooms (12-cap removed, exact-count
+  toast) and focuses the current castle first, then the enemy's own
+  area order (Blood Skeleton from the codex now focuses Alchemy
+  Laboratory). Dropped-by column shows enemy sprites; Summon Vines'
+  sprite background is transparent.
+- In-prose game names render gold with canonical spelling (`GoldText`:
+  items, spells, enemies, Forms), with verb/context exclusions so
+  ordinary words stay plain ("Cross from…", "Clock Tower", "Death
+  Skip"). Boss names are spaced (`Slogra & Gaibon`).
+- Global search ranks by relevance for every query: exact/start/word
+  name matches first, then directly-related results (enemies dropping
+  a matched item, rooms/areas containing it), then mentions; groups
+  are ordered by their best match instead of Rooms-first.
+- Connection (area-name) buttons in the details pane use the UI sans
+  font instead of the mono coordinate font.
+
+### iOS / WebKit hardening
+
+- Inputs no longer trigger iOS focus auto-zoom: on coarse pointers all
+  fields compute to ≥16px, with `font-size-adjust` preserving each
+  field's original visual size (16px search/help 13–14px glyphs,
+  11px selects/textarea glyphs). Viewport pinch zoom is untouched.
+- `text-size-adjust: 100%` (no rotation text inflation),
+  `color-scheme: dark`, global tap-highlight off, long-press
+  callout/selection suppressed on app chrome (kept inside fields),
+  `touch-action: manipulation` on controls, search keyboard hints on
+  codex inputs, true-black `theme-color`, and a valid `robots.txt`.
+- Lighthouse on the local preview build (Moto G emulation): see the
+  commit message / run output — Performance, Accessibility,
+  Best Practices and SEO all score in the high 90s–100 (run variance
+  on Performance), CLS 0.
 
 ## Credits & licences
 

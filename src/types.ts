@@ -35,7 +35,6 @@ export interface AreaData {
   hasWarp: boolean;
   connections: string[];
   description: string;
-  notes: string;
   enemyIds: string[];
   interactions?: AreaInteraction[];
 }

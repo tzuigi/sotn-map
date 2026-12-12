@@ -34,7 +34,7 @@
   },
   {
     "id": "item-short-sword",
-    "name": "Short sword",
+    "name": "Short Sword",
     "category": "Weapon",
     "subType": "S.sword",
     "price": "",
@@ -67,7 +67,7 @@
   },
   {
     "id": "item-holbein-dagger",
-    "name": "Holbein dagger",
+    "name": "Holbein Dagger",
     "category": "Weapon",
     "subType": "S.sword",
     "price": "",
@@ -128,7 +128,7 @@
     "speed": "Normal",
     "range": "2.6",
     "specials": "↓↘→ + attack",
-    "notes": "The command unleashes a flurry of strikes (ATT 40). Built to work well on werebeast-type foes.",
+    "notes": "The command unleashes a flurry of strikes (ATT 40). Effective against werebeasts.",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -161,7 +161,7 @@
         "y": 36,
         "areaId": "reverse-outer-wall",
         "areaName": "Reverse Outer Wall",
-        "howToFind": "Use mist to pass through grate"
+        "howToFind": "Use Form of Mist to pass through the grate"
       }
     ],
     "droppedBy": [
@@ -174,7 +174,7 @@
   },
   {
     "id": "item-combat-knife",
-    "name": "Combat knife",
+    "name": "Combat Knife",
     "category": "Weapon",
     "subType": "S.sword",
     "price": "",
@@ -194,7 +194,7 @@
         "y": 48,
         "areaId": "abandoned-mine",
         "areaName": "Abandoned Mine",
-        "howToFind": ""
+        "howToFind": "Raised ledge at left"
       }
     ],
     "droppedBy": [
@@ -207,7 +207,7 @@
   },
   {
     "id": "item-stone-sword",
-    "name": "Stone sword",
+    "name": "Stone Sword",
     "category": "Weapon",
     "subType": "S.sword",
     "price": "",
@@ -230,7 +230,7 @@
   },
   {
     "id": "item-jewel-sword",
-    "name": "Jewel sword",
+    "name": "Jewel Sword",
     "category": "Weapon",
     "subType": "S.sword",
     "price": "",
@@ -250,7 +250,7 @@
         "y": 41,
         "areaId": "entrance",
         "areaName": "Entrance",
-        "howToFind": "Through the rock passage (Jewel sword) — pass through the rock right-to-left in Wolf form, then back left-to-right as a Bat."
+        "howToFind": "Through the rock passage — use Form of Wolf one way and Form of Bat on the way back"
       }
     ],
     "droppedBy": [
@@ -283,7 +283,7 @@
         "y": 23,
         "areaId": "outer-wall",
         "areaName": "Outer Wall",
-        "howToFind": ""
+        "howToFind": "On the floor in the center, east of Doppleganger10"
       }
     ],
     "droppedBy": []
@@ -310,7 +310,7 @@
         "y": 39,
         "areaId": "underground-caverns",
         "areaName": "Underground Caverns",
-        "howToFind": "In water, defeat Scylla to obtain safely"
+        "howToFind": "In water — defeat Scylla first to collect it safely"
       }
     ],
     "droppedBy": [
@@ -343,7 +343,7 @@
         "y": 10,
         "areaId": "royal-chapel",
         "areaName": "Royal Chapel",
-        "howToFind": ""
+        "howToFind": "At top of third bell tower"
       }
     ],
     "droppedBy": [
@@ -414,7 +414,7 @@
         "y": 8,
         "areaId": "castle-keep",
         "areaName": "Castle Keep",
-        "howToFind": ""
+        "howToFind": "Center-right on raised platform"
       }
     ],
     "droppedBy": []
@@ -435,9 +435,9 @@
     "version": "PS1",
     "locations": [
       {
-        "roomId": "N-29-22",
+        "roomId": "N-32-22",
         "castle": "normal",
-        "x": 29,
+        "x": 32,
         "y": 22,
         "areaId": "olroxs-quarters",
         "areaName": "Olrox's Quarters",
@@ -479,7 +479,7 @@
         "y": 13,
         "areaId": "clock-tower",
         "areaName": "Clock Tower",
-        "howToFind": "On pedestal, fly to reach"
+        "howToFind": "On a pedestal — use Form of Bat to fly up to it"
       }
     ],
     "droppedBy": [
@@ -492,7 +492,7 @@
   },
   {
     "id": "item-damascus-sword",
-    "name": "Damascus sword",
+    "name": "Damascus Sword",
     "category": "Weapon",
     "subType": "Sword",
     "price": "$4,000",
@@ -538,7 +538,7 @@
   },
   {
     "id": "item-bastard-sword",
-    "name": "Bastard sword",
+    "name": "Bastard Sword",
     "category": "Weapon",
     "subType": "Sword",
     "price": "",
@@ -596,7 +596,7 @@
         "y": 52,
         "areaId": "anti-chapel",
         "areaName": "Anti-Chapel",
-        "howToFind": ""
+        "howToFind": "Bottom of tower, center"
       }
     ],
     "droppedBy": []
@@ -623,7 +623,7 @@
         "y": 41,
         "areaId": "death-wings-lair",
         "areaName": "Death Wing's Lair",
-        "howToFind": "In vase"
+        "howToFind": "In vase in a hidden room behind a breakable wall"
       }
     ],
     "droppedBy": []
@@ -640,7 +640,7 @@
     "speed": "Normal",
     "range": "3.5",
     "specials": "↓↘→ + attack",
-    "notes": "Damage is doubled while Alucard is in Dark Metamorphosis form. The command strike carries a Dark Metamorphosis-style effect (ATT 40; it does not count toward that spell's healing bonus).",
+    "notes": "Damage is doubled while Dark Metamorphosis is active. The command strike carries a Dark Metamorphosis-style effect (ATT 40; it does not count toward that spell's healing bonus).",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -673,7 +673,7 @@
         "y": 50,
         "areaId": "catacombs",
         "areaName": "Catacombs",
-        "howToFind": ""
+        "howToFind": "In top-right nook"
       }
     ],
     "droppedBy": []
@@ -740,7 +740,7 @@
         "y": 50,
         "areaId": "catacombs",
         "areaName": "Catacombs",
-        "howToFind": "Break the left wall of the previous room to open the way into this hidden room (Icebrand)."
+        "howToFind": "Break the left wall of the previous room"
       }
     ],
     "droppedBy": [
@@ -753,7 +753,7 @@
   },
   {
     "id": "item-holy-sword",
-    "name": "Holy sword",
+    "name": "Holy Sword",
     "category": "Weapon",
     "subType": "Sword",
     "price": "",
@@ -840,7 +840,7 @@
         "y": 39,
         "areaId": "reverse-colosseum",
         "areaName": "Reverse Colosseum",
-        "howToFind": ""
+        "howToFind": "On floor right of center in upper-right dead-end room"
       }
     ],
     "droppedBy": []
@@ -918,7 +918,7 @@
         "y": 25,
         "areaId": "reverse-caverns",
         "areaName": "Reverse Caverns",
-        "howToFind": ""
+        "howToFind": "On floor at center of small right-hand room"
       }
     ],
     "droppedBy": []
@@ -971,7 +971,7 @@
   },
   {
     "id": "item-alucard-sword",
-    "name": "Alucard sword",
+    "name": "Alucard Sword",
     "category": "Weapon",
     "subType": "Sword",
     "price": "",
@@ -981,7 +981,7 @@
     "speed": "Fast",
     "range": "3.5",
     "specials": "↓↘→ + attack",
-    "notes": "The command blinks Alucard forward for two cuts, then returns him to place (ATT 50, 5 MP).",
+    "notes": "The command blinks Alucard forward for two cuts, then returns him to his starting position (ATT 50, 5 MP).",
     "version": "PS1",
     "locations": [
       {
@@ -991,14 +991,14 @@
         "y": 19,
         "areaId": "cave",
         "areaName": "Cave",
-        "howToFind": ""
+        "howToFind": "Floating near the right end"
       }
     ],
     "droppedBy": []
   },
   {
     "id": "item-alucart-sword",
-    "name": "Alucart sword",
+    "name": "Alucart Sword",
     "category": "Weapon",
     "subType": "Sword",
     "price": "",
@@ -1008,7 +1008,7 @@
     "speed": "Fast",
     "range": "3.5",
     "specials": "",
-    "notes": "Worn together with the matching Alucart mail and shield, Luck rises by 30.",
+    "notes": "Equip it with Alucart Mail and Alucart Shield to raise Luck by 30.",
     "version": "PS1",
     "locations": [
       {
@@ -1018,14 +1018,14 @@
         "y": 25,
         "areaId": "marble-gallery",
         "areaName": "Marble Gallery",
-        "howToFind": "High room above the clock (Alucart sword) — use the Clock sub-weapon to stop time, then double-jump up here."
+        "howToFind": "High room above the clock — use the Clock sub-weapon to stop time, then double jump up here"
       }
     ],
     "droppedBy": []
   },
   {
     "id": "item-vorpal-blade",
-    "name": "Vorpal blade",
+    "name": "Vorpal Blade",
     "category": "Weapon",
     "subType": "Sword",
     "price": "",
@@ -1058,7 +1058,7 @@
     "speed": "Very Fast",
     "range": "5.0",
     "specials": "",
-    "notes": "A single swing can connect four hits.",
+    "notes": "A single swing can hit four times.",
     "version": "PS1",
     "locations": [],
     "droppedBy": [
@@ -1091,7 +1091,7 @@
         "y": 45,
         "areaId": "forbidden-library",
         "areaName": "Forbidden Library",
-        "howToFind": "Push bookshelf in previous room to reach"
+        "howToFind": "Push the bookshelf in the previous room to reach it"
       }
     ],
     "droppedBy": []
@@ -1135,7 +1135,7 @@
         "y": 11,
         "areaId": "castle-keep",
         "areaName": "Castle Keep",
-        "howToFind": ""
+        "howToFind": "Far right on raised platform"
       }
     ],
     "droppedBy": []
@@ -1165,7 +1165,7 @@
   },
   {
     "id": "item-heaven-sword",
-    "name": "Heaven sword",
+    "name": "Heaven Sword",
     "category": "Weapon",
     "subType": "Throw 1",
     "price": "",
@@ -1211,7 +1211,7 @@
   },
   {
     "id": "item-knuckle-duster",
-    "name": "Knuckle duster",
+    "name": "Knuckle Duster",
     "category": "Weapon",
     "subType": "Fist",
     "price": "",
@@ -1244,7 +1244,7 @@
   },
   {
     "id": "item-blue-knuckles",
-    "name": "Blue knuckles",
+    "name": "Blue Knuckles",
     "category": "Weapon",
     "subType": "Fist",
     "price": "",
@@ -1267,7 +1267,7 @@
   },
   {
     "id": "item-jewel-knuckles",
-    "name": "Jewel knuckles",
+    "name": "Jewel Knuckles",
     "category": "Weapon",
     "subType": "Fist",
     "price": "",
@@ -1287,7 +1287,7 @@
         "y": 27,
         "areaId": "outer-wall",
         "areaName": "Outer Wall",
-        "howToFind": "Use mist to pass through grate"
+        "howToFind": "Below the room with Pot Roast behind the wall — drop through the floor after breaking the left wall past the Armor Lord, or use Form of Mist to pass through the grate"
       }
     ],
     "droppedBy": [
@@ -1383,7 +1383,7 @@
         "y": 21,
         "areaId": "royal-chapel",
         "areaName": "Royal Chapel",
-        "howToFind": "In vase at top of area, double jump to reach"
+        "howToFind": "In vase at top of area — double jump up to it, or use Form of Bat to fly up to it"
       }
     ],
     "droppedBy": [
@@ -1396,7 +1396,7 @@
   },
   {
     "id": "item-shield-rod",
-    "name": "Shield rod",
+    "name": "Shield Rod",
     "category": "Weapon",
     "subType": "Club",
     "price": "",
@@ -1416,14 +1416,14 @@
         "y": 24,
         "areaId": "colosseum",
         "areaName": "Colosseum",
-        "howToFind": ""
+        "howToFind": "On the floor at the far left end"
       }
     ],
     "droppedBy": []
   },
   {
     "id": "item-holy-rod",
-    "name": "Holy rod",
+    "name": "Holy Rod",
     "category": "Weapon",
     "subType": "Club",
     "price": "",
@@ -1443,14 +1443,14 @@
         "y": 18,
         "areaId": "long-library",
         "areaName": "Long Library",
-        "howToFind": "Push bookshelf in previous room to reach"
+        "howToFind": "Push bookshelf in previous room to reach it"
       }
     ],
     "droppedBy": []
   },
   {
     "id": "item-star-flail",
-    "name": "Star flail",
+    "name": "Star Flail",
     "category": "Weapon",
     "subType": "Club",
     "price": "",
@@ -1477,7 +1477,7 @@
   },
   {
     "id": "item-moon-rod",
-    "name": "Moon rod",
+    "name": "Moon Rod",
     "category": "Weapon",
     "subType": "Club",
     "price": "",
@@ -1497,7 +1497,7 @@
         "y": 52,
         "areaId": "reverse-clock-tower",
         "areaName": "Reverse Clock Tower",
-        "howToFind": "Breakable upper-right wall (Moon rod) — destroy the upper right wall of the large room to reveal what is hidden behind it."
+        "howToFind": "Destroy the upper right wall of the large room"
       }
     ],
     "droppedBy": []
@@ -1706,7 +1706,7 @@
         "y": 52,
         "areaId": "reverse-keep",
         "areaName": "Reverse Keep",
-        "howToFind": "Under the right platform (Sword of Dawn) — break the wall beneath the right-hand platform; the item is hidden there in the same room."
+        "howToFind": "Break the wall under the right platform"
       }
     ],
     "droppedBy": []
@@ -1756,7 +1756,7 @@
         "y": 27,
         "areaId": "necromancy-laboratory",
         "areaName": "Necromancy Laboratory",
-        "howToFind": "On a table on the ceiling (Katana) — break the ceiling of the previous room and climb/fly up to the table."
+        "howToFind": "Break the ceiling of the previous room to reach the table on the ceiling"
       }
     ],
     "droppedBy": [
@@ -1769,7 +1769,7 @@
   },
   {
     "id": "item-zwei-hander",
-    "name": "Zwei hander",
+    "name": "Zwei Hander",
     "category": "Weapon",
     "subType": "Two-Hand",
     "price": "",
@@ -1825,7 +1825,7 @@
   },
   {
     "id": "item-obsidian-sword",
-    "name": "Obsidian sword",
+    "name": "Obsidian Sword",
     "category": "Weapon",
     "subType": "Two-Hand",
     "price": "",
@@ -1848,7 +1848,7 @@
   },
   {
     "id": "item-osafune-katana",
-    "name": "Osafune katana",
+    "name": "Osafune Katana",
     "category": "Weapon",
     "subType": "Two-Hand",
     "price": "",
@@ -1858,7 +1858,7 @@
     "speed": "Normal",
     "range": "3.5",
     "specials": "Both",
-    "notes": "Its commands are a teleport slash (ATT 130) and repeated midair-capable hits (ATT 100).",
+    "notes": "Its commands are a teleport slash (ATT 130) and a series of strikes usable in midair (ATT 100).",
     "version": "PS1",
     "locations": [
       {
@@ -1868,7 +1868,7 @@
         "y": 21,
         "areaId": "reverse-caverns",
         "areaName": "Reverse Caverns",
-        "howToFind": "Hidden on the floor behind a decoration (Osafune katana) — attack the decoration/floor here to reveal it."
+        "howToFind": "Hidden on the floor behind a decoration — attack the decoration/floor here"
       }
     ],
     "droppedBy": []
@@ -2011,7 +2011,7 @@
         "y": 14,
         "areaId": "clock-tower",
         "areaName": "Clock Tower",
-        "howToFind": "On a high ledge (Pentagram) — reach it in Wolf form, or fly/jump up to it."
+        "howToFind": "On a high ledge — double jump up to it, or use Form of Bat to fly up to it"
       },
       {
         "roomId": "N-25-37",
@@ -2068,7 +2068,7 @@
         "y": 26,
         "areaId": "reverse-caverns",
         "areaName": "Reverse Caverns",
-        "howToFind": "In flowing water"
+        "howToFind": "In flowing water — jump in from the right, or use Form of Wolf to swim against the current"
       }
     ],
     "droppedBy": [
@@ -2101,7 +2101,7 @@
         "y": 41,
         "areaId": "abandoned-mine",
         "areaName": "Abandoned Mine",
-        "howToFind": "Break the left wall of the previous room to open the way into this hidden room (Power of Sire)."
+        "howToFind": "Break the left wall of the previous room"
       },
       {
         "roomId": "I-27-22",
@@ -2110,7 +2110,7 @@
         "y": 22,
         "areaId": "cave",
         "areaName": "Cave",
-        "howToFind": "Break the top-right wall of the previous room to enter this hidden room (Power of Sire)."
+        "howToFind": "Break the top-right wall of the previous room to enter this hidden room"
       },
       {
         "roomId": "I-32-15",
@@ -2119,7 +2119,7 @@
         "y": 15,
         "areaId": "cave",
         "areaName": "Cave",
-        "howToFind": ""
+        "howToFind": "On the floor center-right, right of the Green Tea"
       }
     ],
     "droppedBy": []
@@ -2146,12 +2146,12 @@
         "y": 48,
         "areaId": "abandoned-mine",
         "areaName": "Abandoned Mine",
-        "howToFind": ""
+        "howToFind": "Raised ledge center-left"
       },
       {
-        "roomId": "N-49-50",
+        "roomId": "N-48-50",
         "castle": "normal",
-        "x": 49,
+        "x": 48,
         "y": 50,
         "areaId": "catacombs",
         "areaName": "Catacombs",
@@ -2164,25 +2164,25 @@
         "y": 49,
         "areaId": "reverse-clock-tower",
         "areaName": "Reverse Clock Tower",
-        "howToFind": ""
+        "howToFind": "Above the bridges"
       },
       {
-        "roomId": "I-14-13",
+        "roomId": "I-15-13",
         "castle": "inverted",
-        "x": 14,
+        "x": 15,
         "y": 13,
         "areaId": "floating-catacombs",
         "areaName": "Floating Catacombs",
         "howToFind": "In vase"
       },
       {
-        "roomId": "N-29-36",
+        "roomId": "N-35-35",
         "castle": "normal",
-        "x": 29,
-        "y": 36,
+        "x": 35,
+        "y": 35,
         "areaId": "cursed-prison",
         "areaName": "Cursed Prison",
-        "howToFind": "In Cursed Prison corridor item holder."
+        "howToFind": "In an item holder in the Cursed Prison tower"
       }
     ],
     "droppedBy": [
@@ -2200,7 +2200,7 @@
   },
   {
     "id": "item-monster-vial-1",
-    "name": "Monster vial 1",
+    "name": "Monster Vial 1",
     "category": "Weapon",
     "subType": "Throw 2",
     "price": "",
@@ -2228,7 +2228,7 @@
   },
   {
     "id": "item-monster-vial-2",
-    "name": "Monster vial 2",
+    "name": "Monster Vial 2",
     "category": "Weapon",
     "subType": "Throw 2",
     "price": "",
@@ -2251,7 +2251,7 @@
   },
   {
     "id": "item-monster-vial-3",
-    "name": "Monster vial 3",
+    "name": "Monster Vial 3",
     "category": "Weapon",
     "subType": "Throw 2",
     "price": "",
@@ -2328,7 +2328,7 @@
         "y": 14,
         "areaId": "clock-tower",
         "areaName": "Clock Tower",
-        "howToFind": "On a high ledge (Magic Missile) — reach it in Wolf form, or fly/jump up to it."
+        "howToFind": "On a high ledge — double jump up to it, or use Form of Bat to fly up to it"
       },
       {
         "roomId": "N-4-26",
@@ -2337,7 +2337,7 @@
         "y": 26,
         "areaId": "royal-chapel",
         "areaName": "Royal Chapel",
-        "howToFind": "In vase, double jump to reach"
+        "howToFind": "In vase — double jump up to it, or use Form of Bat to fly up to it"
       },
       {
         "roomId": "I-7-49",
@@ -2346,7 +2346,7 @@
         "y": 49,
         "areaId": "reverse-clock-tower",
         "areaName": "Reverse Clock Tower",
-        "howToFind": ""
+        "howToFind": "Above the bridges"
       },
       {
         "roomId": "I-35-13",
@@ -2355,7 +2355,7 @@
         "y": 13,
         "areaId": "floating-catacombs",
         "areaName": "Floating Catacombs",
-        "howToFind": ""
+        "howToFind": "Floating at the right end, just before the secret wall"
       },
       {
         "roomId": "I-36-52",
@@ -2455,7 +2455,7 @@
         "y": 23,
         "areaId": "royal-chapel",
         "areaName": "Royal Chapel",
-        "howToFind": "In vase, double jump to reach"
+        "howToFind": "In vase — double jump up to it, or use Form of Bat to fly up to it"
       },
       {
         "roomId": "I-57-39",
@@ -2477,7 +2477,7 @@
   },
   {
     "id": "item-fire-boomerang",
-    "name": "Fire boomerang",
+    "name": "Fire Boomerang",
     "category": "Weapon",
     "subType": "Throw 2",
     "price": "$1,000",
@@ -2497,7 +2497,7 @@
         "y": 25,
         "areaId": "reverse-entrance",
         "areaName": "Reverse Entrance",
-        "howToFind": ""
+        "howToFind": "Right side near bottom of the small bottom-right side room, below the right-hand wall candle"
       },
       {
         "roomId": "I-54-42",
@@ -2519,7 +2519,7 @@
   },
   {
     "id": "item-bwaka-knife",
-    "name": "Bwaka knife",
+    "name": "Bwaka Knife",
     "category": "Weapon",
     "subType": "Throw 2",
     "price": "$400",
@@ -2529,7 +2529,7 @@
     "speed": "Fast",
     "range": "",
     "specials": "",
-    "notes": "Travels forward while spiralling outward.",
+    "notes": "Travels forward while spiraling outward.",
     "version": "PS1",
     "locations": [
       {
@@ -2539,7 +2539,7 @@
         "y": 10,
         "areaId": "clock-tower",
         "areaName": "Clock Tower",
-        "howToFind": "Breakable pillar under the stairs (Bwaka knife) — break the left side of the pillar beneath the stairs; the item is hidden in/behind the pillar, not in a new room."
+        "howToFind": "Break the left side of the pillar beneath the stairs"
       },
       {
         "roomId": "I-21-53",
@@ -2548,7 +2548,7 @@
         "y": 53,
         "areaId": "reverse-clock-tower",
         "areaName": "Reverse Clock Tower",
-        "howToFind": "Stair pillar (Bwaka knife) — destroy the right side of the pillar holding up the stairs; the item is hidden in/behind the pillar, not in a new room."
+        "howToFind": "Break the right side of the pillar under the stairs"
       },
       {
         "roomId": "I-36-53",
@@ -2557,7 +2557,7 @@
         "y": 53,
         "areaId": "anti-chapel",
         "areaName": "Anti-Chapel",
-        "howToFind": ""
+        "howToFind": "Bottom of tower, center"
       }
     ],
     "droppedBy": []
@@ -2584,7 +2584,7 @@
         "y": 25,
         "areaId": "royal-chapel",
         "areaName": "Royal Chapel",
-        "howToFind": "In vase, double jump to reach"
+        "howToFind": "In vase — double jump up to it, or use Form of Bat to fly up to it"
       },
       {
         "roomId": "N-41-10",
@@ -2593,7 +2593,7 @@
         "y": 10,
         "areaId": "clock-tower",
         "areaName": "Clock Tower",
-        "howToFind": "Breakable leftmost ledge wall (Shuriken) — break the left side of the leftmost overhanging ledge wall to get what is hidden behind it."
+        "howToFind": "Break the left side of the leftmost overhanging ledge wall"
       },
       {
         "roomId": "I-22-53",
@@ -2602,7 +2602,7 @@
         "y": 53,
         "areaId": "reverse-clock-tower",
         "areaName": "Reverse Clock Tower",
-        "howToFind": "Under the rightmost ledge (Shuriken) — destroy the right side of the wall under the rightmost ledge to reveal it."
+        "howToFind": "Destroy the right side of the wall under the rightmost ledge"
       },
       {
         "roomId": "I-59-37",
@@ -2620,7 +2620,7 @@
         "y": 47,
         "areaId": "death-wings-lair",
         "areaName": "Death Wing's Lair",
-        "howToFind": ""
+        "howToFind": "High upper-left midway along long corridor"
       }
     ],
     "droppedBy": [
@@ -2638,7 +2638,7 @@
   },
   {
     "id": "item-cross-shuriken",
-    "name": "Cross shuriken",
+    "name": "Cross Shuriken",
     "category": "Weapon",
     "subType": "Throw 2",
     "price": "$5,000",
@@ -2652,9 +2652,9 @@
     "version": "PS1",
     "locations": [
       {
-        "roomId": "N-49-50",
+        "roomId": "N-48-50",
         "castle": "normal",
-        "x": 49,
+        "x": 48,
         "y": 50,
         "areaId": "catacombs",
         "areaName": "Catacombs",
@@ -2671,7 +2671,7 @@
   },
   {
     "id": "item-buffalo-star",
-    "name": "Buffalo star",
+    "name": "Buffalo Star",
     "category": "Weapon",
     "subType": "Throw 2",
     "price": "$8,000",
@@ -2691,7 +2691,7 @@
         "y": 13,
         "areaId": "floating-catacombs",
         "areaName": "Floating Catacombs",
-        "howToFind": "Breakable top-right wall (Buffalo star) — break the upper right wall to reveal what is hidden behind it."
+        "howToFind": "Break the upper right wall"
       },
       {
         "roomId": "I-44-39",
@@ -2700,7 +2700,7 @@
         "y": 39,
         "areaId": "reverse-colosseum",
         "areaName": "Reverse Colosseum",
-        "howToFind": ""
+        "howToFind": "On floor at center of upper-left dead-end room"
       }
     ],
     "droppedBy": [
@@ -2713,7 +2713,7 @@
   },
   {
     "id": "item-flame-star",
-    "name": "Flame star",
+    "name": "Flame Star",
     "category": "Weapon",
     "subType": "Throw 2",
     "price": "$15,000",
@@ -2736,7 +2736,7 @@
   },
   {
     "id": "item-iron-ball",
-    "name": "Iron ball",
+    "name": "Iron Ball",
     "category": "Weapon",
     "subType": "Throw 2",
     "price": "",
@@ -2756,7 +2756,7 @@
         "y": 16,
         "areaId": "olroxs-quarters",
         "areaName": "Olrox's Quarters",
-        "howToFind": ""
+        "howToFind": "On way left toward Olrox, before narrow gap"
       },
       {
         "roomId": "I-32-54",
@@ -2765,7 +2765,7 @@
         "y": 54,
         "areaId": "reverse-keep",
         "areaName": "Reverse Keep",
-        "howToFind": "Breakable alcove wall (Iron ball) — break the right wall of the alcove to reveal what is hidden behind it."
+        "howToFind": "Break the right wall of the alcove"
       },
       {
         "roomId": "I-19-37",
@@ -2774,7 +2774,7 @@
         "y": 37,
         "areaId": "black-marble-gallery",
         "areaName": "Black Marble Gallery",
-        "howToFind": ""
+        "howToFind": "Fly up through the hole in the ceiling, right of center"
       }
     ],
     "droppedBy": [
@@ -2807,7 +2807,7 @@
         "y": 24,
         "areaId": "royal-chapel",
         "areaName": "Royal Chapel",
-        "howToFind": "In vase, double jump to reach"
+        "howToFind": "In vase — double jump up to it, or use Form of Bat to fly up to it"
       },
       {
         "roomId": "N-43-10",
@@ -2816,7 +2816,7 @@
         "y": 10,
         "areaId": "clock-tower",
         "areaName": "Clock Tower",
-        "howToFind": "Breakable rightmost ledge wall (TNT) — break the left side of the rightmost overhanging ledge wall to reach what is hidden behind it."
+        "howToFind": "Break the left side of the rightmost overhanging ledge wall"
       },
       {
         "roomId": "I-20-53",
@@ -2825,7 +2825,7 @@
         "y": 53,
         "areaId": "reverse-clock-tower",
         "areaName": "Reverse Clock Tower",
-        "howToFind": "Under the leftmost ledge (TNT) — destroy the right side of the wall under the leftmost ledge to reveal it."
+        "howToFind": "Destroy the right side of the wall under the leftmost ledge"
       },
       {
         "roomId": "I-58-38",
@@ -2875,7 +2875,7 @@
   },
   {
     "id": "item-leather-shield",
-    "name": "Leather shield",
+    "name": "Leather Shield",
     "category": "Armor",
     "subType": "Shield",
     "price": "$400",
@@ -2886,7 +2886,7 @@
     "int": null,
     "lck": null,
     "element": "",
-    "notes": "Pairing it with the Shield Rod grants a Defence-up effect (DEF +20) for 10 MP.",
+    "notes": "Pairing it with the Shield Rod grants a Defense-up effect (DEF +20) for 10 MP.",
     "version": "PS1",
     "locations": [
       {
@@ -2914,7 +2914,7 @@
   },
   {
     "id": "item-iron-shield",
-    "name": "Iron shield",
+    "name": "Iron Shield",
     "category": "Armor",
     "subType": "Shield",
     "price": "$3,980",
@@ -2938,7 +2938,7 @@
   },
   {
     "id": "item-knight-shield",
-    "name": "Knight shield",
+    "name": "Knight Shield",
     "category": "Armor",
     "subType": "Shield",
     "price": "",
@@ -2949,7 +2949,7 @@
     "int": null,
     "lck": null,
     "element": "",
-    "notes": "With the Shield Rod: Offence-up, ATT +20 (10 MP).",
+    "notes": "With the Shield Rod: Offense-up, ATT +20 (10 MP).",
     "version": "PS1",
     "locations": [
       {
@@ -2972,7 +2972,7 @@
   },
   {
     "id": "item-axelord-shield",
-    "name": "AxeLord shield",
+    "name": "AxeLord Shield",
     "category": "Armor",
     "subType": "Shield",
     "price": "",
@@ -2996,7 +2996,7 @@
   },
   {
     "id": "item-fire-shield",
-    "name": "Fire shield",
+    "name": "Fire Shield",
     "category": "Armor",
     "subType": "Shield",
     "price": "",
@@ -3020,7 +3020,7 @@
   },
   {
     "id": "item-goddess-shield",
-    "name": "Goddess shield",
+    "name": "Goddess Shield",
     "category": "Armor",
     "subType": "Shield",
     "price": "",
@@ -3041,14 +3041,14 @@
         "y": 32,
         "areaId": "necromancy-laboratory",
         "areaName": "Necromancy Laboratory",
-        "howToFind": "On a table mounted on the ceiling (Goddess shield) — reach it from above, through the ceiling; the item sits on a ceiling-mounted table."
+        "howToFind": "On a table on the ceiling"
       }
     ],
     "droppedBy": []
   },
   {
     "id": "item-herald-shield",
-    "name": "Herald shield",
+    "name": "Herald Shield",
     "category": "Armor",
     "subType": "Shield",
     "price": "",
@@ -3069,14 +3069,14 @@
         "y": 37,
         "areaId": "underground-caverns",
         "areaName": "Underground Caverns",
-        "howToFind": "Fly to room and hit the switch"
+        "howToFind": "Double jump or use Form of Bat to reach the switch, then hit it"
       }
     ],
     "droppedBy": []
   },
   {
     "id": "item-shaman-shield",
-    "name": "Shaman shield",
+    "name": "Shaman Shield",
     "category": "Armor",
     "subType": "Shield",
     "price": "",
@@ -3097,14 +3097,14 @@
         "y": 13,
         "areaId": "clock-tower",
         "areaName": "Clock Tower",
-        "howToFind": "On pedestal, fly to reach"
+        "howToFind": "On a pedestal — use Form of Bat to fly up to it"
       }
     ],
     "droppedBy": []
   },
   {
     "id": "item-skull-shield",
-    "name": "Skull shield",
+    "name": "Skull Shield",
     "category": "Armor",
     "subType": "Shield",
     "price": "",
@@ -3143,7 +3143,7 @@
   },
   {
     "id": "item-dark-shield",
-    "name": "Dark shield",
+    "name": "Dark Shield",
     "category": "Armor",
     "subType": "Shield",
     "price": "",
@@ -3172,7 +3172,7 @@
   },
   {
     "id": "item-medusa-shield",
-    "name": "Medusa shield",
+    "name": "Medusa Shield",
     "category": "Armor",
     "subType": "Shield",
     "price": "",
@@ -3201,7 +3201,7 @@
   },
   {
     "id": "item-alucard-shield",
-    "name": "Alucard shield",
+    "name": "Alucard Shield",
     "category": "Armor",
     "subType": "Shield",
     "price": "",
@@ -3222,14 +3222,14 @@
         "y": 21,
         "areaId": "reverse-caverns",
         "areaName": "Reverse Caverns",
-        "howToFind": ""
+        "howToFind": "On floor right of center in far-right dead-end room"
       }
     ],
     "droppedBy": []
   },
   {
     "id": "item-alucart-shield",
-    "name": "Alucart shield",
+    "name": "Alucart Shield",
     "category": "Armor",
     "subType": "Shield",
     "price": "",
@@ -3240,7 +3240,7 @@
     "int": null,
     "lck": null,
     "element": "",
-    "notes": "Worn together with the matching Alucart mail and sword, Luck rises by 30; pairing it with the Shield Rod has no effect (10 MP).",
+    "notes": "Equip it with Alucart Mail and Alucart Sword to raise Luck by 30; pairing it with the Shield Rod has no effect (10 MP).",
     "version": "PS1",
     "locations": [
       {
@@ -3250,7 +3250,7 @@
         "y": 25,
         "areaId": "marble-gallery",
         "areaName": "Marble Gallery",
-        "howToFind": "High room above the clock (Alucart shield) — use the Clock sub-weapon to stop time, then double-jump up here."
+        "howToFind": "High room above the clock — use the Clock sub-weapon to stop time, then double jump up here"
       }
     ],
     "droppedBy": []
@@ -3285,7 +3285,7 @@
   },
   {
     "id": "item-leather-hat",
-    "name": "Leather hat",
+    "name": "Leather Hat",
     "category": "Armor",
     "subType": "Head",
     "price": "$1,000",
@@ -3303,7 +3303,7 @@
   },
   {
     "id": "item-ballroom-mask",
-    "name": "Ballroom mask",
+    "name": "Ballroom Mask",
     "category": "Armor",
     "subType": "Head",
     "price": "",
@@ -3324,7 +3324,7 @@
         "y": 50,
         "areaId": "catacombs",
         "areaName": "Catacombs",
-        "howToFind": "In vase, fly up to find it"
+        "howToFind": "In vase — use Form of Bat to fly up to it"
       }
     ],
     "droppedBy": [
@@ -3337,7 +3337,7 @@
   },
   {
     "id": "item-felt-hat",
-    "name": "Felt hat",
+    "name": "Felt Hat",
     "category": "Armor",
     "subType": "Head",
     "price": "",
@@ -3382,14 +3382,14 @@
         "y": 27,
         "areaId": "underground-caverns",
         "areaName": "Underground Caverns",
-        "howToFind": "Break the left wall of the previous room to access this hidden room (Bandanna)."
+        "howToFind": "Break the left wall of the previous room"
       }
     ],
     "droppedBy": []
   },
   {
     "id": "item-steel-helm",
-    "name": "Steel helm",
+    "name": "Steel Helm",
     "category": "Armor",
     "subType": "Head",
     "price": "",
@@ -3417,7 +3417,7 @@
   },
   {
     "id": "item-velvet-hat",
-    "name": "Velvet hat",
+    "name": "Velvet Hat",
     "category": "Armor",
     "subType": "Head",
     "price": "$400",
@@ -3463,7 +3463,7 @@
   },
   {
     "id": "item-stone-mask",
-    "name": "Stone mask",
+    "name": "Stone Mask",
     "category": "Armor",
     "subType": "Head",
     "price": "",
@@ -3521,7 +3521,7 @@
   },
   {
     "id": "item-holy-glasses",
-    "name": "Holy glasses",
+    "name": "Holy Glasses",
     "category": "Armor",
     "subType": "Head",
     "price": "",
@@ -3542,14 +3542,14 @@
         "y": 31,
         "areaId": "marble-gallery",
         "areaName": "Marble Gallery",
-        "howToFind": "Sealed at the central clock (Holy glasses) — wear the Gold Ring and Silver Ring at the clock to open the way here."
+        "howToFind": "Sealed at the central clock — wear the Gold Ring and Silver Ring at the clock to open the way here"
       }
     ],
     "droppedBy": []
   },
   {
     "id": "item-gold-circlet",
-    "name": "Gold circlet",
+    "name": "Gold Circlet",
     "category": "Armor",
     "subType": "Head",
     "price": "",
@@ -3573,7 +3573,7 @@
   },
   {
     "id": "item-coral-circlet",
-    "name": "Coral circlet",
+    "name": "Coral Circlet",
     "category": "Armor",
     "subType": "Head",
     "price": "",
@@ -3597,7 +3597,7 @@
   },
   {
     "id": "item-cat-eye-circl",
-    "name": "Cat-eye circl.",
+    "name": "Cat-Eye Circlet",
     "category": "Armor",
     "subType": "Head",
     "price": "",
@@ -3618,14 +3618,14 @@
         "y": 50,
         "areaId": "catacombs",
         "areaName": "Catacombs",
-        "howToFind": "Breakable left wall (Cat-eye circl.) — smash the left wall to reveal what is hidden behind it."
+        "howToFind": "Smash the left wall"
       }
     ],
     "droppedBy": []
   },
   {
     "id": "item-ruby-circlet",
-    "name": "Ruby circlet",
+    "name": "Ruby Circlet",
     "category": "Armor",
     "subType": "Head",
     "price": "",
@@ -3646,14 +3646,14 @@
         "y": 13,
         "areaId": "floating-catacombs",
         "areaName": "Floating Catacombs",
-        "howToFind": ""
+        "howToFind": "On the floor in the center"
       }
     ],
     "droppedBy": []
   },
   {
     "id": "item-beryl-circlet",
-    "name": "Beryl circlet",
+    "name": "Beryl Circlet",
     "category": "Armor",
     "subType": "Head",
     "price": "",
@@ -3674,14 +3674,14 @@
         "y": 22,
         "areaId": "reverse-entrance",
         "areaName": "Reverse Entrance",
-        "howToFind": "Through the rock passage (Beryl circlet) — pass through the rock right-to-left in Wolf form, then back left-to-right as a Bat."
+        "howToFind": "Use Form of Wolf to cross the rock one way and Form of Bat to return"
       }
     ],
     "droppedBy": []
   },
   {
     "id": "item-opal-circlet",
-    "name": "Opal circlet",
+    "name": "Opal Circlet",
     "category": "Armor",
     "subType": "Head",
     "price": "",
@@ -3705,7 +3705,7 @@
   },
   {
     "id": "item-topaz-circlet",
-    "name": "Topaz circlet",
+    "name": "Topaz Circlet",
     "category": "Armor",
     "subType": "Head",
     "price": "",
@@ -3726,14 +3726,14 @@
         "y": 18,
         "areaId": "long-library",
         "areaName": "Long Library",
-        "howToFind": "Push bookshelf in previous room to reach"
+        "howToFind": "Push bookshelf in previous room to reach it"
       }
     ],
     "droppedBy": []
   },
   {
     "id": "item-silver-crown",
-    "name": "Silver crown",
+    "name": "Silver Crown",
     "category": "Armor",
     "subType": "Head",
     "price": "$12,000",
@@ -3751,7 +3751,7 @@
   },
   {
     "id": "item-wizard-hat",
-    "name": "Wizard hat",
+    "name": "Wizard Hat",
     "category": "Armor",
     "subType": "Head",
     "price": "",
@@ -3775,7 +3775,7 @@
   },
   {
     "id": "item-dragon-helm",
-    "name": "Dragon helm",
+    "name": "Dragon Helm",
     "category": "Armor",
     "subType": "Head",
     "price": "",
@@ -3796,14 +3796,14 @@
         "y": 52,
         "areaId": "reverse-clock-tower",
         "areaName": "Reverse Clock Tower",
-        "howToFind": ""
+        "howToFind": "Left side of small side room"
       }
     ],
     "droppedBy": []
   },
   {
     "id": "item-cloth-tunic",
-    "name": "Cloth tunic",
+    "name": "Cloth Tunic",
     "category": "Armor",
     "subType": "Body",
     "price": "",
@@ -3832,7 +3832,7 @@
   },
   {
     "id": "item-hide-cuirass",
-    "name": "Hide cuirass",
+    "name": "Hide Cuirass",
     "category": "Armor",
     "subType": "Body",
     "price": "",
@@ -3853,7 +3853,7 @@
         "y": 36,
         "areaId": "alchemy-laboratory",
         "areaName": "Alchemy Laboratory",
-        "howToFind": "On a table behind spikes (Hide cuirass) — hit the nearby switch to lower the spikes in front of the table, then take it."
+        "howToFind": "On a table behind spikes — hit the nearby switch to lower the spikes"
       }
     ],
     "droppedBy": [
@@ -3866,7 +3866,7 @@
   },
   {
     "id": "item-bronze-cuirass",
-    "name": "Bronze cuirass",
+    "name": "Bronze Cuirass",
     "category": "Armor",
     "subType": "Body",
     "price": "",
@@ -3887,7 +3887,7 @@
         "y": 21,
         "areaId": "long-library",
         "areaName": "Long Library",
-        "howToFind": ""
+        "howToFind": "Far west end, below Librarian's room"
       }
     ],
     "droppedBy": [
@@ -3900,7 +3900,7 @@
   },
   {
     "id": "item-mirror-cuirass",
-    "name": "Mirror cuirass",
+    "name": "Mirror Cuirass",
     "category": "Armor",
     "subType": "Body",
     "price": "",
@@ -3921,14 +3921,14 @@
         "y": 27,
         "areaId": "outer-wall",
         "areaName": "Outer Wall",
-        "howToFind": "Use mist to pass through grate"
+        "howToFind": "Below the room with Pot Roast behind the wall — drop through the floor after breaking the left wall past the Armor Lord, or use Form of Mist to pass through the grate"
       }
     ],
     "droppedBy": []
   },
   {
     "id": "item-iron-cuirass",
-    "name": "Iron cuirass",
+    "name": "Iron Cuirass",
     "category": "Armor",
     "subType": "Body",
     "price": "$1,500",
@@ -3957,7 +3957,7 @@
   },
   {
     "id": "item-fire-mail",
-    "name": "Fire mail",
+    "name": "Fire Mail",
     "category": "Armor",
     "subType": "Body",
     "price": "",
@@ -3978,7 +3978,7 @@
         "y": 9,
         "areaId": "castle-keep",
         "areaName": "Castle Keep",
-        "howToFind": "Breakable left wall behind the Power of Mist (Fire mail) — smash the wall on the left, past the Power of Mist relic."
+        "howToFind": "Smash the wall on the left, past the Power of Mist relic"
       }
     ],
     "droppedBy": [
@@ -4001,7 +4001,7 @@
   },
   {
     "id": "item-healing-mail",
-    "name": "Healing mail",
+    "name": "Healing Mail",
     "category": "Armor",
     "subType": "Body",
     "price": "",
@@ -4022,14 +4022,14 @@
         "y": 11,
         "areaId": "clock-tower",
         "areaName": "Clock Tower",
-        "howToFind": "Breakable bottom-left wall of the large room (Healing mail) — break the lower-left wall to enter this hidden room."
+        "howToFind": "Break the lower-left wall"
       }
     ],
     "droppedBy": []
   },
   {
     "id": "item-steel-cuirass",
-    "name": "Steel cuirass",
+    "name": "Steel Cuirass",
     "category": "Armor",
     "subType": "Body",
     "price": "$4,000",
@@ -4047,7 +4047,7 @@
   },
   {
     "id": "item-silver-plate",
-    "name": "Silver plate",
+    "name": "Silver Plate",
     "category": "Armor",
     "subType": "Body",
     "price": "",
@@ -4068,14 +4068,14 @@
         "y": 12,
         "areaId": "royal-chapel",
         "areaName": "Royal Chapel",
-        "howToFind": ""
+        "howToFind": "At top of first bell tower"
       }
     ],
     "droppedBy": []
   },
   {
     "id": "item-dark-armor",
-    "name": "Dark armor",
+    "name": "Dark Armor",
     "category": "Armor",
     "subType": "Body",
     "price": "",
@@ -4099,7 +4099,7 @@
   },
   {
     "id": "item-gold-plate",
-    "name": "Gold plate",
+    "name": "Gold Plate",
     "category": "Armor",
     "subType": "Body",
     "price": "",
@@ -4143,7 +4143,7 @@
   },
   {
     "id": "item-ice-mail",
-    "name": "Ice mail",
+    "name": "Ice Mail",
     "category": "Armor",
     "subType": "Body",
     "price": "",
@@ -4164,7 +4164,7 @@
         "y": 13,
         "areaId": "clock-tower",
         "areaName": "Clock Tower",
-        "howToFind": "On pedestal, fly to reach"
+        "howToFind": "On a pedestal — use Form of Bat to fly up to it"
       }
     ],
     "droppedBy": [
@@ -4177,7 +4177,7 @@
   },
   {
     "id": "item-lightning-mail",
-    "name": "Lightning mail",
+    "name": "Lightning Mail",
     "category": "Armor",
     "subType": "Body",
     "price": "",
@@ -4198,7 +4198,7 @@
         "y": 52,
         "areaId": "reverse-keep",
         "areaName": "Reverse Keep",
-        "howToFind": ""
+        "howToFind": "On the floor near the left wall"
       }
     ],
     "droppedBy": [
@@ -4211,7 +4211,7 @@
   },
   {
     "id": "item-platinum-mail",
-    "name": "Platinum mail",
+    "name": "Platinum Mail",
     "category": "Armor",
     "subType": "Body",
     "price": "",
@@ -4245,7 +4245,7 @@
   },
   {
     "id": "item-holy-mail",
-    "name": "Holy mail",
+    "name": "Holy Mail",
     "category": "Armor",
     "subType": "Body",
     "price": "",
@@ -4266,14 +4266,14 @@
         "y": 38,
         "areaId": "entrance",
         "areaName": "Entrance",
-        "howToFind": "Fly up to room"
+        "howToFind": "Use Form of Bat to reach this room"
       }
     ],
     "droppedBy": []
   },
   {
     "id": "item-brilliant-mail",
-    "name": "Brilliant mail",
+    "name": "Brilliant Mail",
     "category": "Armor",
     "subType": "Body",
     "price": "",
@@ -4318,14 +4318,14 @@
         "y": 51,
         "areaId": "catacombs",
         "areaName": "Catacombs",
-        "howToFind": ""
+        "howToFind": "Far left on pedestal"
       }
     ],
     "droppedBy": []
   },
   {
     "id": "item-fury-plate",
-    "name": "Fury plate",
+    "name": "Fury Plate",
     "category": "Armor",
     "subType": "Body",
     "price": "",
@@ -4346,7 +4346,7 @@
         "y": 43,
         "areaId": "reverse-colosseum",
         "areaName": "Reverse Colosseum",
-        "howToFind": "Break the floor on the left side of the previous room to drop down into this hidden room (Fury plate)."
+        "howToFind": "Break the floor on the left side of the previous room to drop down into this hidden room"
       }
     ],
     "droppedBy": [
@@ -4380,14 +4380,14 @@
         "y": 20,
         "areaId": "long-library",
         "areaName": "Long Library",
-        "howToFind": "Random drop from Librarian by bouncing him with Gravity Boots"
+        "howToFind": "Random drop — bounce the Librarian with Gravity Boots after visiting the Reverse Castle"
       }
     ],
     "droppedBy": []
   },
   {
     "id": "item-axe-lord-armor",
-    "name": "Axe Lord armor",
+    "name": "Axe Lord Armor",
     "category": "Armor",
     "subType": "Body",
     "price": "",
@@ -4408,14 +4408,14 @@
         "y": 20,
         "areaId": "long-library",
         "areaName": "Long Library",
-        "howToFind": "Random drop from Librarian by bouncing him with Gravity Boots"
+        "howToFind": "Random drop — bounce the Librarian with Gravity Boots"
       }
     ],
     "droppedBy": []
   },
   {
     "id": "item-diamond-plate",
-    "name": "Diamond plate",
+    "name": "Diamond Plate",
     "category": "Armor",
     "subType": "Body",
     "price": "$12,000",
@@ -4433,7 +4433,7 @@
   },
   {
     "id": "item-mojo-mail",
-    "name": "Mojo mail",
+    "name": "Mojo Mail",
     "category": "Armor",
     "subType": "Body",
     "price": "",
@@ -4457,7 +4457,7 @@
   },
   {
     "id": "item-alucard-mail",
-    "name": "Alucard mail",
+    "name": "Alucard Mail",
     "category": "Armor",
     "subType": "Body",
     "price": "",
@@ -4478,14 +4478,14 @@
         "y": 45,
         "areaId": "death-wings-lair",
         "areaName": "Death Wing's Lair",
-        "howToFind": ""
+        "howToFind": "On floor at center of left-hand dead-end room"
       }
     ],
     "droppedBy": []
   },
   {
     "id": "item-alucart-mail",
-    "name": "Alucart mail",
+    "name": "Alucart Mail",
     "category": "Armor",
     "subType": "Body",
     "price": "",
@@ -4496,7 +4496,7 @@
     "int": null,
     "lck": null,
     "element": "",
-    "notes": "Worn together with the matching Alucart sword and shield, Luck rises by 30. Its description claims resistance to fire, thunder and ice, though the source marks that claim with a question mark.",
+    "notes": "Equip it with Alucart Sword and Alucart Shield to raise Luck by 30. Its description claims resistance to fire, thunder and ice, though the source marks that claim with a question mark.",
     "version": "PS1",
     "locations": [
       {
@@ -4506,7 +4506,7 @@
         "y": 25,
         "areaId": "marble-gallery",
         "areaName": "Marble Gallery",
-        "howToFind": "High room above the clock (Alucart mail) — use the Clock sub-weapon to stop time, then double-jump up here."
+        "howToFind": "High room above the clock — use the Clock sub-weapon to stop time, then double jump up here"
       }
     ],
     "droppedBy": []
@@ -4537,7 +4537,7 @@
   },
   {
     "id": "item-walk-armor",
-    "name": "Walk armor",
+    "name": "Walk Armor",
     "category": "Armor",
     "subType": "Body",
     "price": "",
@@ -4558,14 +4558,14 @@
         "y": 50,
         "areaId": "catacombs",
         "areaName": "Catacombs",
-        "howToFind": ""
+        "howToFind": "On floor center"
       }
     ],
     "droppedBy": []
   },
   {
     "id": "item-cloth-cape",
-    "name": "Cloth cape",
+    "name": "Cloth Cape",
     "category": "Armor",
     "subType": "Cloak",
     "price": "",
@@ -4586,14 +4586,14 @@
         "y": 29,
         "areaId": "alchemy-laboratory",
         "areaName": "Alchemy Laboratory",
-        "howToFind": "On a table past the spikes (Cloth cape) — place a box on the spikes and extend them to cross over and reach the table."
+        "howToFind": "On a table past the spikes — place a box on the spikes, then extend the spikes to form a platform"
       }
     ],
     "droppedBy": []
   },
   {
     "id": "item-elven-cloak",
-    "name": "Elven cloak",
+    "name": "Elven Cloak",
     "category": "Armor",
     "subType": "Cloak",
     "price": "$3,000",
@@ -4611,7 +4611,7 @@
   },
   {
     "id": "item-reverse-cloak",
-    "name": "Reverse cloak",
+    "name": "Reverse Cloak",
     "category": "Armor",
     "subType": "Cloak",
     "price": "$2,000",
@@ -4629,7 +4629,7 @@
   },
   {
     "id": "item-blood-cloak",
-    "name": "Blood cloak",
+    "name": "Blood Cloak",
     "category": "Armor",
     "subType": "Cloak",
     "price": "",
@@ -4650,14 +4650,14 @@
         "y": 24,
         "areaId": "colosseum",
         "areaName": "Colosseum",
-        "howToFind": ""
+        "howToFind": "On the floor in the center of the lone bloody room"
       }
     ],
     "droppedBy": []
   },
   {
     "id": "item-crystal-cloak",
-    "name": "Crystal cloak",
+    "name": "Crystal Cloak",
     "category": "Armor",
     "subType": "Cloak",
     "price": "",
@@ -4678,14 +4678,14 @@
         "y": 38,
         "areaId": "underground-caverns",
         "areaName": "Underground Caverns",
-        "howToFind": ""
+        "howToFind": "On the pedestal in the center of the lone room behind Scylla"
       }
     ],
     "droppedBy": []
   },
   {
     "id": "item-royal-cloak",
-    "name": "Royal cloak",
+    "name": "Royal Cloak",
     "category": "Armor",
     "subType": "Cloak",
     "price": "",
@@ -4713,7 +4713,7 @@
   },
   {
     "id": "item-joseph-s-cloak",
-    "name": "Joseph's cloak",
+    "name": "Joseph's Cloak",
     "category": "Armor",
     "subType": "Cloak",
     "price": "$30,000",
@@ -4731,7 +4731,7 @@
   },
   {
     "id": "item-twilight-cloak",
-    "name": "Twilight cloak",
+    "name": "Twilight Cloak",
     "category": "Armor",
     "subType": "Cloak",
     "price": "",
@@ -4752,7 +4752,7 @@
         "y": 48,
         "areaId": "anti-chapel",
         "areaName": "Anti-Chapel",
-        "howToFind": "Behind a spike trap (Twilight cloak) — equip the Spike Breaker armor to walk through the spikes and reach this room safely."
+        "howToFind": "Behind a spike trap — equip the Spike Breaker armor to walk through the spikes and reach this room safely"
       }
     ],
     "droppedBy": []
@@ -4833,7 +4833,7 @@
         "y": 13,
         "areaId": "floating-catacombs",
         "areaName": "Floating Catacombs",
-        "howToFind": "Destroy the right wall of the previous room to enter this hidden room (Necklace of J)."
+        "howToFind": "Destroy the right wall of the previous room to enter this hidden room"
       }
     ],
     "droppedBy": [
@@ -4870,7 +4870,7 @@
   },
   {
     "id": "item-king-s-stone",
-    "name": "King's stone",
+    "name": "King's Stone",
     "category": "Armor",
     "subType": "Other",
     "price": "",
@@ -4894,7 +4894,7 @@
   },
   {
     "id": "item-covenant-stone",
-    "name": "Covenant stone",
+    "name": "Covenant Stone",
     "category": "Armor",
     "subType": "Other",
     "price": "",
@@ -5095,7 +5095,7 @@
         "y": 24,
         "areaId": "royal-chapel",
         "areaName": "Royal Chapel",
-        "howToFind": "In vase, double jump and mist or fly to reach"
+        "howToFind": "In vase — double jump up, then use Form of Mist or Form of Bat to reach it"
       }
     ],
     "droppedBy": []
@@ -5123,14 +5123,14 @@
         "y": 50,
         "areaId": "catacombs",
         "areaName": "Catacombs",
-        "howToFind": ""
+        "howToFind": "Far left on pedestal"
       }
     ],
     "droppedBy": []
   },
   {
     "id": "item-heart-broach",
-    "name": "Heart broach",
+    "name": "Heart Broach",
     "category": "Armor",
     "subType": "Other",
     "price": "",
@@ -5154,7 +5154,7 @@
   },
   {
     "id": "item-mystic-pendant",
-    "name": "Mystic pendant",
+    "name": "Mystic Pendant",
     "category": "Armor",
     "subType": "Other",
     "price": "",
@@ -5175,7 +5175,7 @@
         "y": 26,
         "areaId": "royal-chapel",
         "areaName": "Royal Chapel",
-        "howToFind": "In vase, double jump and mist or fly to reach"
+        "howToFind": "In vase — double jump up, then use Form of Mist or Form of Bat to reach it"
       }
     ],
     "droppedBy": [
@@ -5209,7 +5209,7 @@
         "y": 20,
         "areaId": "long-library",
         "areaName": "Long Library",
-        "howToFind": "Random drop from Librarian by bouncing him with Gravity Boots"
+        "howToFind": "Random drop — bounce the Librarian with Gravity Boots"
       },
       {
         "roomId": "I-50-36",
@@ -5218,14 +5218,14 @@
         "y": 36,
         "areaId": "necromancy-laboratory",
         "areaName": "Necromancy Laboratory",
-        "howToFind": "On a table mounted on the ceiling (Ring of Arcana) — reach it from above, through the ceiling; the item sits on a ceiling-mounted table."
+        "howToFind": "On a table on the ceiling"
       }
     ],
     "droppedBy": []
   },
   {
     "id": "item-secret-boots",
-    "name": "Secret boots",
+    "name": "Secret Boots",
     "category": "Armor",
     "subType": "Other",
     "price": "",
@@ -5236,7 +5236,7 @@
     "int": null,
     "lck": null,
     "element": "",
-    "notes": "Quietly adds height to the wearer.",
+    "notes": "Makes the wearer taller.",
     "version": "PS1",
     "locations": [
       {
@@ -5274,7 +5274,7 @@
         "y": 42,
         "areaId": "forbidden-library",
         "areaName": "Forbidden Library",
-        "howToFind": "Use mist to pass through grate"
+        "howToFind": "Use Form of Mist to pass through the grate"
       }
     ],
     "droppedBy": []
@@ -5302,7 +5302,7 @@
         "y": 26,
         "areaId": "reverse-entrance",
         "areaName": "Reverse Entrance",
-        "howToFind": ""
+        "howToFind": "Left of center near bottom of the small middle-left side room, opposite the right door"
       }
     ],
     "droppedBy": [
@@ -5364,7 +5364,7 @@
         "y": 15,
         "areaId": "royal-chapel",
         "areaName": "Royal Chapel",
-        "howToFind": "Behind a spike trap (Silver Ring) — equip the Spike Breaker armor to walk through the spikes and reach this room safely."
+        "howToFind": "Behind a spike trap — equip the Spike Breaker armor to walk through the spikes and reach this room safely"
       }
     ],
     "droppedBy": []
@@ -5401,7 +5401,7 @@
         "y": 11,
         "areaId": "royal-chapel",
         "areaName": "Royal Chapel",
-        "howToFind": ""
+        "howToFind": "At top of second bell tower"
       },
       {
         "roomId": "N-39-26",
@@ -5410,7 +5410,7 @@
         "y": 26,
         "areaId": "underground-caverns",
         "areaName": "Underground Caverns",
-        "howToFind": "In vase, double jump to reach"
+        "howToFind": "In vase — double jump up to it, or use Form of Bat to fly up to it"
       },
       {
         "roomId": "I-29-55",
@@ -5437,7 +5437,7 @@
         "y": 24,
         "areaId": "reverse-caverns",
         "areaName": "Reverse Caverns",
-        "howToFind": ""
+        "howToFind": "High upper-left in corridor room"
       },
       {
         "roomId": "I-53-22",
@@ -5446,7 +5446,7 @@
         "y": 22,
         "areaId": "reverse-entrance",
         "areaName": "Reverse Entrance",
-        "howToFind": "Through the rock passage (Zircon) — pass through the rock right-to-left in Wolf form, then back left-to-right as a Bat."
+        "howToFind": "Use Form of Wolf to cross the rock one way and Form of Bat to return"
       },
       {
         "roomId": "I-61-36",
@@ -5464,7 +5464,7 @@
         "y": 39,
         "areaId": "reverse-colosseum",
         "areaName": "Reverse Colosseum",
-        "howToFind": ""
+        "howToFind": "On floor at far right of upper-right room"
       }
     ],
     "droppedBy": [
@@ -5486,11 +5486,6 @@
       {
         "enemyId": "enemy-gargoyle-lv15",
         "enemyName": "Gargoyle (Lv.15)",
-        "slot": "rare"
-      },
-      {
-        "enemyId": "enemy-gargoyle-lv25",
-        "enemyName": "Gargoyle (Lv.25)",
         "slot": "rare"
       }
     ]
@@ -5527,7 +5522,7 @@
         "y": 39,
         "areaId": "reverse-colosseum",
         "areaName": "Reverse Colosseum",
-        "howToFind": ""
+        "howToFind": "On floor at far left of upper-left room"
       },
       {
         "roomId": "I-33-48",
@@ -5575,7 +5570,7 @@
         "y": 11,
         "areaId": "castle-keep",
         "areaName": "Castle Keep",
-        "howToFind": "On ledge, double jump to reach"
+        "howToFind": "On ledge, double jump to reach it"
       },
       {
         "roomId": "I-14-43",
@@ -5593,7 +5588,7 @@
         "y": 36,
         "areaId": "necromancy-laboratory",
         "areaName": "Necromancy Laboratory",
-        "howToFind": "On a table mounted on the ceiling (Turquoise) — reach it from above, through the ceiling; the item sits on a ceiling-mounted table."
+        "howToFind": "On a table on the ceiling"
       }
     ],
     "droppedBy": [
@@ -5630,9 +5625,9 @@
         "howToFind": "Ledge above ferry"
       },
       {
-        "roomId": "N-29-22",
+        "roomId": "N-32-22",
         "castle": "normal",
-        "x": 29,
+        "x": 32,
         "y": 22,
         "areaId": "olroxs-quarters",
         "areaName": "Olrox's Quarters",
@@ -5691,7 +5686,7 @@
         "y": 24,
         "areaId": "outer-wall",
         "areaName": "Outer Wall",
-        "howToFind": "In vase on ledge, double jump to reach"
+        "howToFind": "In vase on a ledge — double jump up to it"
       },
       {
         "roomId": "I-32-52",
@@ -5700,7 +5695,7 @@
         "y": 52,
         "areaId": "reverse-keep",
         "areaName": "Reverse Keep",
-        "howToFind": ""
+        "howToFind": "On a high ledge on the right side, above the Sword of Dawn wall"
       },
       {
         "roomId": "I-3-48",
@@ -5718,7 +5713,7 @@
         "y": 26,
         "areaId": "reverse-caverns",
         "areaName": "Reverse Caverns",
-        "howToFind": ""
+        "howToFind": "Center midway down in small room right of waterfall"
       }
     ],
     "droppedBy": [
@@ -5761,7 +5756,7 @@
         "y": 31,
         "areaId": "reverse-caverns",
         "areaName": "Reverse Caverns",
-        "howToFind": ""
+        "howToFind": "Far right midway down the dead-end room"
       },
       {
         "roomId": "I-53-22",
@@ -5770,7 +5765,7 @@
         "y": 22,
         "areaId": "reverse-entrance",
         "areaName": "Reverse Entrance",
-        "howToFind": "Through the rock passage (Opal) — pass through the rock right-to-left in Wolf form, then back left-to-right as a Bat."
+        "howToFind": "Use Form of Wolf to cross the rock one way and Form of Bat to return"
       },
       {
         "roomId": "I-31-41",
@@ -5779,16 +5774,16 @@
         "y": 41,
         "areaId": "death-wings-lair",
         "areaName": "Death Wing's Lair",
-        "howToFind": "In vase"
+        "howToFind": "In vase in a hidden room behind a breakable wall"
       },
       {
-        "roomId": "I-33-27",
+        "roomId": "I-30-28",
         "castle": "inverted",
-        "x": 33,
-        "y": 27,
+        "x": 30,
+        "y": 28,
         "areaId": "soul-prison",
         "areaName": "Soul Prison",
-        "howToFind": "In Soul Prison corridor item holder."
+        "howToFind": "In an item holder in the Soul Prison tower"
       }
     ],
     "droppedBy": []
@@ -5825,7 +5820,7 @@
         "y": 36,
         "areaId": "reverse-caverns",
         "areaName": "Reverse Caverns",
-        "howToFind": "Break the right wall of the previous room to reach this hidden room (Diamond)."
+        "howToFind": "Break the right wall of the previous room to reach this hidden room"
       },
       {
         "roomId": "I-40-13",
@@ -5834,7 +5829,7 @@
         "y": 13,
         "areaId": "floating-catacombs",
         "areaName": "Floating Catacombs",
-        "howToFind": ""
+        "howToFind": "On the floor in the center"
       },
       {
         "roomId": "I-57-39",
@@ -5912,7 +5907,7 @@
   },
   {
     "id": "item-barley-tea",
-    "name": "Barley tea",
+    "name": "Barley Tea",
     "category": "Item",
     "subType": "Food",
     "price": "",
@@ -5926,7 +5921,7 @@
         "y": 41,
         "areaId": "abandoned-mine",
         "areaName": "Abandoned Mine",
-        "howToFind": "Break the left wall of the previous room to open the way into this hidden room (Barley tea)."
+        "howToFind": "Break the left wall of the previous room"
       }
     ],
     "droppedBy": [
@@ -5947,9 +5942,9 @@
     "version": "PS1",
     "locations": [
       {
-        "roomId": "N-29-22",
+        "roomId": "N-32-22",
         "castle": "normal",
-        "x": 29,
+        "x": 32,
         "y": 22,
         "areaId": "olroxs-quarters",
         "areaName": "Olrox's Quarters",
@@ -5983,7 +5978,7 @@
   },
   {
     "id": "item-chinese-bun",
-    "name": "Chinese bun",
+    "name": "Chinese Bun",
     "category": "Item",
     "subType": "Food",
     "price": "",
@@ -5994,7 +5989,7 @@
   },
   {
     "id": "item-curry-rice",
-    "name": "Curry rice",
+    "name": "Curry Rice",
     "category": "Item",
     "subType": "Food",
     "price": "",
@@ -6005,7 +6000,7 @@
   },
   {
     "id": "item-dim-sum-set",
-    "name": "Dim Sum set",
+    "name": "Dim Sum Set",
     "category": "Item",
     "subType": "Food",
     "price": "",
@@ -6019,7 +6014,7 @@
         "y": 37,
         "areaId": "reverse-outer-wall",
         "areaName": "Reverse Outer Wall",
-        "howToFind": "Breakable top-right wall (Dim Sum set) — destroy the upper right wall to reveal what is hidden behind it."
+        "howToFind": "Destroy the upper right wall"
       }
     ],
     "droppedBy": []
@@ -6062,7 +6057,7 @@
   },
   {
     "id": "item-grape-juice",
-    "name": "Grape juice",
+    "name": "Grape Juice",
     "category": "Item",
     "subType": "Food",
     "price": "",
@@ -6090,7 +6085,7 @@
   },
   {
     "id": "item-green-tea",
-    "name": "Green tea",
+    "name": "Green Tea",
     "category": "Item",
     "subType": "Food",
     "price": "",
@@ -6104,7 +6099,7 @@
         "y": 24,
         "areaId": "colosseum",
         "areaName": "Colosseum",
-        "howToFind": ""
+        "howToFind": "On the floor right of the Grave Keeper"
       },
       {
         "roomId": "I-26-22",
@@ -6113,7 +6108,16 @@
         "y": 22,
         "areaId": "cave",
         "areaName": "Cave",
-        "howToFind": "Press the switch with the Demon Familiar to open the way, then break the top-right wall to reach Green tea."
+        "howToFind": "Press the switch with the Demon Familiar to open the way, then break the top-right wall"
+      },
+      {
+        "roomId": "I-32-15",
+        "castle": "inverted",
+        "x": 32,
+        "y": 15,
+        "areaId": "cave",
+        "areaName": "Cave",
+        "howToFind": "Floating center-left, left of the Power of Sire"
       }
     ],
     "droppedBy": [
@@ -6131,7 +6135,7 @@
   },
   {
     "id": "item-gyros-plate",
-    "name": "Gyros plate",
+    "name": "Gyros Plate",
     "category": "Item",
     "subType": "Food",
     "price": "",
@@ -6142,7 +6146,7 @@
   },
   {
     "id": "item-ham-and-eggs",
-    "name": "Ham and eggs",
+    "name": "Ham and Eggs",
     "category": "Item",
     "subType": "Food",
     "price": "",
@@ -6175,7 +6179,7 @@
   },
   {
     "id": "item-ice-cream",
-    "name": "Ice cream",
+    "name": "Ice Cream",
     "category": "Item",
     "subType": "Food",
     "price": "",
@@ -6220,7 +6224,7 @@
   },
   {
     "id": "item-miso-soup",
-    "name": "Miso soup",
+    "name": "Miso Soup",
     "category": "Item",
     "subType": "Food",
     "price": "",
@@ -6237,7 +6241,7 @@
   },
   {
     "id": "item-morning-set",
-    "name": "Morning set",
+    "name": "Morning Set",
     "category": "Item",
     "subType": "Food",
     "price": "",
@@ -6314,7 +6318,7 @@
     "category": "Item",
     "subType": "Food",
     "price": "",
-    "notes": "Thrown into air, stand under it and press up and it restores 50 HP",
+    "notes": "Toss it into the air, stand under it and press Up to restore 50 HP",
     "version": "PS1",
     "locations": [
       {
@@ -6324,7 +6328,7 @@
         "y": 41,
         "areaId": "abandoned-mine",
         "areaName": "Abandoned Mine",
-        "howToFind": "Break the left wall of the previous room to open the way into this hidden room (Peanuts)."
+        "howToFind": "Break the left wall of the previous room"
       },
       {
         "roomId": "I-18-30",
@@ -6333,7 +6337,7 @@
         "y": 30,
         "areaId": "reverse-caverns",
         "areaName": "Reverse Caverns",
-        "howToFind": "Hidden on the floor behind a decoration (Peanuts) — attack the decoration/floor here to reveal it."
+        "howToFind": "Hidden on the floor behind a decoration — attack the decoration/floor here"
       }
     ],
     "droppedBy": [
@@ -6379,13 +6383,23 @@
   },
   {
     "id": "item-pork-bun",
-    "name": "Pork bun",
+    "name": "Pork Bun",
     "category": "Item",
     "subType": "Food",
     "price": "",
     "notes": "Restores 17 HP",
     "version": "PS1",
-    "locations": [],
+    "locations": [
+      {
+        "roomId": "N-48-51",
+        "castle": "normal",
+        "x": 48,
+        "y": 51,
+        "areaId": "catacombs",
+        "areaName": "Catacombs",
+        "howToFind": "At far-right wall past Bone Ark"
+      }
+    ],
     "droppedBy": [
       {
         "enemyId": "enemy-blue-raven",
@@ -6396,7 +6410,7 @@
   },
   {
     "id": "item-pot-roast",
-    "name": "Pot roast",
+    "name": "Pot Roast",
     "category": "Item",
     "subType": "Food",
     "price": "",
@@ -6410,7 +6424,7 @@
         "y": 40,
         "areaId": "entrance",
         "areaName": "Entrance",
-        "howToFind": "Breakable central rock (Pot roast) — break the left side of the large central rock to reveal what is inside."
+        "howToFind": "Break the left side of the large central rock"
       },
       {
         "roomId": "N-59-26",
@@ -6419,7 +6433,7 @@
         "y": 26,
         "areaId": "outer-wall",
         "areaName": "Outer Wall",
-        "howToFind": "Breakable left wall past the Armor Lord (Pot roast) — in the room beyond the Armor Lord, break the left wall to reveal it."
+        "howToFind": "In the room beyond the Armor Lord, break the left wall"
       },
       {
         "roomId": "N-45-38",
@@ -6437,7 +6451,7 @@
         "y": 11,
         "areaId": "clock-tower",
         "areaName": "Clock Tower",
-        "howToFind": "Breakable right wall (Pot roast) — destroy the right wall in the middle square section of the room to reach what is behind it."
+        "howToFind": "Destroy the right wall in the middle square section of the room"
       },
       {
         "roomId": "N-33-6",
@@ -6455,7 +6469,7 @@
         "y": 52,
         "areaId": "reverse-clock-tower",
         "areaName": "Reverse Clock Tower",
-        "howToFind": "Breakable left wall (Pot roast) — destroy the left wall in the small square section to reach what is behind it."
+        "howToFind": "Destroy the left wall in the small square section"
       },
       {
         "roomId": "I-18-25",
@@ -6473,7 +6487,7 @@
         "y": 23,
         "areaId": "reverse-entrance",
         "areaName": "Reverse Entrance",
-        "howToFind": "Breakable central rock (Pot roast) — break the right-bottom side of the central rock to reveal what is inside."
+        "howToFind": "Break the bottom-right side of the central rock"
       }
     ],
     "droppedBy": [
@@ -6514,13 +6528,23 @@
   },
   {
     "id": "item-red-bean-bun",
-    "name": "Red bean bun",
+    "name": "Red Bean Bun",
     "category": "Item",
     "subType": "Food",
     "price": "",
     "notes": "Restores 12 HP",
     "version": "PS1",
-    "locations": [],
+    "locations": [
+      {
+        "roomId": "I-15-12",
+        "castle": "inverted",
+        "x": 15,
+        "y": 12,
+        "areaId": "floating-catacombs",
+        "areaName": "Floating Catacombs",
+        "howToFind": "Floating at the far left end"
+      }
+    ],
     "droppedBy": [
       {
         "enemyId": "enemy-black-crow",
@@ -6545,7 +6569,7 @@
         "y": 36,
         "areaId": "underground-caverns",
         "areaName": "Underground Caverns",
-        "howToFind": ""
+        "howToFind": "At the bottom of the shaft on the right"
       },
       {
         "roomId": "N-37-37",
@@ -6554,7 +6578,7 @@
         "y": 37,
         "areaId": "underground-caverns",
         "areaName": "Underground Caverns",
-        "howToFind": ""
+        "howToFind": "On a high ledge on the right cliff"
       },
       {
         "roomId": "N-17-41",
@@ -6563,7 +6587,7 @@
         "y": 41,
         "areaId": "underground-caverns",
         "areaName": "Underground Caverns",
-        "howToFind": ""
+        "howToFind": "On the floor at the far right end"
       },
       {
         "roomId": "N-23-40",
@@ -6572,7 +6596,7 @@
         "y": 40,
         "areaId": "underground-caverns",
         "areaName": "Underground Caverns",
-        "howToFind": "Ledge on the left side of the area, fly to reach"
+        "howToFind": "Ledge on the left side of the area — double jump up to it, or use Form of Bat to fly up to it"
       },
       {
         "roomId": "N-32-46",
@@ -6581,7 +6605,7 @@
         "y": 46,
         "areaId": "abandoned-mine",
         "areaName": "Abandoned Mine",
-        "howToFind": ""
+        "howToFind": "Two on shaft walls, left and right"
       },
       {
         "roomId": "I-25-26",
@@ -6590,7 +6614,7 @@
         "y": 26,
         "areaId": "reverse-caverns",
         "areaName": "Reverse Caverns",
-        "howToFind": ""
+        "howToFind": "On floor bottom right of center"
       },
       {
         "roomId": "I-26-26",
@@ -6599,7 +6623,7 @@
         "y": 26,
         "areaId": "reverse-caverns",
         "areaName": "Reverse Caverns",
-        "howToFind": ""
+        "howToFind": "On floor bottom-left corner"
       },
       {
         "roomId": "I-31-17",
@@ -6608,7 +6632,7 @@
         "y": 17,
         "areaId": "cave",
         "areaName": "Cave",
-        "howToFind": ""
+        "howToFind": "On a ledge against the right wall in the lower shaft"
       },
       {
         "roomId": "I-31-16",
@@ -6617,16 +6641,16 @@
         "y": 16,
         "areaId": "cave",
         "areaName": "Cave",
-        "howToFind": ""
+        "howToFind": "On a ledge against the left wall in the upper shaft"
       },
       {
-        "roomId": "I-40-24",
+        "roomId": "I-40-23",
         "castle": "inverted",
         "x": 40,
-        "y": 24,
+        "y": 23,
         "areaId": "reverse-caverns",
         "areaName": "Reverse Caverns",
-        "howToFind": ""
+        "howToFind": "Bottom-right corner low on right wall"
       },
       {
         "roomId": "I-46-22",
@@ -6635,7 +6659,7 @@
         "y": 22,
         "areaId": "reverse-caverns",
         "areaName": "Reverse Caverns",
-        "howToFind": ""
+        "howToFind": "Left of center midway down"
       }
     ],
     "droppedBy": []
@@ -6772,7 +6796,7 @@
         "y": 37,
         "areaId": "underground-caverns",
         "areaName": "Underground Caverns",
-        "howToFind": ""
+        "howToFind": "On a high ledge on the far-right cliff"
       },
       {
         "roomId": "N-23-42",
@@ -6781,7 +6805,7 @@
         "y": 42,
         "areaId": "underground-caverns",
         "areaName": "Underground Caverns",
-        "howToFind": "Ledge on the left side of the area, double jump to reach"
+        "howToFind": "Ledge on the left side of the area — double jump up to it, or use Form of Bat to fly up to it"
       },
       {
         "roomId": "I-40-22",
@@ -6790,7 +6814,7 @@
         "y": 22,
         "areaId": "reverse-caverns",
         "areaName": "Reverse Caverns",
-        "howToFind": ""
+        "howToFind": "Top-right corner high on right wall"
       }
     ],
     "droppedBy": []
@@ -6811,7 +6835,7 @@
         "y": 40,
         "areaId": "entrance",
         "areaName": "Entrance",
-        "howToFind": "Under the stairs (Turkey) — break the bottom step of the stairs; the item is hidden underneath, in the same room."
+        "howToFind": "Under the stairs — break the bottom step of the stairs"
       },
       {
         "roomId": "N-31-11",
@@ -6820,7 +6844,7 @@
         "y": 11,
         "areaId": "castle-keep",
         "areaName": "Castle Keep",
-        "howToFind": "Breakable wall left of the platform (Turkey) — smash the wall just left of the platform to reveal it."
+        "howToFind": "Smash the wall left of the platform"
       },
       {
         "roomId": "N-37-41",
@@ -6829,7 +6853,7 @@
         "y": 41,
         "areaId": "abandoned-mine",
         "areaName": "Abandoned Mine",
-        "howToFind": "Breakable left wall (Turkey) — destroy the left wall to reveal what is hidden behind it."
+        "howToFind": "Destroy the left wall"
       },
       {
         "roomId": "N-33-6",
@@ -6851,7 +6875,7 @@
   },
   {
     "id": "item-meal-ticket",
-    "name": "Meal ticket",
+    "name": "Meal Ticket",
     "category": "Item",
     "subType": "Food",
     "price": "$2,000",
@@ -6883,7 +6907,7 @@
         "y": 39,
         "areaId": "black-marble-gallery",
         "areaName": "Black Marble Gallery",
-        "howToFind": ""
+        "howToFind": "Center of the dead-end room behind the blue door"
       },
       {
         "roomId": "I-19-31",
@@ -6919,11 +6943,11 @@
   },
   {
     "id": "item-library-card",
-    "name": "Library card",
+    "name": "Library Card",
     "category": "Item",
     "subType": "Medicine",
     "price": "$500",
-    "notes": "Warp Alucard near Librarian's room",
+    "notes": "Warps Alucard near the Librarian's room",
     "version": "PS1",
     "locations": [
       {
@@ -6933,7 +6957,7 @@
         "y": 26,
         "areaId": "marble-gallery",
         "areaName": "Marble Gallery",
-        "howToFind": "Under a locked floor (Library card) — use the Jewel of Open relic to unlock the floor and drop down to it."
+        "howToFind": "Under a locked floor — use the Jewel of Open relic to unlock the floor and drop down to it"
       },
       {
         "roomId": "N-18-22",
@@ -6942,7 +6966,7 @@
         "y": 22,
         "areaId": "colosseum",
         "areaName": "Colosseum",
-        "howToFind": ""
+        "howToFind": "At the far right end of the lower dark passage"
       },
       {
         "roomId": "N-41-51",
@@ -6951,7 +6975,7 @@
         "y": 51,
         "areaId": "catacombs",
         "areaName": "Catacombs",
-        "howToFind": "Breakable left wall (Library card) — smash the left wall to reveal what is hidden behind it."
+        "howToFind": "Smash the left wall"
       },
       {
         "roomId": "I-24-55",
@@ -6960,7 +6984,7 @@
         "y": 55,
         "areaId": "reverse-keep",
         "areaName": "Reverse Keep",
-        "howToFind": ""
+        "howToFind": "On the floor left of center"
       },
       {
         "roomId": "I-14-43",
@@ -6978,7 +7002,7 @@
         "y": 12,
         "areaId": "floating-catacombs",
         "areaName": "Floating Catacombs",
-        "howToFind": "Breakable right wall (Library card) — break the right wall to reveal what is hidden behind it."
+        "howToFind": "Break the right wall"
       },
       {
         "roomId": "I-37-29",
@@ -6987,16 +7011,16 @@
         "y": 29,
         "areaId": "black-marble-gallery",
         "areaName": "Black Marble Gallery",
-        "howToFind": "Between the spike traps (Library card) — the item sits in the gap between the traps; pass the spikes carefully (Spike Breaker helps)."
+        "howToFind": "Between the spike traps"
       },
       {
-        "roomId": "I-32-27",
+        "roomId": "I-28-28",
         "castle": "inverted",
-        "x": 32,
-        "y": 27,
+        "x": 28,
+        "y": 28,
         "areaId": "soul-prison",
         "areaName": "Soul Prison",
-        "howToFind": "In Soul Prison corridor item holder."
+        "howToFind": "In an item holder in the Soul Prison tower"
       }
     ],
     "droppedBy": []
@@ -7044,7 +7068,7 @@
         "y": 18,
         "areaId": "long-library",
         "areaName": "Long Library",
-        "howToFind": "Fly up to room"
+        "howToFind": "Use Form of Bat to reach this room"
       },
       {
         "roomId": "N-30-23",
@@ -7053,7 +7077,7 @@
         "y": 23,
         "areaId": "marble-gallery",
         "areaName": "Marble Gallery",
-        "howToFind": "High above the central clock (Potion) — fly up from the clock room in Bat form to reach this ledge."
+        "howToFind": "High above the central clock — use Form of Bat to fly up from the clock room to this ledge"
       },
       {
         "roomId": "I-33-25",
@@ -7062,7 +7086,7 @@
         "y": 25,
         "areaId": "reverse-caverns",
         "areaName": "Reverse Caverns",
-        "howToFind": "In water, use gravity boots to enter"
+        "howToFind": "In water, use Gravity Boots to enter"
       },
       {
         "roomId": "I-38-32",
@@ -7071,7 +7095,7 @@
         "y": 32,
         "areaId": "black-marble-gallery",
         "areaName": "Black Marble Gallery",
-        "howToFind": ""
+        "howToFind": "Upper center, three rooms above the Gorgon room"
       }
     ],
     "droppedBy": [
@@ -7094,7 +7118,7 @@
   },
   {
     "id": "item-high-potion",
-    "name": "High potion",
+    "name": "High Potion",
     "category": "Item",
     "subType": "Medicine",
     "price": "$2,000",
@@ -7108,7 +7132,7 @@
         "y": 57,
         "areaId": "reverse-keep",
         "areaName": "Reverse Keep",
-        "howToFind": ""
+        "howToFind": "On a ledge at the left side lower down the tower shaft"
       },
       {
         "roomId": "I-2-40",
@@ -7126,7 +7150,7 @@
         "y": 23,
         "areaId": "reverse-entrance",
         "areaName": "Reverse Entrance",
-        "howToFind": "At the top of the stairs (High potion) — break the end of the stairs near the ceiling to reveal what is hidden there."
+        "howToFind": "Break the end of the stairs near the ceiling"
       },
       {
         "roomId": "I-48-30",
@@ -7135,7 +7159,7 @@
         "y": 30,
         "areaId": "necromancy-laboratory",
         "areaName": "Necromancy Laboratory",
-        "howToFind": "On a table mounted on the ceiling (High potion) — reach it from above, through the ceiling; the item sits on a ceiling-mounted table."
+        "howToFind": "On a table on the ceiling"
       },
       {
         "roomId": "I-31-41",
@@ -7144,7 +7168,7 @@
         "y": 41,
         "areaId": "death-wings-lair",
         "areaName": "Death Wing's Lair",
-        "howToFind": "In vase"
+        "howToFind": "In vase in a hidden room behind a breakable wall"
       }
     ],
     "droppedBy": [
@@ -7180,7 +7204,7 @@
         "y": 22,
         "areaId": "reverse-caverns",
         "areaName": "Reverse Caverns",
-        "howToFind": ""
+        "howToFind": "Bottom-right corner on floor"
       },
       {
         "roomId": "I-22-12",
@@ -7189,14 +7213,14 @@
         "y": 12,
         "areaId": "floating-catacombs",
         "areaName": "Floating Catacombs",
-        "howToFind": ""
+        "howToFind": "Floating at the right end, just before the secret wall"
       }
     ],
     "droppedBy": []
   },
   {
     "id": "item-manna-prism",
-    "name": "Manna prism",
+    "name": "Manna Prism",
     "category": "Item",
     "subType": "Medicine",
     "price": "$4,000",
@@ -7210,13 +7234,13 @@
         "y": 20,
         "areaId": "olroxs-quarters",
         "areaName": "Olrox's Quarters",
-        "howToFind": "In vase, use bat to fly to this ledge"
+        "howToFind": "In vase, use Form of Bat to fly to this ledge, or Super Jump up to it with the Gravity Boots"
       },
       {
-        "roomId": "I-21-21",
+        "roomId": "I-21-22",
         "castle": "inverted",
         "x": 21,
-        "y": 21,
+        "y": 22,
         "areaId": "reverse-caverns",
         "areaName": "Reverse Caverns",
         "howToFind": "On a ledge, hard to see"
@@ -7228,7 +7252,7 @@
         "y": 28,
         "areaId": "necromancy-laboratory",
         "areaName": "Necromancy Laboratory",
-        "howToFind": "On a table mounted on the ceiling (Manna prism) — reach it from above, through the ceiling; the item sits on a ceiling-mounted table."
+        "howToFind": "On a table on the ceiling"
       },
       {
         "roomId": "I-28-46",
@@ -7246,7 +7270,7 @@
         "y": 51,
         "areaId": "anti-chapel",
         "areaName": "Anti-Chapel",
-        "howToFind": ""
+        "howToFind": "Bottom of tower, center"
       }
     ],
     "droppedBy": [
@@ -7297,7 +7321,7 @@
         "y": 45,
         "areaId": "death-wings-lair",
         "areaName": "Death Wing's Lair",
-        "howToFind": "Destroy the right side of the floor in the previous room to drop down to Heart Refresh."
+        "howToFind": "Destroy the right side of the floor in the previous room to drop down into this hidden room"
       },
       {
         "roomId": "I-30-36",
@@ -7306,7 +7330,7 @@
         "y": 36,
         "areaId": "black-marble-gallery",
         "areaName": "Black Marble Gallery",
-        "howToFind": ""
+        "howToFind": "Return to the central clock with all five Vlad relics to open this room"
       }
     ],
     "droppedBy": [
@@ -7352,7 +7376,7 @@
         "y": 18,
         "areaId": "long-library",
         "areaName": "Long Library",
-        "howToFind": "Fly up to room"
+        "howToFind": "Use Form of Bat to reach this room"
       },
       {
         "roomId": "I-61-25",
@@ -7361,7 +7385,7 @@
         "y": 25,
         "areaId": "reverse-entrance",
         "areaName": "Reverse Entrance",
-        "howToFind": ""
+        "howToFind": "Near bottom, right part of the far-right large room, right of the Hammer"
       },
       {
         "roomId": "I-38-34",
@@ -7370,7 +7394,7 @@
         "y": 34,
         "areaId": "black-marble-gallery",
         "areaName": "Black Marble Gallery",
-        "howToFind": ""
+        "howToFind": "Upper center, one room above the Gorgon room"
       }
     ],
     "droppedBy": [
@@ -7465,13 +7489,13 @@
     "version": "PS1",
     "locations": [
       {
-        "roomId": "N-26-30",
+        "roomId": "N-26-31",
         "castle": "normal",
         "x": 26,
-        "y": 30,
+        "y": 31,
         "areaId": "marble-gallery",
         "areaName": "Marble Gallery",
-        "howToFind": "Fly up to alcove under stairs"
+        "howToFind": "Use Form of Bat to reach the alcove under the stairs"
       },
       {
         "roomId": "N-30-23",
@@ -7480,7 +7504,7 @@
         "y": 23,
         "areaId": "marble-gallery",
         "areaName": "Marble Gallery",
-        "howToFind": "High above the central clock (Hammer) — fly up from the clock room in Bat form to reach this ledge."
+        "howToFind": "High above the central clock — use Form of Bat to fly up from the clock room to this ledge"
       },
       {
         "roomId": "I-4-36",
@@ -7489,7 +7513,7 @@
         "y": 36,
         "areaId": "reverse-outer-wall",
         "areaName": "Reverse Outer Wall",
-        "howToFind": "Use mist to pass through grate"
+        "howToFind": "Use Form of Mist to pass through the grate"
       },
       {
         "roomId": "I-60-25",
@@ -7498,7 +7522,7 @@
         "y": 25,
         "areaId": "reverse-entrance",
         "areaName": "Reverse Entrance",
-        "howToFind": ""
+        "howToFind": "Near bottom, left part of the far-right large room"
       }
     ],
     "droppedBy": [
@@ -7516,7 +7540,7 @@
   },
   {
     "id": "item-life-apple",
-    "name": "Life apple",
+    "name": "Life Apple",
     "category": "Item",
     "subType": "Medicine",
     "price": "",
@@ -7530,7 +7554,7 @@
         "y": 41,
         "areaId": "entrance",
         "areaName": "Entrance",
-        "howToFind": "Through the rock passage (Life apple) — pass through the rock right-to-left in Wolf form, then back left-to-right as a Bat."
+        "howToFind": "Through the rock passage — use Form of Wolf one way and Form of Bat on the way back"
       },
       {
         "roomId": "N-30-23",
@@ -7539,7 +7563,7 @@
         "y": 23,
         "areaId": "marble-gallery",
         "areaName": "Marble Gallery",
-        "howToFind": "High above the central clock (Life apple) — fly up from the clock room in Bat form to reach this ledge."
+        "howToFind": "High above the central clock — use Form of Bat to fly up from the clock room to this ledge"
       },
       {
         "roomId": "I-14-49",
@@ -7557,7 +7581,7 @@
         "y": 22,
         "areaId": "cave",
         "areaName": "Cave",
-        "howToFind": "Break the top-right wall of the previous room to enter this hidden room (Life apple)."
+        "howToFind": "Break the top-right wall of the previous room to enter this hidden room"
       }
     ],
     "droppedBy": [
@@ -7570,11 +7594,11 @@
   },
   {
     "id": "item-attack-potion",
-    "name": "Attack potion",
+    "name": "Attack Potion",
     "category": "Item",
     "subType": "Medicine",
     "price": "",
-    "notes": "Offence-up (ATT +20)",
+    "notes": "Offense-up (ATT +20)",
     "version": "PS1",
     "locations": [
       {
@@ -7584,7 +7608,7 @@
         "y": 26,
         "areaId": "marble-gallery",
         "areaName": "Marble Gallery",
-        "howToFind": "Under a locked floor (Attack potion) — use the Jewel of Open relic to unlock the floor and drop down to it."
+        "howToFind": "Under a locked floor — use the Jewel of Open relic to unlock the floor and drop down to it"
       },
       {
         "roomId": "I-37-13",
@@ -7600,11 +7624,11 @@
   },
   {
     "id": "item-shield-potion",
-    "name": "Shield potion",
+    "name": "Shield Potion",
     "category": "Item",
     "subType": "Medicine",
     "price": "",
-    "notes": "Defence-up (DEF +20)",
+    "notes": "Defense-up (DEF +20)",
     "version": "PS1",
     "locations": [
       {
@@ -7623,7 +7647,7 @@
         "y": 40,
         "areaId": "reverse-outer-wall",
         "areaName": "Reverse Outer Wall",
-        "howToFind": ""
+        "howToFind": "Center, between the shaft and the boss room"
       },
       {
         "roomId": "I-37-13",
@@ -7635,10 +7659,10 @@
         "howToFind": "In vase"
       },
       {
-        "roomId": "I-28-44",
+        "roomId": "I-28-43",
         "castle": "inverted",
         "x": 28,
-        "y": 44,
+        "y": 43,
         "areaId": "death-wings-lair",
         "areaName": "Death Wing's Lair",
         "howToFind": "In vase"
@@ -7654,7 +7678,7 @@
   },
   {
     "id": "item-str-potion",
-    "name": "Str. potion",
+    "name": "Strength Potion",
     "category": "Item",
     "subType": "Medicine",
     "price": "",
@@ -7668,7 +7692,7 @@
         "y": 28,
         "areaId": "marble-gallery",
         "areaName": "Marble Gallery",
-        "howToFind": "Fly up to alcove under stairs"
+        "howToFind": "Use Form of Bat to reach the alcove under the stairs"
       },
       {
         "roomId": "N-15-13",
@@ -7699,7 +7723,7 @@
   },
   {
     "id": "item-smart-potion",
-    "name": "Smart potion",
+    "name": "Smart Potion",
     "category": "Item",
     "subType": "Medicine",
     "price": "",
@@ -7735,11 +7759,11 @@
   },
   {
     "id": "item-luck-potion",
-    "name": "Luck potion",
+    "name": "Luck Potion",
     "category": "Item",
     "subType": "Medicine",
     "price": "",
-    "notes": "Lucky-up (LCK +20)",
+    "notes": "Luck boost (LCK +20)",
     "version": "PS1",
     "locations": [
       {
@@ -7749,7 +7773,7 @@
         "y": 17,
         "areaId": "olroxs-quarters",
         "areaName": "Olrox's Quarters",
-        "howToFind": "In vase, use bat to fly to this ledge"
+        "howToFind": "In vase, use Form of Bat to fly to this ledge, or Super Jump up to it with the Gravity Boots"
       },
       {
         "roomId": "I-2-39",
@@ -7785,7 +7809,7 @@
   },
   {
     "id": "item-resist-holy",
-    "name": "Resist holy",
+    "name": "Resist Holy",
     "category": "Item",
     "subType": "Medicine",
     "price": "",
@@ -7808,14 +7832,14 @@
         "y": 38,
         "areaId": "black-marble-gallery",
         "areaName": "Black Marble Gallery",
-        "howToFind": "Opened by the Clock (Resist holy) — use the Clock sub-weapon at the central clock to open this room."
+        "howToFind": "Use the Clock sub-weapon at the central clock to open this room"
       }
     ],
     "droppedBy": []
   },
   {
     "id": "item-resist-dark",
-    "name": "Resist dark",
+    "name": "Resist Dark",
     "category": "Item",
     "subType": "Medicine",
     "price": "",
@@ -7838,7 +7862,7 @@
         "y": 27,
         "areaId": "necromancy-laboratory",
         "areaName": "Necromancy Laboratory",
-        "howToFind": "On a table mounted on the ceiling (Resist dark) — reach it from above, through the ceiling; the item sits on a ceiling-mounted table."
+        "howToFind": "On a table on the ceiling"
       },
       {
         "roomId": "I-29-38",
@@ -7847,7 +7871,7 @@
         "y": 38,
         "areaId": "black-marble-gallery",
         "areaName": "Black Marble Gallery",
-        "howToFind": "Opened by the Clock (Resist dark) — use the Clock sub-weapon at the central clock to open this room."
+        "howToFind": "Use the Clock sub-weapon at the central clock to open this room"
       }
     ],
     "droppedBy": [
@@ -7865,7 +7889,7 @@
   },
   {
     "id": "item-resist-fire",
-    "name": "Resist fire",
+    "name": "Resist Fire",
     "category": "Item",
     "subType": "Medicine",
     "price": "",
@@ -7879,7 +7903,7 @@
         "y": 19,
         "areaId": "olroxs-quarters",
         "areaName": "Olrox's Quarters",
-        "howToFind": "In vase, use bat to fly to this ledge"
+        "howToFind": "In vase, use Form of Bat to fly to this ledge, or Super Jump up to it with the Gravity Boots"
       },
       {
         "roomId": "I-25-57",
@@ -7888,7 +7912,7 @@
         "y": 57,
         "areaId": "reverse-keep",
         "areaName": "Reverse Keep",
-        "howToFind": ""
+        "howToFind": "On a window ledge on the right side below the Resist Thunder"
       },
       {
         "roomId": "I-11-45",
@@ -7897,12 +7921,12 @@
         "y": 45,
         "areaId": "forbidden-library",
         "areaName": "Forbidden Library",
-        "howToFind": ""
+        "howToFind": "Left of three in a row at right"
       },
       {
-        "roomId": "I-14-13",
+        "roomId": "I-15-13",
         "castle": "inverted",
-        "x": 14,
+        "x": 15,
         "y": 13,
         "areaId": "floating-catacombs",
         "areaName": "Floating Catacombs",
@@ -7915,7 +7939,7 @@
         "y": 38,
         "areaId": "black-marble-gallery",
         "areaName": "Black Marble Gallery",
-        "howToFind": "Opened by the Clock (Resist fire) — use the Clock sub-weapon at the central clock to open this room."
+        "howToFind": "Use the Clock sub-weapon at the central clock to open this room"
       }
     ],
     "droppedBy": [
@@ -7928,7 +7952,7 @@
   },
   {
     "id": "item-resist-thunder",
-    "name": "Resist thunder",
+    "name": "Resist Thunder",
     "category": "Item",
     "subType": "Medicine",
     "price": "",
@@ -7951,12 +7975,12 @@
         "y": 56,
         "areaId": "reverse-keep",
         "areaName": "Reverse Keep",
-        "howToFind": ""
+        "howToFind": "On a window ledge at the top right of the tower shaft"
       },
       {
-        "roomId": "I-14-13",
+        "roomId": "I-15-13",
         "castle": "inverted",
-        "x": 14,
+        "x": 15,
         "y": 13,
         "areaId": "floating-catacombs",
         "areaName": "Floating Catacombs",
@@ -7969,14 +7993,14 @@
         "y": 38,
         "areaId": "black-marble-gallery",
         "areaName": "Black Marble Gallery",
-        "howToFind": "Opened by the Clock (Resist thunder) — use the Clock sub-weapon at the central clock to open this room."
+        "howToFind": "Use the Clock sub-weapon at the central clock to open this room"
       }
     ],
     "droppedBy": []
   },
   {
     "id": "item-resist-ice",
-    "name": "Resist ice",
+    "name": "Resist Ice",
     "category": "Item",
     "subType": "Medicine",
     "price": "",
@@ -7990,7 +8014,7 @@
         "y": 39,
         "areaId": "underground-caverns",
         "areaName": "Underground Caverns",
-        "howToFind": "In water, defeat Scylla to obtain safely"
+        "howToFind": "In water — defeat Scylla first to collect it safely"
       },
       {
         "roomId": "I-24-57",
@@ -7999,7 +8023,7 @@
         "y": 57,
         "areaId": "reverse-keep",
         "areaName": "Reverse Keep",
-        "howToFind": ""
+        "howToFind": "On a window ledge in the middle of the tower shaft"
       },
       {
         "roomId": "I-11-45",
@@ -8008,7 +8032,7 @@
         "y": 45,
         "areaId": "forbidden-library",
         "areaName": "Forbidden Library",
-        "howToFind": ""
+        "howToFind": "Middle of three in a row at right"
       }
     ],
     "droppedBy": [
@@ -8021,7 +8045,7 @@
   },
   {
     "id": "item-resist-stone",
-    "name": "Resist stone",
+    "name": "Resist Stone",
     "category": "Item",
     "subType": "Medicine",
     "price": "",
@@ -8029,9 +8053,9 @@
     "version": "PS1",
     "locations": [
       {
-        "roomId": "N-34-6",
+        "roomId": "N-35-6",
         "castle": "normal",
-        "x": 34,
+        "x": 35,
         "y": 6,
         "areaId": "castle-keep",
         "areaName": "Castle Keep",
@@ -8044,7 +8068,7 @@
         "y": 56,
         "areaId": "reverse-keep",
         "areaName": "Reverse Keep",
-        "howToFind": ""
+        "howToFind": "On a window ledge in the upper center of the tower shaft"
       },
       {
         "roomId": "I-11-45",
@@ -8053,7 +8077,7 @@
         "y": 45,
         "areaId": "forbidden-library",
         "areaName": "Forbidden Library",
-        "howToFind": ""
+        "howToFind": "Right of three in a row at right"
       }
     ],
     "droppedBy": [
@@ -8066,6 +8090,11 @@
         "enemyId": "enemy-medusa-head-yellow",
         "enemyName": "Medusa Head (Yellow)",
         "slot": "common"
+      },
+      {
+        "enemyId": "enemy-gargoyle-lv25",
+        "enemyName": "Gargoyle (Lv.25)",
+        "slot": "rare"
       }
     ]
   },
@@ -8075,7 +8104,7 @@
     "category": "Relic",
     "subType": "Relic",
     "price": "",
-    "notes": "Transform into Bat. Bat flight opens the castle to exploration, but being hit in Bat form reverts Alucard to human form and he drops; the Bat starts with no defence and only becomes formidable with Bat relics and the Bat familiar, all for MP.",
+    "notes": "Use Form of Bat. It opens the castle to exploration, but a hit makes Alucard revert to human form and fall. Form of Bat costs MP and offers no defense at first. It becomes powerful only with the Bat relics and the Bat familiar.",
     "version": "PS1",
     "locations": [
       {
@@ -8085,7 +8114,7 @@
         "y": 21,
         "areaId": "long-library",
         "areaName": "Long Library",
-        "howToFind": "Use mist to pass through grate"
+        "howToFind": "Use Form of Mist to pass through grate"
       }
     ],
     "droppedBy": []
@@ -8096,7 +8125,7 @@
     "category": "Relic",
     "subType": "Relic",
     "price": "",
-    "notes": "Shoot fireballs as Bat. Bat-form fireballs rate base ATT 10 Fire damage and cost 10 MP each.",
+    "notes": "Use Form of Bat to shoot fireballs. They deal Fire damage (base ATT 10) and cost 10 MP each.",
     "version": "PS1",
     "locations": [
       {
@@ -8106,7 +8135,7 @@
         "y": 11,
         "areaId": "clock-tower",
         "areaName": "Clock Tower",
-        "howToFind": "Fly up to room"
+        "howToFind": "Use Form of Bat to reach this room"
       }
     ],
     "droppedBy": []
@@ -8117,7 +8146,7 @@
     "category": "Relic",
     "subType": "Relic",
     "price": "",
-    "notes": "Use radar as Bat",
+    "notes": "Use Form of Bat to scan with radar",
     "version": "PS1",
     "locations": [
       {
@@ -8127,7 +8156,7 @@
         "y": 16,
         "areaId": "olroxs-quarters",
         "areaName": "Olrox's Quarters",
-        "howToFind": ""
+        "howToFind": "Through top-left exit from Olrox's room"
       }
     ],
     "droppedBy": []
@@ -8138,7 +8167,7 @@
     "category": "Relic",
     "subType": "Relic",
     "price": "",
-    "notes": "Attack with radar waves. The Bat's radar becomes an attack rated base ATT 10 HIT damage, costing 2 MP.",
+    "notes": "Use Form of Bat to attack with radar waves (base ATT 10 HIT damage, 2 MP).",
     "version": "PS1",
     "locations": [
       {
@@ -8148,7 +8177,7 @@
         "y": 22,
         "areaId": "reverse-caverns",
         "areaName": "Reverse Caverns",
-        "howToFind": ""
+        "howToFind": "Center of far-left dead-end room"
       }
     ],
     "droppedBy": []
@@ -8159,7 +8188,7 @@
     "category": "Relic",
     "subType": "Relic",
     "price": "",
-    "notes": "Transform into Wolf. The wolf runs by double-tapping forward and bites for base ATT 10 CUT damage; the few spots only the wolf can reach can equally be handled by Leap Stone or Bat form.",
+    "notes": "Use Form of Wolf. Double-tap forward to run. Bites deal base ATT 10 CUT damage; the few spots only the wolf can reach can equally be handled by Leap Stone or Form of Bat.",
     "version": "PS1",
     "locations": [
       {
@@ -8180,7 +8209,7 @@
     "category": "Relic",
     "subType": "Relic",
     "price": "",
-    "notes": "Run swiftly as Wolf. Running as a wolf becomes a damaging dash straight through enemies (base ATT 50, HIT damage); the Wolf Charge spell matches that damage while this relic is owned.",
+    "notes": "Use Form of Wolf to dash straight through enemies and damage them (base ATT 50, HIT damage); the Wolf Charge spell matches that damage while this relic is owned.",
     "version": "PS1",
     "locations": [
       {
@@ -8190,7 +8219,7 @@
         "y": 38,
         "areaId": "entrance",
         "areaName": "Entrance",
-        "howToFind": "Fly up to room"
+        "howToFind": "Use Form of Bat to reach this room"
       }
     ],
     "droppedBy": []
@@ -8201,7 +8230,7 @@
     "category": "Relic",
     "subType": "Relic",
     "price": "",
-    "notes": "Special move as Wolf. Unlocks the Wolf Charge spell with no dash build-up; with Power of Wolf owned, holding forward keeps the dash going indefinitely.",
+    "notes": "Unlocks Wolf Charge. Use Form of Wolf to cast it without a running start. With Power of Wolf, hold forward to keep dashing indefinitely.",
     "version": "PS1",
     "locations": [
       {
@@ -8211,7 +8240,7 @@
         "y": 33,
         "areaId": "alchemy-laboratory",
         "areaName": "Alchemy Laboratory",
-        "howToFind": "Fly up to room"
+        "howToFind": "Use Form of Bat to reach this room"
       }
     ],
     "droppedBy": []
@@ -8222,7 +8251,7 @@
     "category": "Relic",
     "subType": "Relic",
     "price": "",
-    "notes": "Transform into Mist. Mist form lasts only briefly until Power of Mist is found; as mist Alucard cannot be hurt, can slip through grates, and can stretch a jump a little.",
+    "notes": "Use Form of Mist. It lasts only briefly until Power of Mist is found; in Form of Mist, Alucard cannot be hurt, can slip through grates, and can stretch a jump a little.",
     "version": "PS1",
     "locations": [
       {
@@ -8232,7 +8261,7 @@
         "y": 22,
         "areaId": "colosseum",
         "areaName": "Colosseum",
-        "howToFind": "Form of Mist — after defeating the Minotaur and Werewolf, leap over the gap to reach it."
+        "howToFind": "Defeat the Minotaur and Werewolf, then leap over the gap to reach it"
       }
     ],
     "droppedBy": []
@@ -8243,7 +8272,7 @@
     "category": "Relic",
     "subType": "Relic",
     "price": "",
-    "notes": "Extends Mist transform time. Alucard can stay in mist form for as long as his MP lasts, crossing hazardous rooms without reverting and falling.",
+    "notes": "Extends the duration of Form of Mist. Alucard can stay in Form of Mist for as long as his MP lasts, crossing hazardous rooms without reverting and falling.",
     "version": "PS1",
     "locations": [
       {
@@ -8253,7 +8282,7 @@
         "y": 9,
         "areaId": "castle-keep",
         "areaName": "Castle Keep",
-        "howToFind": "Fly to ledge"
+        "howToFind": "Use Form of Bat to reach the ledge"
       }
     ],
     "droppedBy": []
@@ -8264,7 +8293,7 @@
     "category": "Relic",
     "subType": "Relic",
     "price": "",
-    "notes": "Transform into poisonous cloud. In this mist form, a damaging poison cloud hits repeatedly (base ATT 20 Poison) while Alucard stays invincible, at the cost of continuing MP drain.",
+    "notes": "Use Form of Mist to become a poisonous cloud that hits repeatedly (base ATT 20 Poison) while Alucard stays invincible, at the cost of continuing MP drain.",
     "version": "PS1",
     "locations": [
       {
@@ -8274,7 +8303,7 @@
         "y": 13,
         "areaId": "floating-catacombs",
         "areaName": "Floating Catacombs",
-        "howToFind": ""
+        "howToFind": "Floating at the left end"
       }
     ],
     "droppedBy": []
@@ -8295,7 +8324,7 @@
         "y": 36,
         "areaId": "entrance",
         "areaName": "Entrance",
-        "howToFind": ""
+        "howToFind": "Floating in the center of the top floor"
       }
     ],
     "droppedBy": []
@@ -8316,7 +8345,7 @@
         "y": 31,
         "areaId": "marble-gallery",
         "areaName": "Marble Gallery",
-        "howToFind": ""
+        "howToFind": "On the floor at the bottom left"
       }
     ],
     "droppedBy": []
@@ -8327,7 +8356,7 @@
     "category": "Relic",
     "subType": "Relic",
     "price": "",
-    "notes": "Wearer can jump high. Press Down, then Up and Jump for a super jump (5 MP each) that climbs very high, sticks briefly to a ceiling, and can be chained into repeated super jumps; holding diagonally Up midair angles the jump. Flight is needed to reach the boots, so they open no new areas.",
+    "notes": "Press Down, then Up and Jump to super jump (5 MP each). Alucard leaps high and clings briefly to the ceiling. You can chain super jumps or hold diagonally up in midair to angle the jump. Flight is needed to reach the boots, so they open no new areas.",
     "version": "PS1",
     "locations": [
       {
@@ -8337,7 +8366,7 @@
         "y": 23,
         "areaId": "marble-gallery",
         "areaName": "Marble Gallery",
-        "howToFind": "High above the central clock (Gravity Boots) — fly up from the clock room in Bat form to reach this ledge."
+        "howToFind": "High above the central clock — use Form of Bat to fly up from the clock room to this ledge"
       }
     ],
     "droppedBy": []
@@ -8348,17 +8377,17 @@
     "category": "Relic",
     "subType": "Relic",
     "price": "",
-    "notes": "Wearer can do double jump. Beyond the double jump, pressing Down and Jump in midair performs a stomp (as weak as an Empty Hand blow, even diagonally) that grants another jump when it connects.",
+    "notes": "Lets Alucard double jump. Pressing Down and Jump in midair performs a stomp (as weak as an Empty Hand blow, even diagonally) that grants another jump when it connects.",
     "version": "PS1",
     "locations": [
       {
-        "roomId": "N-31-11",
+        "roomId": "N-31-12",
         "castle": "normal",
         "x": 31,
-        "y": 11,
+        "y": 12,
         "areaId": "castle-keep",
         "areaName": "Castle Keep",
-        "howToFind": ""
+        "howToFind": "Floating orb overhead center"
       }
     ],
     "droppedBy": []
@@ -8400,7 +8429,7 @@
         "y": 18,
         "areaId": "long-library",
         "areaName": "Long Library",
-        "howToFind": ""
+        "howToFind": "Far east end of upper floor, in alcove guarded by Magic Tomes"
       }
     ],
     "droppedBy": []
@@ -8410,7 +8439,7 @@
     "name": "Jewel of Open",
     "category": "Relic",
     "subType": "Relic",
-    "price": "",
+    "price": "$500",
     "notes": "Can open locked blue doors",
     "version": "PS1",
     "locations": [
@@ -8432,7 +8461,7 @@
     "category": "Relic",
     "subType": "Relic",
     "price": "",
-    "notes": "Summons the oarsman. Once obtained, the ferryman also waits at the right-hand ferry route, not only the left one.",
+    "notes": "Summons the ferryman to the right dock as well as the left.",
     "version": "PS1",
     "locations": [
       {
@@ -8453,7 +8482,7 @@
     "category": "Relic",
     "subType": "Relic",
     "price": "",
-    "notes": "Summons \"Bat\" familiar. The Bat familiar follows Alucard and shoots fire whenever he does while in Bat form, and higher familiar levels add still more Bats in that form; its basic swoop has base ATT 5 HIT damage.",
+    "notes": "Summons \"Bat\" familiar. The Bat familiar follows Alucard and shoots fire whenever he does while in Form of Bat, and higher familiar levels add still more Bats in that form; its basic swoop has base ATT 5 HIT damage.",
     "version": "PS1",
     "locations": [
       {
@@ -8463,7 +8492,7 @@
         "y": 27,
         "areaId": "alchemy-laboratory",
         "areaName": "Alchemy Laboratory",
-        "howToFind": "Fly up to room"
+        "howToFind": "Use Form of Bat to reach this room"
       }
     ],
     "droppedBy": []
@@ -8474,7 +8503,7 @@
     "category": "Relic",
     "subType": "Relic",
     "price": "",
-    "notes": "Summons \"Ghost\" familiar. The Ghost familiar casts Soul Steal from level 70 and departs while Alucard is a Bat, returning when he reverts; before that its basic attack rates base ATT 5 HIT damage.",
+    "notes": "Summons \"Ghost\" familiar. The Ghost familiar casts Soul Steal from level 70 and departs when you use Form of Bat, returning when Alucard reverts; before that its basic attack rates base ATT 5 HIT damage.",
     "version": "PS1",
     "locations": [
       {
@@ -8484,7 +8513,7 @@
         "y": 7,
         "areaId": "castle-keep",
         "areaName": "Castle Keep",
-        "howToFind": "Fly up to room"
+        "howToFind": "Use Form of Bat to reach this room"
       }
     ],
     "droppedBy": []
@@ -8495,7 +8524,7 @@
     "category": "Relic",
     "subType": "Relic",
     "price": "",
-    "notes": "Summons \"Faerie\" familiar. The Faerie familiar heals instead of attacking: it alone uses the Life apple and Hammer medicines, also applies potions and status cures as needed, and points out hidden passages, though it may waste items on needless healing.",
+    "notes": "Summons \"Faerie\" familiar. The Faerie familiar heals instead of attacking: it alone uses Life Apple and Hammer, also applies potions and status cures as needed, and points out hidden passages, though it may waste items on needless healing.",
     "version": "PS1",
     "locations": [
       {
@@ -8505,7 +8534,7 @@
         "y": 18,
         "areaId": "long-library",
         "areaName": "Long Library",
-        "howToFind": "Fly up to room"
+        "howToFind": "Use Form of Bat to reach this room"
       }
     ],
     "droppedBy": []
@@ -8526,7 +8555,7 @@
         "y": 44,
         "areaId": "abandoned-mine",
         "areaName": "Abandoned Mine",
-        "howToFind": ""
+        "howToFind": "Floating orb at left end of tunnel"
       }
     ],
     "droppedBy": []
@@ -8537,7 +8566,7 @@
     "category": "Relic",
     "subType": "Relic",
     "price": "",
-    "notes": "Summons \"Sword\" familiar. The Sword familiar does nothing but attack (base ATT 5, rising to homing attacks of ATT 10 from level 70, both CUT damage); from level 50 Alucard can wield it two-handed with ATT equal to its level, and using it enables the Sword Brothers spell.",
+    "notes": "Summons \"Sword\" familiar. The Sword Familiar does nothing but attack (base ATT 5, rising to homing attacks of ATT 10 from level 70, both CUT damage); from level 50 Alucard can wield it two-handed with ATT equal to its level, and using it enables the Sword Brothers spell.",
     "version": "PS1",
     "locations": [
       {
@@ -8547,7 +8576,7 @@
         "y": 18,
         "areaId": "olroxs-quarters",
         "areaName": "Olrox's Quarters",
-        "howToFind": "SOTN Ultimate (JP/Saturn/PSP placement): Replaces US Garnet in Olrox's Quarters."
+        "howToFind": "SOTN Ultimate (JP/Saturn/PSP placement): Replaces US Garnet in Olrox's Quarters"
       }
     ],
     "droppedBy": []
@@ -8583,9 +8612,9 @@
     "version": "PS1",
     "locations": [
       {
-        "roomId": "I-5-40",
+        "roomId": "I-6-40",
         "castle": "inverted",
-        "x": 5,
+        "x": 6,
         "y": 40,
         "areaId": "reverse-outer-wall",
         "areaName": "Reverse Outer Wall",
@@ -8604,9 +8633,9 @@
     "version": "PS1",
     "locations": [
       {
-        "roomId": "I-43-47",
+        "roomId": "I-44-47",
         "castle": "inverted",
-        "x": 43,
+        "x": 44,
         "y": 47,
         "areaId": "death-wings-lair",
         "areaName": "Death Wing's Lair",
@@ -8666,7 +8695,7 @@
     "att": null,
     "element": "",
     "specials": "←↖↑↗→ + attack",
-    "notes": "Heal HP by shedding blood. Healing comes from contact with an enemy's blood, usually by striking a nearby bleeding foe; enemies that do not bleed, and Alucard's own blood, give no healing.",
+    "notes": "Recover HP by touching an enemy's blood, usually by striking a nearby bleeding foe; enemies that do not bleed, and Alucard's own blood, give no healing.",
     "version": "PS1",
     "locations": [],
     "droppedBy": []
@@ -8708,7 +8737,7 @@
     "att": 30,
     "element": "CUT",
     "specials": "↓↘→ + attack",
-    "notes": "Powerful attack by Wolf. Without Power of Wolf this is a plain dash; once that relic is owned it starts the damaging wolf run instantly (base ATT 50, HIT damage).",
+    "notes": "Use Form of Wolf to dash forward. Without Power of Wolf this is a plain dash; once that relic is owned it starts the damaging dash instantly (base ATT 50, HIT damage).",
     "version": "PS1",
     "locations": [],
     "droppedBy": []
@@ -8764,7 +8793,7 @@
     "att": 50,
     "element": "HIT",
     "specials": "Hold jump, ↑↖←↙↓↘→ + release jump",
-    "notes": "Powerful attack by Bat. Keep Jump held through the whole arrow sequence and let go only on the final input, staying in Bat form; the charge runs in a straight line and Alucard reverts to human form when it finishes.",
+    "notes": "Use Form of Bat to charge forward. Keep Jump held through the whole arrow sequence and let go only on the final input, staying in Form of Bat; the charge runs in a straight line and Alucard reverts to human form when it finishes.",
     "version": "PS1",
     "locations": [],
     "droppedBy": []
@@ -8942,15 +8971,6 @@
         "howToFind": "In candle / container"
       },
       {
-        "roomId": "I-12-51",
-        "castle": "inverted",
-        "x": 12,
-        "y": 51,
-        "areaId": "reverse-clock-tower",
-        "areaName": "Reverse Clock Tower",
-        "howToFind": "In candle / container"
-      },
-      {
         "roomId": "I-13-52",
         "castle": "inverted",
         "x": 13,
@@ -8966,6 +8986,42 @@
         "y": 55,
         "areaId": "reverse-keep",
         "areaName": "Reverse Keep",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "I-49-19",
+        "castle": "inverted",
+        "x": 49,
+        "y": 19,
+        "areaId": "hell-garden",
+        "areaName": "Hell Garden",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "N-14-44",
+        "castle": "normal",
+        "x": 14,
+        "y": 44,
+        "areaId": "underground-garden",
+        "areaName": "Underground Garden",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "N-22-36",
+        "castle": "normal",
+        "x": 22,
+        "y": 36,
+        "areaId": "marble-gallery",
+        "areaName": "Marble Gallery",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "N-50-11",
+        "castle": "normal",
+        "x": 50,
+        "y": 11,
+        "areaId": "clock-tower",
+        "areaName": "Clock Tower",
         "howToFind": "In candle / container"
       }
     ],
@@ -8997,15 +9053,6 @@
         "y": 14,
         "areaId": "royal-chapel",
         "areaName": "Royal Chapel",
-        "howToFind": "In candle / container"
-      },
-      {
-        "roomId": "N-25-16",
-        "castle": "normal",
-        "x": 25,
-        "y": 16,
-        "areaId": "olroxs-quarters",
-        "areaName": "Olrox's Quarters",
         "howToFind": "In candle / container"
       },
       {
@@ -9045,15 +9092,6 @@
         "howToFind": "In candle / container"
       },
       {
-        "roomId": "I-23-38",
-        "castle": "inverted",
-        "x": 23,
-        "y": 38,
-        "areaId": "black-marble-gallery",
-        "areaName": "Black Marble Gallery",
-        "howToFind": "In candle / container"
-      },
-      {
         "roomId": "I-31-40",
         "castle": "inverted",
         "x": 31,
@@ -9087,6 +9125,42 @@
         "y": 49,
         "areaId": "anti-chapel",
         "areaName": "Anti-Chapel",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "I-23-39",
+        "castle": "inverted",
+        "x": 23,
+        "y": 39,
+        "areaId": "black-marble-gallery",
+        "areaName": "Black Marble Gallery",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "I-34-27",
+        "castle": "inverted",
+        "x": 34,
+        "y": 27,
+        "areaId": "soul-prison",
+        "areaName": "Soul Prison",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "N-26-16",
+        "castle": "normal",
+        "x": 26,
+        "y": 16,
+        "areaId": "olroxs-quarters",
+        "areaName": "Olrox's Quarters",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "N-29-36",
+        "castle": "normal",
+        "x": 29,
+        "y": 36,
+        "areaId": "cursed-prison",
+        "areaName": "Cursed Prison",
         "howToFind": "In candle / container"
       }
     ],
@@ -9163,15 +9237,6 @@
         "y": 34,
         "areaId": "alchemy-laboratory",
         "areaName": "Alchemy Laboratory",
-        "howToFind": "In candle / container"
-      },
-      {
-        "roomId": "N-37-34",
-        "castle": "normal",
-        "x": 37,
-        "y": 34,
-        "areaId": "underground-caverns",
-        "areaName": "Underground Caverns",
         "howToFind": "In candle / container"
       },
       {
@@ -9262,6 +9327,51 @@
         "y": 51,
         "areaId": "reverse-clock-tower",
         "areaName": "Reverse Clock Tower",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "I-16-52",
+        "castle": "inverted",
+        "x": 16,
+        "y": 52,
+        "areaId": "reverse-clock-tower",
+        "areaName": "Reverse Clock Tower",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "I-26-30",
+        "castle": "inverted",
+        "x": 26,
+        "y": 30,
+        "areaId": "reverse-caverns",
+        "areaName": "Reverse Caverns",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "I-55-19",
+        "castle": "inverted",
+        "x": 55,
+        "y": 19,
+        "areaId": "hell-garden",
+        "areaName": "Hell Garden",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "N-37-33",
+        "castle": "normal",
+        "x": 37,
+        "y": 33,
+        "areaId": "underground-caverns",
+        "areaName": "Underground Caverns",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "N-8-44",
+        "castle": "normal",
+        "x": 8,
+        "y": 44,
+        "areaId": "underground-garden",
+        "areaName": "Underground Garden",
         "howToFind": "In candle / container"
       }
     ],
@@ -9429,6 +9539,24 @@
         "areaId": "reverse-clock-tower",
         "areaName": "Reverse Clock Tower",
         "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "I-51-19",
+        "castle": "inverted",
+        "x": 51,
+        "y": 19,
+        "areaId": "hell-garden",
+        "areaName": "Hell Garden",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "N-12-44",
+        "castle": "normal",
+        "x": 12,
+        "y": 44,
+        "areaId": "underground-garden",
+        "areaName": "Underground Garden",
+        "howToFind": "In candle / container"
       }
     ],
     "droppedBy": []
@@ -9489,15 +9617,6 @@
         "howToFind": "In candle / container"
       },
       {
-        "roomId": "I-23-13",
-        "castle": "inverted",
-        "x": 23,
-        "y": 13,
-        "areaId": "floating-catacombs",
-        "areaName": "Floating Catacombs",
-        "howToFind": "In candle / container"
-      },
-      {
         "roomId": "I-43-36",
         "castle": "inverted",
         "x": 43,
@@ -9534,21 +9653,57 @@
         "howToFind": "In candle / container"
       },
       {
-        "roomId": "I-13-50",
+        "roomId": "I-12-51",
         "castle": "inverted",
-        "x": 13,
-        "y": 50,
+        "x": 12,
+        "y": 51,
         "areaId": "reverse-clock-tower",
         "areaName": "Reverse Clock Tower",
         "howToFind": "In candle / container"
       },
       {
-        "roomId": "I-16-52",
+        "roomId": "I-13-51",
         "castle": "inverted",
-        "x": 16,
-        "y": 52,
+        "x": 13,
+        "y": 51,
         "areaId": "reverse-clock-tower",
         "areaName": "Reverse Clock Tower",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "I-23-12",
+        "castle": "inverted",
+        "x": 23,
+        "y": 12,
+        "areaId": "floating-catacombs",
+        "areaName": "Floating Catacombs",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "I-56-18",
+        "castle": "inverted",
+        "x": 56,
+        "y": 18,
+        "areaId": "hell-garden",
+        "areaName": "Hell Garden",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "N-50-12",
+        "castle": "normal",
+        "x": 50,
+        "y": 12,
+        "areaId": "clock-tower",
+        "areaName": "Clock Tower",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "N-7-45",
+        "castle": "normal",
+        "x": 7,
+        "y": 45,
+        "areaId": "underground-garden",
+        "areaName": "Underground Garden",
         "howToFind": "In candle / container"
       }
     ],
@@ -9601,15 +9756,6 @@
         "howToFind": "In candle / container"
       },
       {
-        "roomId": "N-59-26",
-        "castle": "normal",
-        "x": 59,
-        "y": 26,
-        "areaId": "outer-wall",
-        "areaName": "Outer Wall",
-        "howToFind": "In candle / container"
-      },
-      {
         "roomId": "N-8-27",
         "castle": "normal",
         "x": 8,
@@ -9652,15 +9798,6 @@
         "y": 41,
         "areaId": "abandoned-mine",
         "areaName": "Abandoned Mine",
-        "howToFind": "In candle / container"
-      },
-      {
-        "roomId": "N-31-50",
-        "castle": "normal",
-        "x": 31,
-        "y": 50,
-        "areaId": "catacombs",
-        "areaName": "Catacombs",
         "howToFind": "In candle / container"
       },
       {
@@ -9743,6 +9880,69 @@
         "areaId": "reverse-clock-tower",
         "areaName": "Reverse Clock Tower",
         "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "I-29-28",
+        "castle": "inverted",
+        "x": 29,
+        "y": 28,
+        "areaId": "soul-prison",
+        "areaName": "Soul Prison",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "I-31-22",
+        "castle": "inverted",
+        "x": 31,
+        "y": 22,
+        "areaId": "cave",
+        "areaName": "Cave",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "I-53-18",
+        "castle": "inverted",
+        "x": 53,
+        "y": 18,
+        "areaId": "hell-garden",
+        "areaName": "Hell Garden",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "N-10-45",
+        "castle": "normal",
+        "x": 10,
+        "y": 45,
+        "areaId": "underground-garden",
+        "areaName": "Underground Garden",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "N-31-49",
+        "castle": "normal",
+        "x": 31,
+        "y": 49,
+        "areaId": "catacombs",
+        "areaName": "Catacombs",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "N-34-35",
+        "castle": "normal",
+        "x": 34,
+        "y": 35,
+        "areaId": "cursed-prison",
+        "areaName": "Cursed Prison",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "N-59-25",
+        "castle": "normal",
+        "x": 59,
+        "y": 25,
+        "areaId": "marble-gallery",
+        "areaName": "Marble Gallery",
+        "howToFind": "In candle / container"
       }
     ],
     "droppedBy": [
@@ -9796,24 +9996,6 @@
         "howToFind": "In candle / container"
       },
       {
-        "roomId": "N-3-38",
-        "castle": "normal",
-        "x": 3,
-        "y": 38,
-        "areaId": "entrance",
-        "areaName": "Entrance",
-        "howToFind": "In candle / container"
-      },
-      {
-        "roomId": "I-60-24",
-        "castle": "inverted",
-        "x": 60,
-        "y": 24,
-        "areaId": "reverse-entrance",
-        "areaName": "Reverse Entrance",
-        "howToFind": "In candle / container"
-      },
-      {
         "roomId": "I-23-34",
         "castle": "inverted",
         "x": 23,
@@ -9847,6 +10029,24 @@
         "y": 55,
         "areaId": "reverse-keep",
         "areaName": "Reverse Keep",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "I-60-25",
+        "castle": "inverted",
+        "x": 60,
+        "y": 25,
+        "areaId": "reverse-entrance",
+        "areaName": "Reverse Entrance",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "N-3-39",
+        "castle": "normal",
+        "x": 3,
+        "y": 39,
+        "areaId": "entrance",
+        "areaName": "Entrance",
         "howToFind": "In candle / container"
       }
     ],
@@ -9890,15 +10090,6 @@
         "howToFind": "In candle / container"
       },
       {
-        "roomId": "N-12-41",
-        "castle": "normal",
-        "x": 12,
-        "y": 41,
-        "areaId": "entrance",
-        "areaName": "Entrance",
-        "howToFind": "In candle / container"
-      },
-      {
         "roomId": "N-36-51",
         "castle": "normal",
         "x": 36,
@@ -9914,15 +10105,6 @@
         "y": 12,
         "areaId": "floating-catacombs",
         "areaName": "Floating Catacombs",
-        "howToFind": "In candle / container"
-      },
-      {
-        "roomId": "I-50-22",
-        "castle": "inverted",
-        "x": 50,
-        "y": 22,
-        "areaId": "reverse-entrance",
-        "areaName": "Reverse Entrance",
         "howToFind": "In candle / container"
       },
       {
@@ -9959,6 +10141,51 @@
         "y": 42,
         "areaId": "forbidden-library",
         "areaName": "Forbidden Library",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "I-31-27",
+        "castle": "inverted",
+        "x": 31,
+        "y": 27,
+        "areaId": "soul-prison",
+        "areaName": "Soul Prison",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "I-51-22",
+        "castle": "inverted",
+        "x": 51,
+        "y": 22,
+        "areaId": "reverse-entrance",
+        "areaName": "Reverse Entrance",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "N-13-41",
+        "castle": "normal",
+        "x": 13,
+        "y": 41,
+        "areaId": "entrance",
+        "areaName": "Entrance",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "N-32-36",
+        "castle": "normal",
+        "x": 32,
+        "y": 36,
+        "areaId": "cursed-prison",
+        "areaName": "Cursed Prison",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "N-40-29",
+        "castle": "normal",
+        "x": 40,
+        "y": 29,
+        "areaId": "underground-caverns",
+        "areaName": "Underground Caverns",
         "howToFind": "In candle / container"
       }
     ],
@@ -10002,9 +10229,9 @@
         "howToFind": "In candle / container"
       },
       {
-        "roomId": "I-48-41",
+        "roomId": "I-49-41",
         "castle": "inverted",
-        "x": 48,
+        "x": 49,
         "y": 41,
         "areaId": "reverse-colosseum",
         "areaName": "Reverse Colosseum",
@@ -10015,7 +10242,7 @@
   },
   {
     "id": "item-life-max-up",
-    "name": "Life max up",
+    "name": "Life Max Up",
     "category": "Enhancement",
     "subType": "Vessel",
     "notes": "Permanently increases Max HP by +5.",
@@ -10028,7 +10255,7 @@
         "y": 36,
         "areaId": "alchemy-laboratory",
         "areaName": "Alchemy Laboratory",
-        "howToFind": "Breakable floor above (Life max up) — destroy the floor of the previous room to drop down into this hidden room."
+        "howToFind": "Destroy the floor of the previous room to drop down into this hidden room"
       },
       {
         "roomId": "N-9-27",
@@ -10037,7 +10264,7 @@
         "y": 27,
         "areaId": "alchemy-laboratory",
         "areaName": "Alchemy Laboratory",
-        "howToFind": "Defeat Slogra&Gaibon"
+        "howToFind": "Defeat Slogra & Gaibon"
       },
       {
         "roomId": "N-20-37",
@@ -10073,7 +10300,7 @@
         "y": 32,
         "areaId": "underground-caverns",
         "areaName": "Underground Caverns",
-        "howToFind": ""
+        "howToFind": "At the top of the stairs on the left"
       },
       {
         "roomId": "N-41-38",
@@ -10154,7 +10381,7 @@
         "y": 22,
         "areaId": "colosseum",
         "areaName": "Colosseum",
-        "howToFind": "Life max up — awarded after defeating the Minotaur and Werewolf bosses."
+        "howToFind": "Defeat the Minotaur and Werewolf"
       },
       {
         "roomId": "N-46-20",
@@ -10199,7 +10426,7 @@
         "y": 51,
         "areaId": "catacombs",
         "areaName": "Catacombs",
-        "howToFind": ""
+        "howToFind": "On floor center-left"
       },
       {
         "roomId": "N-19-50",
@@ -10217,7 +10444,7 @@
         "y": 38,
         "areaId": "entrance",
         "areaName": "Entrance",
-        "howToFind": "Fly up to room"
+        "howToFind": "Use Form of Bat to reach this room"
       },
       {
         "roomId": "N-33-27",
@@ -10226,7 +10453,7 @@
         "y": 27,
         "areaId": "marble-gallery",
         "areaName": "Marble Gallery",
-        "howToFind": "Sealed at the central clock (Life max up) — wear the Gold Ring and Silver Ring at the clock to open the way here."
+        "howToFind": "Sealed at the central clock — wear the Gold Ring and Silver Ring at the clock to open the way here"
       },
       {
         "roomId": "N-49-20",
@@ -10235,7 +10462,7 @@
         "y": 20,
         "areaId": "long-library",
         "areaName": "Long Library",
-        "howToFind": "Bounce Librarian with Gravity Boots"
+        "howToFind": "Bounce the Librarian with Gravity Boots"
       },
       {
         "roomId": "N-50-9",
@@ -10244,7 +10471,7 @@
         "y": 9,
         "areaId": "clock-tower",
         "areaName": "Clock Tower",
-        "howToFind": ""
+        "howToFind": "On the left roof platform below the raised center"
       },
       {
         "roomId": "N-40-10",
@@ -10262,7 +10489,7 @@
         "y": 6,
         "areaId": "castle-keep",
         "areaName": "Castle Keep",
-        "howToFind": "Fly up to room"
+        "howToFind": "Use Form of Bat to reach this room"
       },
       {
         "roomId": "N-39-7",
@@ -10271,7 +10498,7 @@
         "y": 7,
         "areaId": "castle-keep",
         "areaName": "Castle Keep",
-        "howToFind": "Fly up to room"
+        "howToFind": "Use Form of Bat to reach this room"
       },
       {
         "roomId": "I-28-57",
@@ -10307,7 +10534,7 @@
         "y": 54,
         "areaId": "reverse-clock-tower",
         "areaName": "Reverse Clock Tower",
-        "howToFind": ""
+        "howToFind": "Left of center, secret area"
       },
       {
         "roomId": "I-2-38",
@@ -10325,7 +10552,7 @@
         "y": 36,
         "areaId": "reverse-caverns",
         "areaName": "Reverse Caverns",
-        "howToFind": ""
+        "howToFind": "On floor at center just left of breakable right wall"
       },
       {
         "roomId": "I-23-24",
@@ -10343,7 +10570,7 @@
         "y": 25,
         "areaId": "reverse-caverns",
         "areaName": "Reverse Caverns",
-        "howToFind": "In water, use gravity boots to enter"
+        "howToFind": "In water, use Gravity Boots to enter"
       },
       {
         "roomId": "I-31-12",
@@ -10352,7 +10579,7 @@
         "y": 12,
         "areaId": "floating-catacombs",
         "areaName": "Floating Catacombs",
-        "howToFind": ""
+        "howToFind": "On the floor in the center-left, left of the Heart Max Up"
       },
       {
         "roomId": "I-46-12",
@@ -10361,7 +10588,7 @@
         "y": 12,
         "areaId": "floating-catacombs",
         "areaName": "Floating Catacombs",
-        "howToFind": ""
+        "howToFind": "On the floor in the center-right, right of the Heart Max Up"
       },
       {
         "roomId": "I-44-24",
@@ -10370,7 +10597,7 @@
         "y": 24,
         "areaId": "reverse-entrance",
         "areaName": "Reverse Entrance",
-        "howToFind": ""
+        "howToFind": "Right of center near bottom of the small middle-right side room, opposite the left door"
       },
       {
         "roomId": "I-53-34",
@@ -10379,7 +10606,7 @@
         "y": 34,
         "areaId": "necromancy-laboratory",
         "areaName": "Necromancy Laboratory",
-        "howToFind": "On a table mounted on the ceiling (Life max up) — reach it from above, through the ceiling; the item sits on a ceiling-mounted table."
+        "howToFind": "On a table on the ceiling"
       },
       {
         "roomId": "I-54-36",
@@ -10397,7 +10624,7 @@
         "y": 41,
         "areaId": "reverse-colosseum",
         "areaName": "Reverse Colosseum",
-        "howToFind": "Defeat Trevor&Grant&Sypha"
+        "howToFind": "Defeat Fake Trevor, Fake Grant & Fake Sypha"
       },
       {
         "roomId": "I-40-40",
@@ -10406,7 +10633,7 @@
         "y": 40,
         "areaId": "reverse-colosseum",
         "areaName": "Reverse Colosseum",
-        "howToFind": ""
+        "howToFind": "Middle of three in a row on corridor floor"
       },
       {
         "roomId": "I-42-44",
@@ -10415,7 +10642,7 @@
         "y": 44,
         "areaId": "death-wings-lair",
         "areaName": "Death Wing's Lair",
-        "howToFind": ""
+        "howToFind": "On floor at center midway along upper corridor"
       },
       {
         "roomId": "I-49-50",
@@ -10433,7 +10660,7 @@
         "y": 40,
         "areaId": "black-marble-gallery",
         "areaName": "Black Marble Gallery",
-        "howToFind": ""
+        "howToFind": "Right of center, east end of the sub-weapon corridor"
       },
       {
         "roomId": "N-21-44",
@@ -10442,14 +10669,23 @@
         "y": 44,
         "areaId": "underground-garden",
         "areaName": "Underground Garden",
-        "howToFind": "Defeat Skeleton Leader boss in Underground Garden."
+        "howToFind": "Defeat Skeleton Leader"
+      },
+      {
+        "roomId": "I-44-13",
+        "castle": "inverted",
+        "x": 44,
+        "y": 13,
+        "areaId": "floating-catacombs",
+        "areaName": "Floating Catacombs",
+        "howToFind": "Defeat Galamoth"
       }
     ],
     "droppedBy": []
   },
   {
     "id": "item-heart-max-up",
-    "name": "Heart max up",
+    "name": "Heart Max Up",
     "category": "Enhancement",
     "subType": "Vessel",
     "notes": "Permanently increases Max Hearts by +5.",
@@ -10462,7 +10698,7 @@
         "y": 39,
         "areaId": "entrance",
         "areaName": "Entrance",
-        "howToFind": "Jump or fly to the ledge to enter this room"
+        "howToFind": "Jump up to the ledge, or use Form of Bat to reach this room"
       },
       {
         "roomId": "N-11-34",
@@ -10471,7 +10707,7 @@
         "y": 34,
         "areaId": "alchemy-laboratory",
         "areaName": "Alchemy Laboratory",
-        "howToFind": "Break the left wall of the previous room to open the way into this hidden room (Heart max up)."
+        "howToFind": "Break the left wall of the previous room to open the way into this hidden room"
       },
       {
         "roomId": "N-17-38",
@@ -10489,7 +10725,7 @@
         "y": 15,
         "areaId": "outer-wall",
         "areaName": "Outer Wall",
-        "howToFind": "In a vase on a high spot (Heart max up) — climb up in Wolf form to reach and break the vase."
+        "howToFind": "In a vase on a high spot — use Form of Wolf to climb up and break the vase"
       },
       {
         "roomId": "N-36-27",
@@ -10498,7 +10734,7 @@
         "y": 27,
         "areaId": "underground-caverns",
         "areaName": "Underground Caverns",
-        "howToFind": ""
+        "howToFind": "On the pedestal in the center of the room"
       },
       {
         "roomId": "N-33-25",
@@ -10507,7 +10743,7 @@
         "y": 25,
         "areaId": "marble-gallery",
         "areaName": "Marble Gallery",
-        "howToFind": "High room above the clock (Heart max up) — use the Clock sub-weapon to stop time, then double-jump up here."
+        "howToFind": "High room above the clock — use the Clock sub-weapon to stop time, then double jump up here"
       },
       {
         "roomId": "N-26-24",
@@ -10516,7 +10752,7 @@
         "y": 24,
         "areaId": "colosseum",
         "areaName": "Colosseum",
-        "howToFind": ""
+        "howToFind": "On the floor at the far right end"
       },
       {
         "roomId": "N-21-19",
@@ -10525,7 +10761,7 @@
         "y": 19,
         "areaId": "olroxs-quarters",
         "areaName": "Olrox's Quarters",
-        "howToFind": ""
+        "howToFind": "Bottom hallway on lower-left exit from main chamber"
       },
       {
         "roomId": "N-29-37",
@@ -10543,7 +10779,7 @@
         "y": 51,
         "areaId": "catacombs",
         "areaName": "Catacombs",
-        "howToFind": ""
+        "howToFind": "On floor center-right"
       },
       {
         "roomId": "N-26-50",
@@ -10552,7 +10788,7 @@
         "y": 50,
         "areaId": "catacombs",
         "areaName": "Catacombs",
-        "howToFind": "In vase, fly up to find it"
+        "howToFind": "In vase — use Form of Bat to fly up to it"
       },
       {
         "roomId": "N-33-27",
@@ -10561,7 +10797,7 @@
         "y": 27,
         "areaId": "marble-gallery",
         "areaName": "Marble Gallery",
-        "howToFind": "Sealed at the central clock (Heart max up) — wear the Gold Ring and Silver Ring at the clock to open the way here."
+        "howToFind": "Sealed at the central clock — wear the Gold Ring and Silver Ring at the clock to open the way here"
       },
       {
         "roomId": "N-52-9",
@@ -10570,7 +10806,7 @@
         "y": 9,
         "areaId": "clock-tower",
         "areaName": "Clock Tower",
-        "howToFind": ""
+        "howToFind": "On the right roof platform below the raised center"
       },
       {
         "roomId": "N-39-6",
@@ -10579,7 +10815,7 @@
         "y": 6,
         "areaId": "castle-keep",
         "areaName": "Castle Keep",
-        "howToFind": "Fly up to room"
+        "howToFind": "Use Form of Bat to reach this room"
       },
       {
         "roomId": "N-38-7",
@@ -10588,7 +10824,7 @@
         "y": 7,
         "areaId": "castle-keep",
         "areaName": "Castle Keep",
-        "howToFind": "Fly up to room"
+        "howToFind": "Use Form of Bat to reach this room"
       },
       {
         "roomId": "N-35-8",
@@ -10633,7 +10869,7 @@
         "y": 54,
         "areaId": "reverse-clock-tower",
         "areaName": "Reverse Clock Tower",
-        "howToFind": ""
+        "howToFind": "Right of center, secret area"
       },
       {
         "roomId": "I-2-35",
@@ -10642,7 +10878,7 @@
         "y": 35,
         "areaId": "reverse-outer-wall",
         "areaName": "Reverse Outer Wall",
-        "howToFind": ""
+        "howToFind": "Far right near bottom"
       },
       {
         "roomId": "I-20-34",
@@ -10660,7 +10896,7 @@
         "y": 25,
         "areaId": "reverse-caverns",
         "areaName": "Reverse Caverns",
-        "howToFind": "In water, use gravity boots to enter and follow the path"
+        "howToFind": "In water, use Gravity Boots to enter and follow the path"
       },
       {
         "roomId": "I-31-12",
@@ -10669,7 +10905,7 @@
         "y": 12,
         "areaId": "floating-catacombs",
         "areaName": "Floating Catacombs",
-        "howToFind": ""
+        "howToFind": "On the floor in the center-right, right of the Life Max Up"
       },
       {
         "roomId": "I-46-12",
@@ -10678,7 +10914,7 @@
         "y": 12,
         "areaId": "floating-catacombs",
         "areaName": "Floating Catacombs",
-        "howToFind": ""
+        "howToFind": "On the floor in the center-left, left of the Life Max Up"
       },
       {
         "roomId": "I-44-27",
@@ -10687,7 +10923,7 @@
         "y": 27,
         "areaId": "reverse-entrance",
         "areaName": "Reverse Entrance",
-        "howToFind": ""
+        "howToFind": "Bottom center of the large room, below the drop shaft"
       },
       {
         "roomId": "I-52-29",
@@ -10696,7 +10932,7 @@
         "y": 29,
         "areaId": "necromancy-laboratory",
         "areaName": "Necromancy Laboratory",
-        "howToFind": "On a table on the ceiling (Heart max up) — break the top-right wall of the previous room and climb up to the table."
+        "howToFind": "Break the top-right wall of the previous room to reach the table on the ceiling"
       },
       {
         "roomId": "I-60-35",
@@ -10705,7 +10941,7 @@
         "y": 35,
         "areaId": "anti-chapel",
         "areaName": "Anti-Chapel",
-        "howToFind": ""
+        "howToFind": "Center, between Necromancy Laboratory door and save room"
       },
       {
         "roomId": "I-59-37",
@@ -10723,7 +10959,7 @@
         "y": 40,
         "areaId": "reverse-colosseum",
         "areaName": "Reverse Colosseum",
-        "howToFind": ""
+        "howToFind": "Leftmost of three in a row on corridor floor"
       },
       {
         "roomId": "I-47-47",
@@ -10732,7 +10968,7 @@
         "y": 47,
         "areaId": "death-wings-lair",
         "areaName": "Death Wing's Lair",
-        "howToFind": ""
+        "howToFind": "On floor at center of corridor-end room past boss"
       },
       {
         "roomId": "I-29-40",
@@ -10741,7 +10977,25 @@
         "y": 40,
         "areaId": "black-marble-gallery",
         "areaName": "Black Marble Gallery",
-        "howToFind": ""
+        "howToFind": "Left of center, west end of the sub-weapon corridor"
+      },
+      {
+        "roomId": "I-40-40",
+        "castle": "inverted",
+        "x": 40,
+        "y": 40,
+        "areaId": "reverse-colosseum",
+        "areaName": "Reverse Colosseum",
+        "howToFind": "Rightmost of three in a row on corridor floor"
+      },
+      {
+        "roomId": "N-9-43",
+        "castle": "normal",
+        "x": 9,
+        "y": 43,
+        "areaId": "underground-caverns",
+        "areaName": "Underground Caverns",
+        "howToFind": "In the far-left pool in the Ferryman room, near the Killer Fish; collecting this or the pedestal Heart Max Up makes the other vanish"
       }
     ],
     "droppedBy": []
@@ -10764,7 +11018,7 @@
         "y": 19,
         "areaId": "hell-garden",
         "areaName": "Hell Garden",
-        "howToFind": "Found lying in the final chamber of Hell Garden."
+        "howToFind": "In the final chamber of Hell Garden"
       }
     ],
     "droppedBy": []
@@ -10776,18 +11030,18 @@
     "subType": "S.sword",
     "att": 12,
     "element": "CUT",
-    "specials": "↓↘→ + attack (Homing spinning dagger with invincibility frames)",
+    "specials": "↓↘→ + attack (Spinning dagger with homing and invincibility frames)",
     "notes": "Saturn-exclusive dagger (\"Mysterious otherworldly dagger\"). Found in Cursed Prison.",
     "version": "Saturn",
     "locations": [
       {
-        "roomId": "N-30-36",
+        "roomId": "N-33-35",
         "castle": "normal",
-        "x": 30,
-        "y": 36,
+        "x": 33,
+        "y": 35,
         "areaId": "cursed-prison",
         "areaName": "Cursed Prison",
-        "howToFind": "In Cursed Prison corridor item holder."
+        "howToFind": "In an item holder in the Cursed Prison tower"
       }
     ],
     "droppedBy": []
@@ -10850,7 +11104,7 @@
         "y": 38,
         "areaId": "underground-caverns",
         "areaName": "Underground Caverns",
-        "howToFind": "SOTN Ultimate: On the rock ledge immediately right of the Crystal Cloak pedestal."
+        "howToFind": "On a rock ledge right of the pedestal"
       }
     ],
     "droppedBy": []
@@ -10861,17 +11115,17 @@
     "category": "Armor",
     "subType": "Cloak",
     "con": 7,
-    "notes": "Saturn-exclusive cloak (\"Changes color over time\"). Grants CON +7 and cycles through rainbow hues. Found in Clock Tower (50,9).",
+    "notes": "Saturn-exclusive cloak (\"Changes color over time\"). Grants CON +7 and cycles through rainbow hues. Found in Clock Tower (51,9).",
     "version": "Saturn",
     "locations": [
       {
-        "roomId": "N-50-9",
+        "roomId": "N-51-9",
         "castle": "normal",
-        "x": 50,
+        "x": 51,
         "y": 9,
         "areaId": "clock-tower",
         "areaName": "Clock Tower",
-        "howToFind": "SOTN Ultimate: On the small central platform between the two Clock Tower vessels."
+        "howToFind": "On the raised central platform between the two vessels"
       }
     ],
     "droppedBy": []
@@ -10894,7 +11148,7 @@
         "y": 51,
         "areaId": "catacombs",
         "areaName": "Catacombs",
-        "howToFind": "SOTN Ultimate: Found on the floor in Catacombs."
+        "howToFind": "On floor at left"
       }
     ],
     "droppedBy": []
@@ -10904,17 +11158,17 @@
     "name": "Smelly Rice",
     "category": "Item",
     "subType": "Food",
-    "notes": "Saturn-exclusive food (\"Past its expiration date [use]\"). Restores 40 HP. Found in Cursed Prison.",
+    "notes": "Saturn-exclusive food (\"Past its expiration date [use]\"). Deals 1 Poison damage. Found in Cursed Prison.",
     "version": "Saturn",
     "locations": [
       {
-        "roomId": "N-31-36",
+        "roomId": "N-35-36",
         "castle": "normal",
-        "x": 31,
+        "x": 35,
         "y": 36,
         "areaId": "cursed-prison",
         "areaName": "Cursed Prison",
-        "howToFind": "In Cursed Prison corridor item holder."
+        "howToFind": "In an item holder in the Cursed Prison tower"
       }
     ],
     "droppedBy": []
@@ -10928,13 +11182,13 @@
     "version": "Saturn",
     "locations": [
       {
-        "roomId": "I-34-27",
+        "roomId": "I-28-27",
         "castle": "inverted",
-        "x": 34,
+        "x": 28,
         "y": 27,
         "areaId": "soul-prison",
         "areaName": "Soul Prison",
-        "howToFind": "In Soul Prison corridor item holder."
+        "howToFind": "In an item holder in the Soul Prison tower"
       }
     ],
     "droppedBy": []
@@ -10958,14 +11212,14 @@
         "y": 44,
         "areaId": "underground-garden",
         "areaName": "Underground Garden",
-        "howToFind": "Break special candle in the Underground Garden bridge room (PRIZE[0])."
+        "howToFind": "Break special candle in the Underground Garden bridge room"
       }
     ],
     "droppedBy": []
   },
   {
     "id": "item-god-speed-shoes",
-    "name": "God Speed Shoes",
+    "name": "Godspeed Shoes",
     "altNames": [
       "Shoes of Godspeed"
     ],
@@ -10981,7 +11235,7 @@
         "y": 8,
         "areaId": "castle-keep",
         "areaName": "Castle Keep",
-        "howToFind": "SOTN Ultimate Relic #30: Floating in the main Castle Keep hall above the floor."
+        "howToFind": "Floating orb on left side of main hall"
       }
     ],
     "droppedBy": []
@@ -10994,7 +11248,7 @@
     ],
     "category": "Relic",
     "subType": "Relic",
-    "notes": "JP/Saturn familiar relic restored in SOTN Ultimate. Summons Sprite (Yousei) familiar. Replaces US Sword Card location in Olrox's Quarters (20,18).",
+    "notes": "JP/Saturn familiar relic restored in SOTN Ultimate. Summons Sprite (Yousei) familiar. Replaces the US Sword Card in Olrox's Quarters (20,18).",
     "version": "Saturn",
     "locations": [
       {
@@ -11004,7 +11258,7 @@
         "y": 18,
         "areaId": "olroxs-quarters",
         "areaName": "Olrox's Quarters",
-        "howToFind": "SOTN Ultimate (JP/Saturn placement): Destroy ceiling and fly up to secret room (replaces US Sword Card)."
+        "howToFind": "SOTN Ultimate (JP/Saturn placement): Destroy ceiling and use Form of Bat to fly up to the secret room (replaces US Sword Card)"
       }
     ],
     "droppedBy": []
@@ -11014,7 +11268,7 @@
     "name": "Nose Devil Card",
     "category": "Relic",
     "subType": "Relic",
-    "notes": "JP/Saturn familiar relic restored in SOTN Ultimate. Summons Nose Devil familiar. Replaces US Holy Sword location in Colosseum (19,20).",
+    "notes": "JP/Saturn familiar relic restored in SOTN Ultimate. Summons Nose Devil familiar. Replaces the US Holy Sword in Colosseum (19,20).",
     "version": "Saturn",
     "locations": [
       {
@@ -11024,7 +11278,7 @@
         "y": 20,
         "areaId": "colosseum",
         "areaName": "Colosseum",
-        "howToFind": "SOTN Ultimate (JP/Saturn placement): Destroy ceiling in Colosseum and fly up (replaces US Holy Sword)."
+        "howToFind": "Destroy the ceiling, then use Form of Bat to fly up to it"
       }
     ],
     "droppedBy": []
@@ -11065,9 +11319,9 @@
         "howToFind": "In candle / container"
       },
       {
-        "roomId": "N-26-16",
+        "roomId": "N-27-16",
         "castle": "normal",
-        "x": 26,
+        "x": 27,
         "y": 16,
         "areaId": "olroxs-quarters",
         "areaName": "Olrox's Quarters",
@@ -11137,9 +11391,9 @@
         "howToFind": "In candle / container"
       },
       {
-        "roomId": "N-23-24",
+        "roomId": "N-22-24",
         "castle": "normal",
-        "x": 23,
+        "x": 22,
         "y": 24,
         "areaId": "colosseum",
         "areaName": "Colosseum",
@@ -11173,10 +11427,10 @@
         "howToFind": "In candle / container"
       },
       {
-        "roomId": "N-39-29",
+        "roomId": "N-39-28",
         "castle": "normal",
         "x": 39,
-        "y": 29,
+        "y": 28,
         "areaId": "underground-caverns",
         "areaName": "Underground Caverns",
         "howToFind": "In candle / container"
@@ -11236,18 +11490,18 @@
         "howToFind": "In candle / container"
       },
       {
-        "roomId": "N-48-51",
+        "roomId": "N-47-51",
         "castle": "normal",
-        "x": 48,
+        "x": 47,
         "y": 51,
         "areaId": "catacombs",
         "areaName": "Catacombs",
         "howToFind": "In candle / container"
       },
       {
-        "roomId": "I-15-12",
+        "roomId": "I-16-12",
         "castle": "inverted",
-        "x": 15,
+        "x": 16,
         "y": 12,
         "areaId": "floating-catacombs",
         "areaName": "Floating Catacombs",
@@ -11290,19 +11544,10 @@
         "howToFind": "In candle / container"
       },
       {
-        "roomId": "I-22-34",
-        "castle": "inverted",
-        "x": 22,
-        "y": 34,
-        "areaId": "reverse-caverns",
-        "areaName": "Reverse Caverns",
-        "howToFind": "In candle / container"
-      },
-      {
-        "roomId": "I-24-34",
+        "roomId": "I-24-35",
         "castle": "inverted",
         "x": 24,
-        "y": 34,
+        "y": 35,
         "areaId": "reverse-caverns",
         "areaName": "Reverse Caverns",
         "howToFind": "In candle / container"
@@ -11431,6 +11676,33 @@
         "y": 53,
         "areaId": "reverse-clock-tower",
         "areaName": "Reverse Clock Tower",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "I-47-23",
+        "castle": "inverted",
+        "x": 47,
+        "y": 23,
+        "areaId": "reverse-entrance",
+        "areaName": "Reverse Entrance",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "I-49-28",
+        "castle": "inverted",
+        "x": 49,
+        "y": 28,
+        "areaId": "necromancy-laboratory",
+        "areaName": "Necromancy Laboratory",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "I-57-23",
+        "castle": "inverted",
+        "x": 57,
+        "y": 23,
+        "areaId": "reverse-entrance",
+        "areaName": "Reverse Entrance",
         "howToFind": "In candle / container"
       }
     ],
@@ -11563,7 +11835,26 @@
     "subType": "Currency",
     "notes": "",
     "version": "PS1",
-    "locations": [],
+    "locations": [
+      {
+        "roomId": "I-50-39",
+        "castle": "inverted",
+        "x": 50,
+        "y": 39,
+        "areaId": "reverse-colosseum",
+        "areaName": "Reverse Colosseum",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "N-13-24",
+        "castle": "normal",
+        "x": 13,
+        "y": 24,
+        "areaId": "colosseum",
+        "areaName": "Colosseum",
+        "howToFind": "In candle / container"
+      }
+    ],
     "droppedBy": [
       {
         "enemyId": "enemy-spellbook",
@@ -11579,7 +11870,26 @@
     "subType": "Currency",
     "notes": "",
     "version": "PS1",
-    "locations": [],
+    "locations": [
+      {
+        "roomId": "I-51-21",
+        "castle": "inverted",
+        "x": 51,
+        "y": 21,
+        "areaId": "reverse-caverns",
+        "areaName": "Reverse Caverns",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "N-12-42",
+        "castle": "normal",
+        "x": 12,
+        "y": 42,
+        "areaId": "underground-caverns",
+        "areaName": "Underground Caverns",
+        "howToFind": "In candle / container"
+      }
+    ],
     "droppedBy": [
       {
         "enemyId": "enemy-magic-tome",
@@ -11642,9 +11952,9 @@
         "howToFind": "In candle / container"
       },
       {
-        "roomId": "N-16-42",
+        "roomId": "N-15-42",
         "castle": "normal",
-        "x": 16,
+        "x": 15,
         "y": 42,
         "areaId": "underground-caverns",
         "areaName": "Underground Caverns",
@@ -11714,9 +12024,9 @@
         "howToFind": "In candle / container"
       },
       {
-        "roomId": "I-15-42",
+        "roomId": "I-16-42",
         "castle": "inverted",
-        "x": 15,
+        "x": 16,
         "y": 42,
         "areaId": "forbidden-library",
         "areaName": "Forbidden Library",
@@ -11748,13 +12058,22 @@
         "areaId": "reverse-clock-tower",
         "areaName": "Reverse Clock Tower",
         "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "N-52-25",
+        "castle": "normal",
+        "x": 52,
+        "y": 25,
+        "areaId": "marble-gallery",
+        "areaName": "Marble Gallery",
+        "howToFind": "In candle / container"
       }
     ],
     "droppedBy": []
   },
   {
     "id": "item-castle-map",
-    "name": "Castle map",
+    "name": "Castle Map",
     "category": "Item",
     "subType": "Item",
     "notes": "Available from the Librarian for $103.",
@@ -11767,10 +12086,11 @@
         "y": 20,
         "areaId": "long-library",
         "areaName": "Long Library",
-        "howToFind": ""
+        "howToFind": "Buy for $103"
       }
     ],
-    "droppedBy": []
+    "droppedBy": [],
+    "price": "$103"
   },
   {
     "id": "item-magic-scroll-1-dark-metamorphosis",
@@ -11787,10 +12107,11 @@
         "y": 20,
         "areaId": "long-library",
         "areaName": "Long Library",
-        "howToFind": ""
+        "howToFind": "Buy for $500"
       }
     ],
-    "droppedBy": []
+    "droppedBy": [],
+    "price": "$500"
   },
   {
     "id": "item-magic-scroll-2-summon-spirit",
@@ -11807,10 +12128,11 @@
         "y": 20,
         "areaId": "long-library",
         "areaName": "Long Library",
-        "howToFind": ""
+        "howToFind": "Buy for $1,500"
       }
     ],
-    "droppedBy": []
+    "droppedBy": [],
+    "price": "$1,500"
   },
   {
     "id": "item-magic-scroll-3-hellfire",
@@ -11827,10 +12149,11 @@
         "y": 20,
         "areaId": "long-library",
         "areaName": "Long Library",
-        "howToFind": ""
+        "howToFind": "Buy for $5,000"
       }
     ],
-    "droppedBy": []
+    "droppedBy": [],
+    "price": "$5,000"
   },
   {
     "id": "item-magic-scroll-4-tetra-spirit",
@@ -11847,10 +12170,11 @@
         "y": 20,
         "areaId": "long-library",
         "areaName": "Long Library",
-        "howToFind": ""
+        "howToFind": "Buy for $8,000"
       }
     ],
-    "droppedBy": []
+    "droppedBy": [],
+    "price": "$8,000"
   },
   {
     "id": "item-magic-scroll-5-soul-steal",
@@ -11867,10 +12191,11 @@
         "y": 20,
         "areaId": "long-library",
         "areaName": "Long Library",
-        "howToFind": ""
+        "howToFind": "Buy for $15,000"
       }
     ],
-    "droppedBy": []
+    "droppedBy": [],
+    "price": "$15,000"
   },
   {
     "id": "item-1",
@@ -11881,21 +12206,327 @@
     "version": "PS1",
     "locations": [
       {
-        "roomId": "N-13-24",
-        "castle": "normal",
-        "x": 13,
-        "y": 24,
-        "areaId": "colosseum",
-        "areaName": "Colosseum",
+        "roomId": "I-12-42",
+        "castle": "inverted",
+        "x": 12,
+        "y": 42,
+        "areaId": "forbidden-library",
+        "areaName": "Forbidden Library",
         "howToFind": "In candle / container"
       },
       {
-        "roomId": "I-50-39",
+        "roomId": "I-15-12",
+        "castle": "inverted",
+        "x": 15,
+        "y": 12,
+        "areaId": "floating-catacombs",
+        "areaName": "Floating Catacombs",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "I-20-33",
+        "castle": "inverted",
+        "x": 20,
+        "y": 33,
+        "areaId": "reverse-caverns",
+        "areaName": "Reverse Caverns",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "I-20-53",
+        "castle": "inverted",
+        "x": 20,
+        "y": 53,
+        "areaId": "reverse-clock-tower",
+        "areaName": "Reverse Clock Tower",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "I-25-13",
+        "castle": "inverted",
+        "x": 25,
+        "y": 13,
+        "areaId": "floating-catacombs",
+        "areaName": "Floating Catacombs",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "I-34-42",
+        "castle": "inverted",
+        "x": 34,
+        "y": 42,
+        "areaId": "death-wings-lair",
+        "areaName": "Death Wing's Lair",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "I-35-23",
+        "castle": "inverted",
+        "x": 35,
+        "y": 23,
+        "areaId": "cave",
+        "areaName": "Cave",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "I-38-28",
+        "castle": "inverted",
+        "x": 38,
+        "y": 28,
+        "areaId": "black-marble-gallery",
+        "areaName": "Black Marble Gallery",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "I-39-28",
+        "castle": "inverted",
+        "x": 39,
+        "y": 28,
+        "areaId": "black-marble-gallery",
+        "areaName": "Black Marble Gallery",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "I-40-28",
+        "castle": "inverted",
+        "x": 40,
+        "y": 28,
+        "areaId": "black-marble-gallery",
+        "areaName": "Black Marble Gallery",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "I-41-21",
+        "castle": "inverted",
+        "x": 41,
+        "y": 21,
+        "areaId": "reverse-caverns",
+        "areaName": "Reverse Caverns",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "I-41-28",
+        "castle": "inverted",
+        "x": 41,
+        "y": 28,
+        "areaId": "black-marble-gallery",
+        "areaName": "Black Marble Gallery",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "I-43-12",
+        "castle": "inverted",
+        "x": 43,
+        "y": 12,
+        "areaId": "floating-catacombs",
+        "areaName": "Floating Catacombs",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "I-43-37",
+        "castle": "inverted",
+        "x": 43,
+        "y": 37,
+        "areaId": "necromancy-laboratory",
+        "areaName": "Necromancy Laboratory",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "I-45-25",
+        "castle": "inverted",
+        "x": 45,
+        "y": 25,
+        "areaId": "reverse-entrance",
+        "areaName": "Reverse Entrance",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "I-50-28",
         "castle": "inverted",
         "x": 50,
+        "y": 28,
+        "areaId": "necromancy-laboratory",
+        "areaName": "Necromancy Laboratory",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "I-57-24",
+        "castle": "inverted",
+        "x": 57,
+        "y": 24,
+        "areaId": "reverse-entrance",
+        "areaName": "Reverse Entrance",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "N-6-39",
+        "castle": "normal",
+        "x": 6,
         "y": 39,
-        "areaId": "reverse-colosseum",
-        "areaName": "Reverse Colosseum",
+        "areaId": "entrance",
+        "areaName": "Entrance",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "N-13-35",
+        "castle": "normal",
+        "x": 13,
+        "y": 35,
+        "areaId": "alchemy-laboratory",
+        "areaName": "Alchemy Laboratory",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "N-18-38",
+        "castle": "normal",
+        "x": 18,
+        "y": 38,
+        "areaId": "entrance",
+        "areaName": "Entrance",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "N-20-26",
+        "castle": "normal",
+        "x": 20,
+        "y": 26,
+        "areaId": "alchemy-laboratory",
+        "areaName": "Alchemy Laboratory",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "N-20-51",
+        "castle": "normal",
+        "x": 20,
+        "y": 51,
+        "areaId": "catacombs",
+        "areaName": "Catacombs",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "N-22-35",
+        "castle": "normal",
+        "x": 22,
+        "y": 35,
+        "areaId": "marble-gallery",
+        "areaName": "Marble Gallery",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "N-22-42",
+        "castle": "normal",
+        "x": 22,
+        "y": 42,
+        "areaId": "underground-caverns",
+        "areaName": "Underground Caverns",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "N-23-35",
+        "castle": "normal",
+        "x": 23,
+        "y": 35,
+        "areaId": "marble-gallery",
+        "areaName": "Marble Gallery",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "N-24-35",
+        "castle": "normal",
+        "x": 24,
+        "y": 35,
+        "areaId": "marble-gallery",
+        "areaName": "Marble Gallery",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "N-25-19",
+        "castle": "normal",
+        "x": 25,
+        "y": 19,
+        "areaId": "olroxs-quarters",
+        "areaName": "Olrox's Quarters",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "N-25-35",
+        "castle": "normal",
+        "x": 25,
+        "y": 35,
+        "areaId": "marble-gallery",
+        "areaName": "Marble Gallery",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "N-29-21",
+        "castle": "normal",
+        "x": 29,
+        "y": 21,
+        "areaId": "olroxs-quarters",
+        "areaName": "Olrox's Quarters",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "N-29-40",
+        "castle": "normal",
+        "x": 29,
+        "y": 40,
+        "areaId": "abandoned-mine",
+        "areaName": "Abandoned Mine",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "N-38-50",
+        "castle": "normal",
+        "x": 38,
+        "y": 50,
+        "areaId": "catacombs",
+        "areaName": "Catacombs",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "N-43-10",
+        "castle": "normal",
+        "x": 43,
+        "y": 10,
+        "areaId": "clock-tower",
+        "areaName": "Clock Tower",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "N-43-30",
+        "castle": "normal",
+        "x": 43,
+        "y": 30,
+        "areaId": "underground-caverns",
+        "areaName": "Underground Caverns",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "N-48-51",
+        "castle": "normal",
+        "x": 48,
+        "y": 51,
+        "areaId": "catacombs",
+        "areaName": "Catacombs",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "N-51-21",
+        "castle": "normal",
+        "x": 51,
+        "y": 21,
+        "areaId": "long-library",
+        "areaName": "Long Library",
+        "howToFind": "In candle / container"
+      },
+      {
+        "roomId": "N-55-12",
+        "castle": "normal",
+        "x": 55,
+        "y": 12,
+        "areaId": "clock-tower",
+        "areaName": "Clock Tower",
         "howToFind": "In candle / container"
       }
     ],
@@ -11908,26 +12539,7 @@
     "subType": "Currency",
     "notes": "Found in candle / subweapon drop.",
     "version": "PS1",
-    "locations": [
-      {
-        "roomId": "N-12-42",
-        "castle": "normal",
-        "x": 12,
-        "y": 42,
-        "areaId": "underground-caverns",
-        "areaName": "Underground Caverns",
-        "howToFind": "In candle / container"
-      },
-      {
-        "roomId": "I-51-21",
-        "castle": "inverted",
-        "x": 51,
-        "y": 21,
-        "areaId": "reverse-caverns",
-        "areaName": "Reverse Caverns",
-        "howToFind": "In candle / container"
-      }
-    ],
+    "locations": [],
     "droppedBy": []
   }
 ]

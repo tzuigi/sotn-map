@@ -68,10 +68,16 @@ function clamp(value: number, min: number, max: number): number {
   return Math.min(max, Math.max(min, value));
 }
 
-/** Top offset for canvas rulers in standalone mode: iOS 27 draws a
- *  progressive blur over the top edge (status-bar zone + ~20px fade).
- *  +16 left the axis line inside the fade; +26 pushed labels too low.
- *  +20 puts the line just past the fade. Tab mode: no offset. */
+/** Top offset for canvas rulers in standalone mode. The fixed
+ *  top-edge sampler strip suppresses iOS's status-bar blur, so the
+ *  axis can sit just below the Dynamic Island: on Dynamic Island
+ *  phones the status-bar frame is 54pt, the top safe area 59-62pt, and the
+ *  island is ~11pt from the top and ~36.7pt tall (bottom ~48pt).
+ *  inset+0 puts the line on the safe-area boundary (~62pt, ~14pt
+ *  below the island), label pills at inset+8..22. A compact call
+ *  island widens sideways but
+ *  keeps the same bottom; the expanded call card is transient.
+ *  Tab mode: no offset. */
 let cachedStandaloneTopPad: number | null = null;
 function standaloneTopPad(): number {
   if (cachedStandaloneTopPad !== null) return cachedStandaloneTopPad;
@@ -82,7 +88,7 @@ function standaloneTopPad(): number {
       probe.style.cssText =
         'position:fixed;top:0;left:0;visibility:hidden;pointer-events:none;padding-top:env(safe-area-inset-top,0px)';
       document.body.appendChild(probe);
-      pad = (parseFloat(getComputedStyle(probe).paddingTop) || 0) + 20;
+      pad = parseFloat(getComputedStyle(probe).paddingTop) || 0;
       probe.remove();
     }
   } catch {
@@ -394,21 +400,30 @@ export function CastleCanvas({
     [data.rooms, scope]
   );
 
+  // Connection/corridor rooms that belong to the selected area's region:
+  // flood the *whole* corridor chain touching the area (same flood the
+  // perimeter outline uses), not just the first tile past each doorway.
+  // The fill pass uses this so corridor tiles take the area's colour and
+  // are exempt from dimming, exactly like the area's own rooms.
   const adjacentConnections = useMemo(() => {
     if (!selectedAreaId) return new Set<string>();
     const result = new Set<string>();
-    const directions = [
-      [1, 0],
-      [-1, 0],
-      [0, 1],
-      [0, -1],
-    ];
+    const seen = new Set<string>();
+    const queue: RoomData[] = [];
     for (const room of data.roomsByArea.get(selectedAreaId) ?? []) {
-      for (const [dx, dy] of directions) {
-        const neighbour = data.roomsByCoord[room.castle].get(
-          `${room.x + dx},${room.y + dy}`
-        );
-        if (neighbour?.areaId === 'connection') result.add(neighbour.id);
+      seen.add(room.id);
+      queue.push(room);
+    }
+    while (queue.length > 0) {
+      const room = queue.shift()!;
+      const byCoord = data.roomsByCoord[room.castle];
+      for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]] as const) {
+        const neighbour = byCoord.get(`${room.x + dx},${room.y + dy}`);
+        if (!neighbour || seen.has(neighbour.id)) continue;
+        if (neighbour.areaId !== 'connection') continue;
+        seen.add(neighbour.id);
+        result.add(neighbour.id);
+        queue.push(neighbour);
       }
     }
     return result;
@@ -1252,7 +1267,7 @@ export function CastleCanvas({
     const view = viewRef.current;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.clearRect(0, 0, w, h);
-    ctx.fillStyle = '#101522';
+    ctx.fillStyle = '#000000';
     ctx.fillRect(0, 0, w, h);
 
     ctx.save();
@@ -1273,15 +1288,14 @@ export function CastleCanvas({
           ]
         : [{ side: scope, ox: 0, oy: 0 }];
 
-    // Castle plates. (No background gridlines: they showed through the
+    // Castle plates: plain black fill only, no border stroke — the map
+    // sits directly on the black background with no visible plate edge.
+    // (No background gridlines either: they showed through the
     // semi-transparent room fills and coincidentally sat under doors/
     // walls on every 8th cell boundary, reading as faint stray lines.)
     for (const castle of castles) {
-      ctx.fillStyle = '#090c14';
+      ctx.fillStyle = '#000000';
       ctx.fillRect(castle.ox, castle.oy, CASTLE_PX, CASTLE_PX);
-      ctx.strokeStyle = '#1e273d';
-      ctx.lineWidth = 1 / view.scale;
-      ctx.strokeRect(castle.ox, castle.oy, CASTLE_PX, CASTLE_PX);
     }
 
     const markerScale = 1 / view.scale;
@@ -1296,6 +1310,49 @@ export function CastleCanvas({
     let drawn = 0;
     const painted: PaintedRoom[] = [];
 
+    // Region flood for fills: an area's region is its own rooms plus the
+    // whole corridor chain touching them (mirrors the perimeter outline).
+    // Hover wash and located-area gold wash use the same regions, so
+    // corridor tiles highlight/wash together with their area instead of
+    // only the border following them.
+    const regionConnectionIds = (baseRooms: RoomData[]): Set<string> => {
+      const seen = new Set(baseRooms.map((r) => r.id));
+      const queue = [...baseRooms];
+      const out = new Set<string>();
+      while (queue.length > 0) {
+        const room = queue.shift()!;
+        const byCoord = data.roomsByCoord[room.castle];
+        for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]] as const) {
+          const n = byCoord.get(`${room.x + dx},${room.y + dy}`);
+          if (!n || seen.has(n.id) || n.areaId !== 'connection') continue;
+          seen.add(n.id);
+          out.add(n.id);
+          queue.push(n);
+        }
+      }
+      return out;
+    };
+    const regionIdsFor = (baseRooms: RoomData[]): Set<string> => {
+      const ids = new Set(baseRooms.map((r) => r.id));
+      for (const id of regionConnectionIds(baseRooms)) ids.add(id);
+      return ids;
+    };
+    const hoverDraw = hoverRef.current;
+    const hoverWashIds = (() => {
+      if (!hoverDraw) return new Set<string>();
+      if (hoverDraw.areaId === 'connection') {
+        const room = data.roomById.get(hoverDraw.roomId);
+        return room ? regionIdsFor([room]) : new Set<string>();
+      }
+      return regionIdsFor(data.roomsByArea.get(hoverDraw.areaId) ?? []);
+    })();
+    const highlightedWashIds = new Set<string>();
+    for (const areaId of highlightedAreaIds) {
+      for (const id of regionIdsFor(data.roomsByArea.get(areaId) ?? [])) {
+        highlightedWashIds.add(id);
+      }
+    }
+
     // Pass 1: room fills. Walls and markers are painted in a second pass so a
     // neighbouring room's fill can never cover a shared wall.
     for (const room of visibleRooms) {
@@ -1307,14 +1364,16 @@ export function CastleCanvas({
       const isSaturn = data.saturnRoomIds.has(room.id);
       const isVisited = Boolean(visitedRooms[room.id]);
       const isSelectedArea = selectedAreaId ? room.areaId === selectedAreaId : false;
-      const dimmed =
-        Boolean(selectedAreaId) &&
-        !isSelectedArea &&
-        !adjacentConnections.has(room.id);
+      const inSelectedRegion = isSelectedArea || adjacentConnections.has(room.id);
+      const dimmed = Boolean(selectedAreaId) && !inSelectedRegion;
       let fill = area?.color ?? '#64748b';
       let alpha = 0.5;
-      // Only true between-area connection rooms are grey; hall/loading rooms
-      // inside a named area wear that area's colour like every other room.
+      // Only true between-area connection rooms are grey — always,
+      // including corridor tiles inside the selected area's region:
+      // they join the perimeter/dimming treatment (exempt from dimming
+      // via inSelectedRegion) but keep their grey fill rather than
+      // taking the selected area's colour. Hall/loading rooms inside a
+      // named area wear that area's colour like every other room.
       if (room.areaId === 'connection') {
         fill = '#8f9495';
         alpha = layers.connections ? 0.85 : 0.3;
@@ -1323,7 +1382,8 @@ export function CastleCanvas({
       // unvisited opacity to this large contiguous area makes it look like two
       // different area colors, which is confusing on the first-run map.
       const uniformEntranceFill = room.areaId === 'entrance';
-      if (layers.completionOverlay && !uniformEntranceFill) {
+      const inSelectedCorridor = room.areaId === 'connection' && inSelectedRegion;
+      if (layers.completionOverlay && !uniformEntranceFill && !inSelectedCorridor) {
         alpha = isVisited ? Math.max(alpha, 0.86) : 0.13;
       }
       if (layers.saturnHighlights && isSaturn && !dimmed && !uniformEntranceFill) {
@@ -1361,12 +1421,16 @@ export function CastleCanvas({
         }
       }
 
-      if (!dimmed && hoverRef.current?.areaId === room.areaId) {
-        ctx.fillStyle = 'rgba(255,255,255,0.045)';
+      if (hoverWashIds.has(room.id)) {
+        // Hover wash also on dimmed (non-selected) areas so hovering other
+        // areas while one is selected still reads clearly. Region-based:
+        // an area's wash covers its corridor chain, and hovering a corridor
+        // washes only that segment — not every connection room on the map.
+        ctx.fillStyle = dimmed ? 'rgba(255,255,255,0.13)' : 'rgba(255,255,255,0.045)';
         ctx.fillRect(fx, fy, fw, fh);
       }
 
-      if (highlightedAreaIds.has(room.areaId)) {
+      if (highlightedWashIds.has(room.id)) {
         // Pulsing gold wash so a located area reads even with the
         // completion overlay dimming unvisited rooms.
         const a = 0.2 + 0.1 * Math.sin(performance.now() / 280);
@@ -1518,7 +1582,7 @@ export function CastleCanvas({
         };
         for (const edgeKey of room.breakables) {
           const mid = midpoints[edgeKey];
-          if (mid) strokeIcon(ctx, breakableIcon(), mid.x, mid.y, size, '#292839', 2, 0, 0.7);
+          if (mid) strokeIcon(ctx, breakableIcon(), mid.x, mid.y, size, 'rgba(255, 255, 255, 0.95)', 2, 0, 0.7);
         }
       }
 
@@ -1634,9 +1698,34 @@ export function CastleCanvas({
       onlyRoomId?: string
     ) => {
       const onlyRoom = onlyRoomId ? data.roomById.get(onlyRoomId) : undefined;
-      const areaRooms = onlyRoom
+      const baseRooms = onlyRoom
         ? [onlyRoom]
         : data.roomsByArea.get(areaId) ?? [];
+      // Include adjacent connection corridors in the outlined region so
+      // perimeters wrap the hallways leading into/out of the area instead
+      // of cutting across their entrances. For a lone connection room,
+      // flood its whole corridor segment.
+      const regionRooms = [...baseRooms];
+      {
+        const seen = new Set(baseRooms.map((r) => r.id));
+        const queue = [...baseRooms];
+        while (queue.length > 0) {
+          const room = queue.shift()!;
+          const byCoord = data.roomsByCoord[room.castle];
+          for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]] as const) {
+            const n = byCoord.get(`${room.x + dx},${room.y + dy}`);
+            if (!n || seen.has(n.id)) continue;
+            const expand =
+              n.areaId === 'connection' &&
+              (onlyRoom ? room.areaId === 'connection' : true);
+            if (!expand) continue;
+            seen.add(n.id);
+            regionRooms.push(n);
+            queue.push(n);
+          }
+        }
+      }
+      const areaRooms = regionRooms;
       const inArea = new Set(areaRooms.map((room) => `${room.x},${room.y}`));
       ctx.strokeStyle = color;
       ctx.lineWidth = lineWidthPx * (1 / view.scale);
@@ -1648,19 +1737,25 @@ export function CastleCanvas({
         const bottom = byCoord.get(`${room.x},${room.y + 1}`);
         const left = byCoord.get(`${room.x - 1},${room.y}`);
         const right = byCoord.get(`${room.x + 1},${room.y}`);
-        if (!top || !inArea.has(`${top.x},${top.y}`)) {
+        // Never draw the perimeter across a doorway: the segment would
+        // paint over the door dashes (e.g. a corridor's far door, where
+        // the region boundary coincides with the door edge). Leave a gap
+        // so both burgundy door dashes at a connection stay visible.
+        const isDoor = (mine: string, theirs: string | undefined) =>
+          mine === 'door' || theirs === 'door';
+        if ((!top || !inArea.has(`${top.x},${top.y}`)) && !isDoor(room.walls.top, top?.walls.bottom)) {
           ctx.moveTo(px, py);
           ctx.lineTo(px + CELL, py);
         }
-        if (!bottom || !inArea.has(`${bottom.x},${bottom.y}`)) {
+        if ((!bottom || !inArea.has(`${bottom.x},${bottom.y}`)) && !isDoor(room.walls.bottom, bottom?.walls.top)) {
           ctx.moveTo(px, py + CELL);
           ctx.lineTo(px + CELL, py + CELL);
         }
-        if (!left || !inArea.has(`${left.x},${left.y}`)) {
+        if ((!left || !inArea.has(`${left.x},${left.y}`)) && !isDoor(room.walls.left, left?.walls.right)) {
           ctx.moveTo(px, py);
           ctx.lineTo(px, py + CELL);
         }
-        if (!right || !inArea.has(`${right.x},${right.y}`)) {
+        if ((!right || !inArea.has(`${right.x},${right.y}`)) && !isDoor(room.walls.right, right?.walls.left)) {
           ctx.moveTo(px + CELL, py);
           ctx.lineTo(px + CELL, py + CELL);
         }
@@ -1693,7 +1788,8 @@ export function CastleCanvas({
 
     // Axes stay on the app's top and left borders. Coordinate ticks and values
     // are transformed with the map, so they move as the user pans or zooms.
-    // In standalone mode the top axis drops below the iOS status-bar blur.
+    // In standalone mode the top axis sits just below the Dynamic Island
+    // (the sampler strip in index.html suppresses the status-bar blur).
     const rulerTop = standaloneTopPad();
     const rulerBottom = h;
     const rulerLeft = 0;
@@ -1703,8 +1799,10 @@ export function CastleCanvas({
     ctx.strokeStyle = 'rgba(203, 213, 225, 0.82)';
     ctx.lineWidth = 1;
     ctx.beginPath();
-    ctx.moveTo(rulerLeft + 0.5, rulerTop);
-    ctx.lineTo(rulerRight, rulerTop);
+    // Half-pixel snap both axes so the 1px lines land crisp on a single
+    // pixel row/column (identical picked colour) instead of blending.
+    ctx.moveTo(rulerLeft + 0.5, rulerTop + 0.5);
+    ctx.lineTo(rulerRight, rulerTop + 0.5);
     ctx.moveTo(rulerLeft + 0.5, rulerTop);
     ctx.lineTo(rulerLeft + 0.5, rulerBottom);
     ctx.stroke();
@@ -1763,9 +1861,8 @@ export function CastleCanvas({
     if (hover && view.scale >= 0.2) {
       const area = data.areaById.get(hover.areaId);
       const roomCount = data.roomsByArea.get(hover.areaId)?.length ?? 0;
-      const label = area
-        ? `${area.name}  ·  ${roomCount} rooms`
-        : 'Area connection';
+      const connLabel = 'Area connection';
+      const label = area ? `${area.name}  ·  ${roomCount} rooms` : connLabel;
       ctx.font = '500 12px Inter, system-ui, sans-serif';
       const textWidth = ctx.measureText(label).width;
       const boxW = textWidth + 18;

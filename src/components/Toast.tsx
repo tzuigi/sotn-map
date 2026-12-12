@@ -80,11 +80,11 @@ export function ToastProvider({ children }: { children: ReactNode }) {
                 </span>
                 <button
                   type="button"
-                  className="toast-close"
+                  className="sheet-close"
                   aria-label="Dismiss notification"
                   onClick={() => dismiss(toast.id)}
                 >
-                  <X size={16} />
+                  <X size={20} />
                 </button>
               </div>
             );

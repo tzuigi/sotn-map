@@ -14,6 +14,7 @@ import {
 import { useData } from '../data/DataContext';
 import { EnemyIcon } from './EnemyIcon';
 import { ItemIcon } from './ItemIcon';
+import { GoldText } from './GoldText';
 import { formatDropRate } from '../utils/dropCalc';
 import type {
   AreaData,
@@ -35,6 +36,7 @@ interface AreaInspectorProps {
   onTogglePickup: (roomId: string, itemId: string) => void;
   onToggleEnemyChecked: (enemyId: string) => void;
   onLocateEnemy: (enemy: EnemyData) => void;
+  onLocateItem: (itemId: string) => void;
   onNavigateToItem: (itemId: string) => void;
   onNavigateToEnemy: (enemyId: string) => void;
   onJumpToAreaByName: (areaName: string) => void;
@@ -72,6 +74,7 @@ export function AreaInspector({
   onTogglePickup,
   onToggleEnemyChecked,
   onLocateEnemy,
+  onLocateItem,
   onNavigateToItem,
   onNavigateToEnemy,
   onJumpToAreaByName,
@@ -194,10 +197,10 @@ export function AreaInspector({
               type="button"
               className="locate-btn"
               onClick={() => onLocateEnemy(enemy)}
-              title="Highlight where this enemy appears"
+              title="Locate this enemy on the map"
+              aria-label={`Locate ${enemy.name} on the map`}
             >
-              <MapPin size={14} />
-              Locate
+              <MapPin size={18} />
             </button>
             <button
               type="button"
@@ -315,7 +318,9 @@ export function AreaInspector({
             title={descriptionExpanded ? 'Collapse description' : 'Expand description'}
             onClick={() => setDescriptionExpanded((value) => !value)}
           >
-            <span className="area-walkthrough-text">{area.description}</span>
+            <span className="area-walkthrough-text">
+              <GoldText text={area.description} />
+            </span>
           </button>
         )}
 
@@ -357,8 +362,17 @@ export function AreaInspector({
                 <div key={`${interaction.roomId}-${index}`} className="card-box area-interaction">
                   <span className="area-interaction-coord">({interaction.x}, {interaction.y})</span>
                   <span>
-                    <span className="area-interaction-title">{interaction.title}</span>
-                    {interaction.detail ? ` — ${interaction.detail}` : ''}
+                    <span className="area-interaction-title">
+                      <GoldText text={interaction.title} />
+                    </span>
+                    {interaction.detail ? (
+                      <>
+                        {' — '}
+                        <GoldText text={interaction.detail} />
+                      </>
+                    ) : (
+                      ''
+                    )}
                   </span>
                 </div>
               ))}
@@ -417,8 +431,24 @@ export function AreaInspector({
                             </span>
                             <span className="loot-meta">
                               ({entry.x}, {entry.y})
-                              {entry.howToFind ? ` · ${entry.howToFind}` : ''}
+                              {entry.howToFind ? (
+                                <>
+                                  {' · '}
+                                  <GoldText text={entry.howToFind} />
+                                </>
+                              ) : (
+                                ''
+                              )}
                             </span>
+                          </button>
+                          <button
+                            type="button"
+                            className="locate-btn"
+                            onClick={() => entry.itemId && onLocateItem(entry.itemId)}
+                            title="Locate on the map"
+                            aria-label={`Locate ${entry.name} on the map`}
+                          >
+                            <MapPin size={18} />
                           </button>
                           <button
                             type="button"
@@ -501,7 +531,9 @@ export function AreaInspector({
               {secrets.map(({ room, text }, index) => (
                 <div key={`${room.id}-${index}`} className="card-box area-secret">
                   <span className="area-secret-coord">({room.x}, {room.y})</span>
-                  <span>{text}</span>
+                  <span>
+                    <GoldText text={text} />
+                  </span>
                 </div>
               ))}
             </div>

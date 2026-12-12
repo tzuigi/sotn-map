@@ -109,8 +109,6 @@ export function CodexOverlay({
               <AreasView
                 key={`areas-${nonce}`}
                 visitedRooms={state.visitedRooms}
-                checkedAreas={state.checkedAreas}
-                onToggleAreaChecked={tracker.toggleAreaChecked}
                 onMarkAreaRoomsVisited={tracker.setRoomsVisited}
                 onJumpToAreaOnMap={onJumpToAreaOnMap}
               />

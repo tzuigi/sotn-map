@@ -270,7 +270,7 @@ export function App() {
       };
 
       const focusRooms = (roomIds: string[], where: string) => {
-        const targets = roomIds.slice(0, 12);
+        const targets = roomIds;
         const firstRoom = data.roomById.get(targets[0]);
         if (!firstRoom) return false;
         const castles = new Set(targets.map((id) => data.roomById.get(id)?.castle));
@@ -283,10 +283,8 @@ export function App() {
         setHighlightedAreaIds(new Set());
         setSelection({ kind: 'area', id: firstRoom.areaId });
         setFocusRoomRequest({ roomId: firstRoom.id, nonce: Date.now() });
-        const suffix =
-          roomIds.length > targets.length ? ` (showing first ${targets.length})` : '';
         pushToast(
-          `Locating ${enemy.name}...\nFound in ${roomIds.length} room(s)${where}${suffix}.`,
+          `Locating ${enemy.name}...\nFound in ${roomIds.length} room(s)${where}.`,
           'locate'
         );
         return true;
@@ -320,7 +318,34 @@ export function App() {
       }
 
       // Not here: pinpoint every recorded room plus disc spawn room.
-      const everywhere = unionRooms(recordedRoomIds, spawnRoomIds);
+      // Order by preferred castle first (current scope / selected area) so
+      // the camera focus lands in the castle you're already viewing,
+      // rather than whichever stage name sorts first in spawns.json.
+      const everywhereRaw = unionRooms(recordedRoomIds, spawnRoomIds);
+      const preferredCastle =
+        settings.scope !== 'both'
+          ? settings.scope
+          : (currentArea?.castle ??
+            (everywhereRaw[0] ? data.roomById.get(everywhereRaw[0])?.castle : undefined));
+      const preferredFirst = preferredCastle
+        ? [
+            ...everywhereRaw.filter((id) => data.roomById.get(id)?.castle === preferredCastle),
+            ...everywhereRaw.filter((id) => data.roomById.get(id)?.castle !== preferredCastle),
+          ]
+        : everywhereRaw;
+      // Within the preferred castle, focus the earliest area in the
+      // enemy's own areas[] order (stable for equal ranks).
+      const areaRank = new Map(enemy.areas.map((id, i) => [id, i]));
+      const everywhere = preferredFirst
+        .map((id, idx) => ({ id, idx }))
+        .sort((a, b) => {
+          const ca = preferredCastle && data.roomById.get(a.id)?.castle === preferredCastle ? 0 : 1;
+          const cb = preferredCastle && data.roomById.get(b.id)?.castle === preferredCastle ? 0 : 1;
+          const ra = areaRank.get(data.roomById.get(a.id)?.areaId ?? '') ?? 99;
+          const rb = areaRank.get(data.roomById.get(b.id)?.areaId ?? '') ?? 99;
+          return ca - cb || ra - rb || a.idx - b.idx;
+        })
+        .map((x) => x.id);
       if (everywhere.length > 0) {
         focusRooms(everywhere, '');
         return;
@@ -336,7 +361,7 @@ export function App() {
         pushToast(`Locating ${enemy.name}...\nShowing its areas on the map.`, 'locate');
       }
     },
-    [data, ensureScopeForCastle, pushToast, selection, updateSettings]
+    [data, ensureScopeForCastle, pushToast, selection, settings, updateSettings]
   );
 
   // Item locate mirrors enemy locate: close codex/search, open the current
@@ -383,15 +408,27 @@ export function App() {
           : currentAreaCastle;
       const firstLocationRoom = data.roomById.get(roomIds[0]);
       if (!firstLocationRoom) return;
-      const chosenCastle: CastleSide =
-        preferredCastle &&
-        roomIds.some((id) => data.roomById.get(id)?.castle === preferredCastle)
-          ? preferredCastle
-          : firstLocationRoom.castle;
-      const chosenRoomIds = roomIds.filter(
-        (id) => data.roomById.get(id)?.castle === chosenCastle
-      );
-      const targets = chosenRoomIds.slice(0, 12);
+      // Prefer the current area's rooms (mirrors enemy locate), then the
+      // preferred castle, else the first location's castle.
+      const inCurrentArea = currentAreaId
+        ? roomIds.filter((id) => data.roomById.get(id)?.areaId === currentAreaId)
+        : [];
+      let chosenCastle: CastleSide;
+      let chosenRoomIds: string[];
+      if (inCurrentArea.length > 0) {
+        chosenRoomIds = inCurrentArea;
+        chosenCastle = data.roomById.get(inCurrentArea[0])!.castle;
+      } else {
+        chosenCastle =
+          preferredCastle &&
+          roomIds.some((id) => data.roomById.get(id)?.castle === preferredCastle)
+            ? preferredCastle
+            : firstLocationRoom.castle;
+        chosenRoomIds = roomIds.filter(
+          (id) => data.roomById.get(id)?.castle === chosenCastle
+        );
+      }
+      const targets = chosenRoomIds;
       const firstRoom = data.roomById.get(targets[0]);
       if (!firstRoom) return;
       ensureScopeForCastle(chosenCastle);
@@ -400,7 +437,9 @@ export function App() {
       setSelection({ kind: 'area', id: firstRoom.areaId });
       setFocusRoomRequest({ roomId: firstRoom.id, nonce: Date.now() });
       const areaName = data.areaById.get(firstRoom.areaId)?.name ?? 'the castle';
-      const otherCastleCount = roomIds.length - chosenRoomIds.length;
+      const otherCastleCount = roomIds.filter(
+        (id) => data.roomById.get(id)?.castle !== chosenCastle
+      ).length;
       const otherCastleSuffix =
         otherCastleCount > 0 ? ` (+${otherCastleCount} in the other castle)` : '';
       pushToast(
@@ -411,28 +450,28 @@ export function App() {
     [data, ensureScopeForCastle, locateEnemyOnMap, pushToast, selection, settings.scope]
   );
 
+  // Item NAME clicks open the codex entry (mirrors enemy name -> bestiary);
+  // the Locate icon button is what jumps the map (mirrors enemy Locate).
   const handleNavigateToItem = useCallback(
     (itemId: string) => {
       const item = data?.itemById.get(itemId);
       if (!item) return;
-      locateItemOnMap(item);
+      setCodex({ open: true, tab: 'items', seed: item.name, nonce: Date.now() });
+    },
+    [data]
+  );
+
+  const handleLocateItem = useCallback(
+    (itemId: string) => {
+      const item = data?.itemById.get(itemId);
+      if (item) locateItemOnMap(item);
     },
     [data, locateItemOnMap]
   );
 
-  const handleNavigateToItemByName = useCallback(
-    (itemName: string) => {
-      const item = data
-        ? Array.from(data.itemById.values()).find((candidate) => candidate.name === itemName)
-        : undefined;
-      if (item) {
-        locateItemOnMap(item);
-        return;
-      }
-      setCodex({ open: true, tab: 'items', seed: itemName, nonce: Date.now() });
-    },
-    [data, locateItemOnMap]
-  );
+  const handleNavigateToItemByName = useCallback((itemName: string) => {
+    setCodex({ open: true, tab: 'items', seed: itemName, nonce: Date.now() });
+  }, []);
 
   const handleSearchPick = useCallback(
     (entry: SearchEntry) => {
@@ -598,6 +637,7 @@ export function App() {
               onTogglePickup={tracker.togglePickupCollected}
               onToggleEnemyChecked={tracker.toggleEnemyChecked}
               onLocateEnemy={locateEnemyOnMap}
+              onLocateItem={handleLocateItem}
               onNavigateToItem={handleNavigateToItem}
               onNavigateToEnemy={handleNavigateToEnemy}
               onJumpToAreaByName={handleJumpToConnection}
@@ -615,6 +655,7 @@ export function App() {
               onTogglePickup={tracker.togglePickupCollected}
               onToggleBoss={tracker.toggleBossDefeated}
               onSelectRoom={handleSelectRoom}
+              onLocateItem={handleLocateItem}
               onNavigateToItem={handleNavigateToItem}
               onNavigateToEnemy={handleNavigateToEnemy}
               onHighlightEnemy={locateEnemyOnMap}

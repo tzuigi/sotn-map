@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type ChangeEvent } from 'react';
 import { Download, RefreshCw, RotateCcw, Upload, X } from 'lucide-react';
 import type { TrackerApi } from '../hooks/useTracker';
+import { useData } from '../data/DataContext';
 import {
   formatSyncStatusLabel,
   isValidSyncToken,
@@ -36,6 +37,14 @@ export function CompletionModal({
   const fileRef = useRef<HTMLInputElement>(null);
   const { state, updateSettings, exportJson, importJson, resetAll, syncStatus, syncNow, setSyncToken } =
     tracker;
+  const { areas: AREAS, roomsByArea } = useData();
+  // An area counts as done when every room in it is visited — the same
+  // definition the Areas codex Done button now writes (no separate
+  // checkedAreas checklist anymore).
+  const completedAreas = AREAS.filter((area) => {
+    const rooms = roomsByArea.get(area.id) ?? [];
+    return rooms.length > 0 && rooms.every((room) => Boolean(state.visitedRooms[room.id]));
+  }).length;
   const savedSyncToken = (state.settings.syncToken ?? '').trim();
   const draftSyncToken = syncDraft.trim();
   const draftIsSaved = draftSyncToken === savedSyncToken;
@@ -115,7 +124,7 @@ export function CompletionModal({
     { label: 'Bosses', value: String(Object.keys(state.defeatedBosses).length) },
     { label: 'Pickups', value: String(Object.keys(state.collectedPickups).length) },
     { label: 'Enemies', value: String(Object.keys(state.checkedEnemies).length) },
-    { label: 'Areas', value: String(Object.keys(state.checkedAreas).length) },
+    { label: 'Areas', value: `${completedAreas}/${AREAS.length}` },
   ];
 
   return (

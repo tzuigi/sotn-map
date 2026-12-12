@@ -1,13 +1,15 @@
 :root {
-  --bg-void: #07080d;
-  --bg-panel: #0e111a;
-  --bg-elevated: #151a27;
-  --bg-hover: #1d2436;
-  --border-subtle: #252d42;
-  --border-strong: #374363;
-  --text-primary: #edf1f8;
-  --text-secondary: #9ca7c2;
-  --text-muted: #69748f;
+  color-scheme: dark;
+  /* OLED-friendly: true-black void, neutral (non-blue) panel greys. */
+  --bg-void: #000000;
+  --bg-panel: #0a0a0b;
+  --bg-elevated: #131315;
+  --bg-hover: #1b1b1e;
+  --border-subtle: #232326;
+  --border-strong: #3f3f46;
+  --text-primary: #f4f4f5;
+  --text-secondary: #a1a1aa;
+  --text-muted: #71717a;
   --gold: #d4af37;
   --gold-bright: #f2cf66;
   --crimson: #dc2626;
@@ -25,6 +27,7 @@
 
 * {
   box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
 }
 
 html,
@@ -39,7 +42,34 @@ body,
   color: var(--text-primary);
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
   overscroll-behavior: none;
+}
+
+/* App chrome: no long-press callout/selection loupe on static UI;
+   form fields keep normal text selection. */
+body {
+  -webkit-touch-callout: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+input,
+textarea {
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+/* Kill double-tap-zoom delay on controls (map canvas keeps its own
+   touch-action: none for gestures). */
+button,
+a,
+select,
+input,
+textarea,
+label {
+  touch-action: manipulation;
 }
 
 button,
@@ -168,6 +198,17 @@ button:disabled {
   pointer-events: auto;
 }
 
+/* Standalone (installed PWA): drop the bar below the canvas x-axis
+   labels (pill bottom at inset+22) so no tick number hides under the
+   search/hamburger row. The combined selector is required:
+   .topbar-mobile's later padding shorthand (24px top) would
+   otherwise override a plain .topbar rule. */
+@media (display-mode: standalone) {
+  .topbar.topbar-mobile {
+    padding-top: calc(44px + var(--safe-top));
+  }
+}
+
 .search-trigger {
   flex: 1 1 auto;
   max-width: 420px;
@@ -179,7 +220,7 @@ button:disabled {
   padding: 0 12px;
   border-radius: 10px;
   border: 1px solid var(--border-subtle);
-  background: rgba(14, 17, 26, 0.92);
+  background: rgba(10, 10, 11, 0.92);
   color: var(--text-secondary);
   font-size: 13px;
   backdrop-filter: blur(10px);
@@ -207,7 +248,7 @@ button:disabled {
   padding: 0;
   border-radius: 10px;
   border: 1px solid var(--border-subtle);
-  background: rgba(14, 17, 26, 0.92);
+  background: rgba(10, 10, 11, 0.92);
   backdrop-filter: blur(10px);
   flex: 0 0 auto;
   justify-content: center;
@@ -246,7 +287,7 @@ button:disabled {
   padding: 0 11px;
   border-radius: 10px;
   border: 1px solid rgba(212, 175, 55, 0.35);
-  background: rgba(14, 17, 26, 0.94);
+  background: rgba(10, 10, 11, 0.94);
   backdrop-filter: blur(10px);
   flex: 0 0 auto;
 }
@@ -290,7 +331,7 @@ button:disabled {
   padding: 0 14px;
   border-radius: 999px;
   border: 1px solid var(--border-subtle);
-  background: rgba(14, 17, 26, 0.94);
+  background: rgba(10, 10, 11, 0.94);
   color: var(--text-primary);
   font-size: 12px;
   font-weight: 700;
@@ -342,7 +383,7 @@ button:disabled {
   place-items: center;
   border-radius: 10px;
   border: 1px solid var(--border-subtle);
-  background: rgba(14, 17, 26, 0.94);
+  background: rgba(10, 10, 11, 0.94);
   color: var(--text-primary);
   backdrop-filter: blur(10px);
 }
@@ -366,7 +407,7 @@ button:disabled {
   padding: 8px;
   border: 1px solid var(--border-strong);
   border-radius: 14px;
-  background: rgba(14, 17, 26, 0.98);
+  background: rgba(10, 10, 11, 0.98);
   box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
 }
 
@@ -500,13 +541,45 @@ button:disabled {
 }
 
 .select-dark {
-  min-height: var(--touch);
+  min-height: 36px;
   background: var(--bg-void);
   color: var(--text-primary);
   border: 1px solid var(--border-strong);
   border-radius: 8px;
-  padding: 0 10px;
-  font-size: 12px;
+  padding: 0 8px;
+  font-size: 11px;
+}
+
+/* Codex filter row: selects share one line (even on mobile). */
+.db-filters {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex: 1 1 auto;
+  min-width: 0;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 700px) {
+  .db-filters > span,
+  .db-filters > label {
+    flex: 1 1 100%;
+  }
+  .db-filters > span {
+    text-align: right;
+  }
+  .spells-count {
+    text-align: right;
+  }
+}
+
+.db-filters .select-dark {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.db-filters > span {
+  white-space: nowrap;
 }
 
 /* ------------------------------------------------------------------ */
@@ -525,7 +598,7 @@ button:disabled {
   overflow: hidden;
   border: 1px solid var(--border-strong);
   border-radius: 14px;
-  background: rgba(14, 17, 26, 0.98);
+  background: rgba(10, 10, 11, 0.98);
   box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
   backdrop-filter: blur(14px);
 }
@@ -582,7 +655,7 @@ button:disabled {
   flex-direction: column;
   border-radius: 18px 18px 0 0;
   border-top: 1px solid var(--border-strong);
-  background: rgba(14, 17, 26, 0.99);
+  background: rgba(10, 10, 11, 0.99);
   box-shadow: 0 -18px 50px rgba(0, 0, 0, 0.55);
   transition: height 0.2s ease;
   padding-bottom: var(--safe-bottom);
@@ -764,6 +837,20 @@ button:disabled {
   background: rgba(105, 116, 143, 0.16);
   color: var(--text-secondary);
   border: 1px solid var(--border-subtle);
+}
+
+/* Areas codex Castle/Version pills stack vertically, left-aligned.
+   (Neutralizes .badge-saturn's row-end margin-left:auto, which otherwise
+   shoved the wrapped Saturn pill to the right.) */
+.area-version-pills {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.area-version-pills .badge-saturn {
+  margin-left: 0;
 }
 
 /* ------------------------------------------------------------------ */
@@ -964,6 +1051,36 @@ button:disabled {
   background: transparent;
   color: var(--text-primary);
   font-size: 16px;
+}
+
+/* Hide the native clear (x) — the panel has its own close button. */
+.search-input-row input[type='search']::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+/* iOS Safari auto-zooms when a focused field computes under 16px.
+   On coarse pointers force a 16px floor, and use font-size-adjust to
+   keep glyphs at each field's original visual size (13px/11px/14px
+   targets below). Engines without font-size-adjust support simply
+   render the 16px text — still zoom-free. */
+@media (pointer: coarse) {
+  input,
+  select,
+  textarea {
+    font-size: max(16px, 1rem) !important;
+  }
+  .search-input-wrap input,
+  .sync-token-input {
+    font-size-adjust: calc(1ex / 1em * 13 / 16);
+  }
+  .select-dark,
+  .modal-section textarea {
+    font-size-adjust: calc(1ex / 1em * 11 / 16);
+  }
+  .settings-row input[type='number'] {
+    font-size-adjust: calc(1ex / 1em * 14 / 16);
+  }
 }
 
 .search-results {
@@ -1242,6 +1359,8 @@ button:disabled {
 
 .segmented {
   display: inline-flex;
+  width: fit-content;
+  flex: 0 0 auto;
   gap: 2px;
   padding: 3px;
   border: 1px solid var(--border-subtle);
@@ -1635,14 +1754,28 @@ button:disabled {
   color: var(--gold-bright);
 }
 
-/* Unified Locate button (area sheet, room sheet, and both codex tables). */
+/* Area names in the details pane use the same sans font as the rest of
+   the UI (coord-link's mono is for coordinates, not names). */
+.area-connections .coord-link {
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+}
+
+/* In-game names inside prose (GoldText): gold so they read as game
+   terms/items, not ordinary English words. */
+.gold-term {
+  color: var(--gold-bright);
+}
+
+/* Unified Locate button — icon-only (area sheet, room sheet, codex tables). */
 .locate-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 7px;
-  min-height: 38px;
-  padding: 0 12px;
+  width: var(--touch);
+  min-height: var(--touch);
+  padding: 0;
   border-radius: 9px;
   border: 1px solid var(--border-subtle);
   background: var(--bg-panel);
@@ -1661,6 +1794,9 @@ button:disabled {
 }
 
 .locate-btn-coord {
+  width: auto;
+  min-width: 0;
+  padding: 0 10px;
   font-family: var(--font-mono);
   font-size: 11px;
   font-weight: 600;
@@ -1682,12 +1818,27 @@ button:disabled {
   max-width: 280px;
 }
 
+.locate-list .locate-btn {
+  max-width: 100%;
+  min-width: 0;
+}
+
+.locate-btn-coord span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
 .locate-cell {
   display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 6px;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
   max-width: 240px;
+}
+
+.locate-cell-text {
+  flex: 1;
+  min-width: 0;
 }
 
 .locate-cell-text {
@@ -1767,7 +1918,7 @@ button:disabled {
   left: 50%;
   transform: translateX(-50%);
   z-index: 85;
-  width: min(360px, calc(100vw - 48px));
+  width: min(440px, calc(100vw - 24px));
   display: flex;
   flex-direction: column;
   gap: 8px;
@@ -1787,7 +1938,7 @@ button:disabled {
 .toast-locate-text {
   display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items: stretch;
   gap: 1px;
   flex: 1;
   min-width: 0;
@@ -1795,6 +1946,8 @@ button:disabled {
 }
 
 .toast-locate-title {
+  display: block;
+  width: 100%;
   font-size: 13px;
   font-weight: 700;
   line-height: 1.35;
@@ -1805,12 +1958,12 @@ button:disabled {
 }
 
 .toast-locate-sub {
+  display: block;
+  width: 100%;
   font-size: 12px;
   line-height: 1.35;
   color: var(--text-secondary);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  white-space: normal;
 }
 
 .toast-close {
@@ -1849,7 +2002,7 @@ button:disabled {
   justify-content: center;
   padding: 24px;
   text-align: center;
-  background: radial-gradient(circle at 50% 20%, #141a2c 0%, var(--bg-void) 65%);
+  background: radial-gradient(circle at 50% 20%, #101012 0%, var(--bg-void) 65%);
 }
 
 .loading-crest {
@@ -2340,6 +2493,10 @@ button:disabled {
   .db-toolbar {
     align-items: stretch;
     flex-direction: column;
+  }
+
+  .segmented {
+    align-self: flex-start;
   }
 
   .search-input-wrap {
